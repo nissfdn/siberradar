@@ -307,8 +307,14 @@
   "3b6a51103bfae25b",
   "24755a352d3db087"
  ],
- "daily_sent": "2026-12-12",
  "daily_ids": [
+  "ai-guvenligi",
   "kod-enjeksiyonu"
- ]
+ ],
+ "daily": {
+  "date": "2026-12-12",
+  "id": "ai-guvenligi",
+  "konu": "Yapay zekâ modellerinin güvenliği",
+  "text": "Yapay zekâ sistemleri yeni saldırı türleri getirir: güvenlik kurallarını aşmaya çalışan 'jailbreak', eğitim verisini boz… Bu konu son 2 günde 5 haberde geçti."
+ }
 }
