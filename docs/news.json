@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-12T14:36:15+00:00",
+ "updated": "2026-12-12T15:24:59+00:00",
  "errors": {},
  "items": [
+  {
+   "id": "eb2a7f886e20d335",
+   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+   "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-12T15:16:54+00:00",
+   "ders": "ai-guvenligi"
+  },
   {
    "id": "45b7d51f5c3cf2f8",
    "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
