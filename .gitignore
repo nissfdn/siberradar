@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+.claude/
+data/*.tmp
+*.keystore
+*.jks
