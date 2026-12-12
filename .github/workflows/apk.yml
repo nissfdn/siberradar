@@ -65,7 +65,7 @@ jobs:
 
       - name: APK derle
         working-directory: app/android
-        run: ./gradlew assembleRelease --no-daemon --stacktrace
+        run: ./gradlew :app:assembleRelease --no-daemon --stacktrace
 
       - name: APK'yi imzala
         env:
