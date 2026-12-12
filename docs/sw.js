@@ -1,5 +1,5 @@
 // Uygulama kabugunu onbellekler; haberleri once agdan, olmazsa onbellekten getirir.
-const CACHE = "siberradar-v5";
+const CACHE = "siberradar-v6";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icon.svg", "icon-192.png", "lessons.json"];
 
 self.addEventListener("install", e => {

@@ -379,6 +379,22 @@ const RESOURCES = [
 ];
 
 const $ = s => document.querySelector(s);
+/* Android uygulaması (APK) içinde mi çalışıyoruz? */
+const NATIVE = !!(window.Capacitor && Capacitor.isNativePlatform && Capacitor.isNativePlatform());
+const DATA_URL = NATIVE ? "https://nissfdn.github.io/siberradar/" : "";   // APK haberleri internetten çeker
+const RUNNER = "io.github.nissfdn.siberradar.check";
+const plugin = n => (NATIVE && Capacitor.Plugins && Capacitor.Plugins[n]) || null;
+function tellRunner(event, details = {}) {     // arka plan kontrolüne haber ver (ad, ilk kontrol)
+  const br = plugin("BackgroundRunner");
+  if (br) br.dispatchEvent({ label: RUNNER, event, details }).catch(() => {});
+}
+async function askNotifications() {
+  const br = plugin("BackgroundRunner");
+  if (!br) return;
+  try { await br.requestPermissions({ apis: ["notifications"] }); } catch {}
+  tellRunner("checkNews");
+}
+function openUrl(u) { NATIVE ? (location.href = u) : window.open(u, "_blank", "noopener"); }
 const store = {
   get: (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
   set: (k, v) => localStorage.setItem(k, JSON.stringify(v)),
@@ -440,6 +456,8 @@ function saveName(v) {
   else if (userName === null) { userName = ""; store.set("name", ""); }
   $("#welcome").classList.remove("show"); $("#wName").blur();
   updateEyebrow(); render();
+  tellRunner("setName", { name: userName || "" });
+  if (NATIVE && !store.get("notifAsked", false)) { store.set("notifAsked", true); setTimeout(askNotifications, 400); }
 }
 const dayKey = (d = new Date()) => d.toLocaleDateString("sv-SE");
 function streak() {
@@ -604,9 +622,17 @@ function openSheet(i) {
       <button class="btn light" data-save="${i.id}">${saved.has(i.id) ? "Kaydedildi" : "Kaydet"}</button>
       <button class="btn terra" data-open="${esc(i.link)}">Haberi oku</button>
     </div>`;
-  $("#sheetWrap").classList.add("open");
+  $("#sheetWrap").classList.add("open"); sheetOpened();
 }
-const closeSheet = () => { $("#sheetWrap").classList.remove("open"); render(); };
+function sheetOpened() { if (!(history.state && history.state.sheet)) history.pushState({ sheet: 1 }, ""); }
+const closeSheet = () => {
+  $("#sheetWrap").classList.remove("open"); render();
+  if (history.state && history.state.sheet) history.back();
+};
+addEventListener("popstate", () => {           // Android geri tuşu / geri hareketi
+  if ($("#welcome").classList.contains("show") && userName !== null) { $("#welcome").classList.remove("show"); return; }
+  if ($("#sheetWrap").classList.contains("open")) { $("#sheetWrap").classList.remove("open"); render(); }
+});
 
 /* ---------- ders ---------- */
 const LTABS = [["ozet", "Nedir?"], ["senaryo", "Senaryo"], ["onlem", "Önlem"], ["test", "Test"]];
@@ -618,7 +644,7 @@ function openLesson(lid, tab = "ozet") {
   if (done[l.id]) l.quiz.forEach((q, n) => answers[n] = q.dogru);   // bitmiş dersin cevaplarını göster
   $("#sheet").classList.add("tall");
   renderLesson();
-  $("#sheetWrap").classList.add("open");
+  $("#sheetWrap").classList.add("open"); sheetOpened();
 }
 
 function renderLesson() {
@@ -702,7 +728,7 @@ async function load() {
   $("#refresh").classList.add("spin");
   try {
     const [data, lib] = await Promise.all([
-      fetch("news.json?t=" + Date.now(), { cache: "no-store" }).then(r => r.json()),
+      fetch(DATA_URL + "news.json?t=" + Date.now(), { cache: "no-store" }).then(r => r.json()),
       LIB.length ? null : fetch("lessons.json").then(r => r.json()).catch(() => null),
     ]);
     if (lib) { LIB = lib.lessons || []; LIB.forEach(l => LIBMAP.set(l.id, l)); }
@@ -757,7 +783,7 @@ document.addEventListener("click", e => {
   if (sr && sr.closest(".sheet")) $("#sheetWrap").classList.remove("open");
   if (sr) { query = sr.dataset.search.split(" ")[0]; $("#q").value = query; filter = "all"; screen = "feed"; render(); scrollTo({ top: 0 }); return; }
   const op = t.closest("[data-open]");
-  if (op) { window.open(op.dataset.open, "_blank", "noopener"); return; }
+  if (op) { openUrl(op.dataset.open); return; }
   if (t.closest("[data-more]")) { limit += 50; render(); return; }
   if (t.id === "scrim") { closeSheet(); return; }
   if (t.id === "refresh" || t.closest("#refresh")) { load(); return; }
@@ -774,6 +800,10 @@ addEventListener("pagehide", () => store.set("lastVisit", Date.now()));
 
 render();
 if (userName === null) showWelcome();
+else if (NATIVE) {
+  tellRunner("setName", { name: userName });
+  if (!store.get("notifAsked", false)) { store.set("notifAsked", true); askNotifications(); }
+}
 load().then(() => {
   // bildirimden gelen bağlantı: #ders=<ders id>
   const lid = params.get("ders");
@@ -788,7 +818,7 @@ addEventListener("hashchange", () => {
   const id = new URLSearchParams(location.hash.slice(1)).get("ders");
   if (id && LIBMAP.has(id)) openLesson(id);
 });
-if ("serviceWorker" in navigator && !params.has("s")) navigator.serviceWorker.register("sw.js").catch(() => {});
+if ("serviceWorker" in navigator && !NATIVE && !params.has("s")) navigator.serviceWorker.register("sw.js").catch(() => {});
 </script>
 </body>
 </html>

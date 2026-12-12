@@ -1,18 +1,16 @@
 """Siber guvenlik + AI haber botu.
 
 RSS/Atom kaynaklarini ve CISA KEV listesini tarar, yeni haberleri
-docs/news.json dosyasina yazar ve ntfy uzerinden telefona bildirim gonderir.
-Sadece Python standart kutuphanesini kullanir.
+docs/news.json dosyasina yazar; her haberi docs/lessons.json'daki bir dersle eslestirir.
+Telefondaki uygulama arka planda docs/alerts.json dosyasini okuyup bildirimi kendisi gosterir
+(kritik haberler + her aksam "Gunun dersi"). Sadece Python standart kutuphanesini kullanir.
 
 Ortam degiskenleri:
-  NTFY_TOPIC   ntfy konu adi (bos ise bildirim gonderilmez)
-  NTFY_SERVER  varsayilan https://ntfy.sh
-  NTFY_TOKEN   (istege bagli) ozel ntfy sunucusu icin erisim anahtari
-  PAGES_URL    (istege bagli) bildirime tiklaninca acilacak okuyucu adresi
+  DAILY_HOUR   (istege bagli) "Gunun dersi" saati, Istanbul saatiyle (varsayilan 18)
 
 Kullanim:
   python news_bot.py            # normal calisma
-  python news_bot.py --dry-run  # bildirim gondermeden ekrana yazar
+  python news_bot.py --dry-run  # dosyalara yazmadan ozet basar
 """
 
 from __future__ import annotations
@@ -36,11 +34,12 @@ FEEDS_FILE = ROOT / "feeds.json"
 SEEN_FILE = ROOT / "data" / "seen.json"
 NEWS_FILE = ROOT / "docs" / "news.json"
 LESSONS_FILE = ROOT / "docs" / "lessons.json"
+ALERTS_FILE = ROOT / "docs" / "alerts.json"
 
 MAX_NEWS = 400            # okuyucuda tutulacak haber sayisi
 MAX_SEEN = 6000           # hatirlanan haber kimligi sayisi
-MAX_CRITICAL_PUSH = 5     # tek calismada tek tek gonderilecek kritik haber
-MAX_DIGEST_LINES = 8      # ozet bildirimindeki baslik sayisi
+MAX_ALERTS = 20           # alerts.json'daki kritik haber sayisi
+ALERT_DAYS = 3            # kac gunluk kritik haber bildirime aday
 KEV_DAYS = 3              # CISA KEV icin kac gun geriye bakilsin
 DAILY_HOUR = int(os.environ.get("DAILY_HOUR", "18") or 18)  # "Gunun dersi" saati (Istanbul)
 USER_AGENT = "Mozilla/5.0 (compatible; CyberNewsBot/1.0)"
@@ -219,30 +218,6 @@ def load_kev(url: str) -> tuple[str, list[dict], str | None]:
     return "CISA KEV", items, None
 
 
-# ---------------------------------------------------------------- bildirim
-
-def push(title: str, message: str, *, priority: int = 3, tags: list[str] | None = None,
-         click: str | None = None, dry_run: bool = False) -> None:
-    topic = os.environ.get("NTFY_TOPIC", "").strip()
-    if dry_run or not topic:
-        print(f"\n[BILDIRIM p{priority}] {title}\n{message}\n -> {click or '-'}")
-        return
-    server = os.environ.get("NTFY_SERVER", "https://ntfy.sh").rstrip("/")
-    body = {"topic": topic, "title": title, "message": message, "priority": priority,
-            "tags": tags or []}
-    if click:
-        body["click"] = click
-    headers = {"Content-Type": "application/json", "User-Agent": USER_AGENT}
-    token = os.environ.get("NTFY_TOKEN", "").strip()
-    if token:
-        headers["Authorization"] = f"Bearer {token}"
-    req = urllib.request.Request(server, data=json.dumps(body).encode("utf-8"), headers=headers)
-    try:
-        urllib.request.urlopen(req, timeout=15).read()
-    except Exception as exc:
-        print(f"Bildirim gonderilemedi: {exc}", file=sys.stderr)
-
-
 # ---------------------------------------------------------------- dersler
 
 def load_library() -> tuple[dict, list]:
@@ -264,37 +239,21 @@ def match_lesson(item: dict, patterns: list) -> str | None:
     return None
 
 
-def lesson_link(lesson_id: str, item: dict | None = None) -> str | None:
-    pages = os.environ.get("PAGES_URL", "").strip()
-    if pages:
-        return f"{pages.rstrip('/')}/#ders={lesson_id}"
-    return item["link"] if item else None
-
-
-def notify(new_items: list[dict], library: dict, dry_run: bool) -> None:
-    pages = os.environ.get("PAGES_URL", "").strip() or None
-    critical = [i for i in new_items if "kritik" in i["tags"]]
-    others = [i for i in new_items if "kritik" not in i["tags"]]
-
-    for item in critical[:MAX_CRITICAL_PUSH]:
-        body, click = f"{item['title']}\n\n{item['summary'][:160]}", item["link"] or pages
-        if item.get("ders") in library:
-            body += f"\n\n📚 İlgili ders: {library[item['ders']]['konu']}"
-        push(f"🚨 {item['source']}", body, priority=5 if "kev" in item["tags"] else 4,
-             tags=["rotating_light"], click=click, dry_run=dry_run)
-    others = critical[MAX_CRITICAL_PUSH:] + others  # kalan kritikler ozete girer
-
-    if others:
-        sec = sum(1 for i in others if i["category"] == "security")
-        ai = len(others) - sec
-        lines = []
-        for i in others[:MAX_DIGEST_LINES]:
-            icon = "🛡" if i["category"] == "security" else "🤖"
-            lines.append(f"{icon} {i['title']}")
-        if len(others) > MAX_DIGEST_LINES:
-            lines.append(f"… ve {len(others) - MAX_DIGEST_LINES} haber daha")
-        push(f"📰 {len(others)} yeni haber (🛡 {sec} · 🤖 {ai})", "\n".join(lines),
-             priority=3, tags=["newspaper"], click=pages, dry_run=dry_run)
+def write_alerts(news: list[dict], library: dict, state: dict) -> dict:
+    """Uygulamanin arka planda okudugu kucuk bildirim dosyasi (birkac KB)."""
+    since = (datetime.now(timezone.utc) - timedelta(days=ALERT_DAYS)).isoformat()
+    crit = [i for i in news if "kritik" in i["tags"] and i["published"] >= since][:MAX_ALERTS]
+    alerts = {
+        "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "critical": [{
+            "id": i["id"], "title": i["title"], "source": i["source"],
+            "kev": "kev" in i["tags"], "ders": i.get("ders"),
+            "konu": library.get(i.get("ders"), {}).get("konu"),
+        } for i in crit],
+        "daily": state.get("daily"),
+    }
+    write_json(ALERTS_FILE, alerts)
+    return alerts
 
 
 # ---------------------------------------------------------------- ana akis
@@ -334,7 +293,6 @@ def main() -> int:
             fetched.setdefault(item["id"], item)
 
     seen_state = read_json(SEEN_FILE, None)
-    first_run = seen_state is None
     state = seen_state or {"ids": []}
     seen = set(state["ids"])
 
@@ -364,14 +322,11 @@ def main() -> int:
         "items": news,
     })
 
-    # bildirim
-    if first_run:
-        push("✅ Haber botu kuruldu",
-             f"{len(fetched)} haber yüklendi. Bundan sonra yeni haberler ve dersler geldikçe bildirim, her akşam da günün dersini alacaksın.",
-             tags=["white_check_mark"], click=os.environ.get("PAGES_URL") or None, dry_run=dry_run)
-    elif new_items:
-        notify(new_items, library, dry_run)
-    daily_lesson(news, library, state, dry_run)
+    pick_daily_lesson(news, library, state)
+    alerts = write_alerts(news, library, state) if not dry_run else {"critical": [], "daily": state.get("daily")}
+    new_crit = [i for i in new_items if "kritik" in i["tags"]]
+    print(f"{len(new_crit)} yeni kritik haber; alerts.json: {len(alerts['critical'])} kritik"
+          + (f", günün dersi: {alerts['daily']['konu']}" if alerts.get("daily") else ""))
 
     if not dry_run:
         state["ids"] = ([i["id"] for i in new_items] + state["ids"])[:MAX_SEEN]
@@ -379,17 +334,17 @@ def main() -> int:
     return 0
 
 
-def daily_lesson(news: list[dict], library: dict, state: dict, dry_run: bool) -> None:
-    """Her aksam (Istanbul saatiyle DAILY_HOUR sonrasi) bir 'Gunun dersi' bildirimi gonderir.
+def pick_daily_lesson(news: list[dict], library: dict, state: dict) -> None:
+    """Her aksam (Istanbul saatiyle DAILY_HOUR sonrasi) bir 'Gunun dersi' secer; uygulama bildirimini gosterir.
 
-    Son 2 gunde en cok habere konu olan ve yakin zamanda gonderilmemis ders secilir;
-    gundemde uygun ders yoksa kutuphanedeki siradaki ders gonderilir, boylece her gun bir ders gelir.
+    Son 2 gunde en cok habere konu olan ve yakin zamanda secilmemis ders secilir;
+    gundemde uygun ders yoksa kutuphanedeki siradaki ders secilir, boylece her gun bir ders gelir.
     """
     if not library:
         return
     now_tr = datetime.now(timezone.utc) + timedelta(hours=3)
     today = now_tr.date().isoformat()
-    if now_tr.hour < DAILY_HOUR or state.get("daily_sent") == today:
+    if now_tr.hour < DAILY_HOUR or (state.get("daily") or {}).get("date") == today:
         return
     recent = set(state.get("daily_ids", [])[:10])
     cutoff = (datetime.now(timezone.utc) - timedelta(days=2)).isoformat()
@@ -402,12 +357,11 @@ def daily_lesson(news: list[dict], library: dict, state: dict, dry_run: bool) ->
                       key=lambda lid: (bool(library[lid].get("genel")), -counts[lid]))
     lid = trending[0] if trending else next((x for x in library if x not in recent), next(iter(library)))
     d = library[lid]
-    gundem = f"\nBu konu son 2 günde {counts[lid]} haberde geçti." if counts.get(lid) else ""
-    push(f"🎓 Günün dersi: {d['konu']}",
-         f"{d['ozet'][:150]}…{gundem}\n\n📝 {len(d['quiz'])} soruluk test seni bekliyor.",
-         priority=3, tags=["mortar_board"], click=lesson_link(lid), dry_run=dry_run)
-    state["daily_sent"] = today
+    gundem = f" Bu konu son 2 günde {counts[lid]} haberde geçti." if counts.get(lid) else ""
+    state["daily"] = {"date": today, "id": lid, "konu": d["konu"],
+                      "text": f"{d['ozet'][:120]}…{gundem}"}
     state["daily_ids"] = ([lid] + state.get("daily_ids", []))[:30]
+    state.pop("daily_sent", None)
 
 
 if __name__ == "__main__":

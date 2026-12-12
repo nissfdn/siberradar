@@ -1,0 +1,18 @@
+{
+  "appId": "io.github.nissfdn.siberradar",
+  "appName": "SiberRadar",
+  "webDir": "../docs",
+  "android": {
+    "backgroundColor": "#EFE8DC"
+  },
+  "plugins": {
+    "BackgroundRunner": {
+      "label": "io.github.nissfdn.siberradar.check",
+      "src": "runner.js",
+      "event": "checkNews",
+      "repeat": true,
+      "interval": 30,
+      "autoStart": true
+    }
+  }
+}

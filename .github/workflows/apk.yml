@@ -1,0 +1,91 @@
+name: APK derle
+
+# Uygulamanın kendisi (ekranlar, dersler, arka plan kontrolü) değişince yeni APK üretir.
+# Saatlik haber güncellemeleri APK gerektirmez; uygulama haberleri internetten çeker.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "docs/index.html"
+      - "docs/lessons.json"
+      - "docs/runner.js"
+      - "app/**"
+      - ".github/workflows/apk.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: apk
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Capacitor paketlerini kur (birbiriyle uyumlu surumler)
+        run: |
+          MAJOR=$(npm view @capacitor/background-runner@latest peerDependencies --json | jq -r '.["@capacitor/core"]' | grep -o '[0-9]\+' | head -1)
+          echo "Capacitor ana surumu: $MAJOR"
+          npm install --no-audit --no-fund \
+            "@capacitor/core@^$MAJOR" "@capacitor/cli@^$MAJOR" "@capacitor/android@^$MAJOR" \
+            "@capacitor/background-runner@latest" "@capacitor/assets@latest"
+          npx cap --version
+
+      - name: Android projesini olustur
+        run: |
+          npx cap add android
+          npx capacitor-assets generate --android \
+            --iconBackgroundColor "#E3D8C6" --iconBackgroundColorDark "#E3D8C6" \
+            --splashBackgroundColor "#EFE8DC" --splashBackgroundColorDark "#EFE8DC" || echo "simge uretimi atlandi"
+          mkdir -p android/app/src/main/res/drawable
+          cp res/drawable/*.xml android/app/src/main/res/drawable/
+          # Android 13+ bildirim izni
+          sed -i 's#</manifest>#    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />\n</manifest>#' android/app/src/main/AndroidManifest.xml
+          # surum numarasi: her derlemede artar (eskisinin uzerine kurulabilsin diye)
+          sed -i -E "s/versionCode [0-9]+/versionCode ${{ github.run_number }}/; s/versionName \"[^\"]*\"/versionName \"1.${{ github.run_number }}\"/" android/app/build.gradle
+          grep -E "versionCode|versionName" android/app/build.gradle
+          npx cap sync android
+
+      - name: APK derle
+        working-directory: app/android
+        run: ./gradlew assembleRelease --no-daemon --stacktrace
+
+      - name: APK'yi imzala
+        env:
+          KS_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+          KS_PASS: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: |
+          BT="$ANDROID_HOME/build-tools/$(ls "$ANDROID_HOME/build-tools" | sort -V | tail -1)"
+          echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/siberradar.keystore"
+          IN=android/app/build/outputs/apk/release/app-release-unsigned.apk
+          "$BT/zipalign" -f -p 4 "$IN" "$RUNNER_TEMP/aligned.apk"
+          "$BT/apksigner" sign --ks "$RUNNER_TEMP/siberradar.keystore" --ks-key-alias siberradar \
+            --ks-pass env:KS_PASS --key-pass env:KS_PASS --out SiberRadar.apk "$RUNNER_TEMP/aligned.apk"
+          "$BT/apksigner" verify --print-certs SiberRadar.apk | head -3
+          rm -f "$RUNNER_TEMP/siberradar.keystore"
+          ls -lh SiberRadar.apk
+
+      - name: Surum olarak yayinla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v1.${{ github.run_number }}" SiberRadar.apk \
+            --title "SiberRadar 1.${{ github.run_number }}" --latest \
+            --notes "Telefonundan bu sayfayı aç, **SiberRadar.apk** dosyasına dokun, indir ve kur. Eski sürümün üzerine kurulur, ilerlemen silinmez."
