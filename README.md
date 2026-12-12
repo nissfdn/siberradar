@@ -8,15 +8,15 @@ saldırı senaryosu, nasıl önlenir ve 3 soruluk test. **Tamamen ücretsiz**: A
 ## Nasıl çalışır?
 
 ```
-GitHub Actions (her saat)          Telefonun
-┌────────────────────────┐        ┌──────────────────────────┐
-│ news_bot.py            │──ntfy──▶ 🔔 Bildirim (ntfy app)   │
-│  • 13 RSS kaynağı      │        │                          │
-│  • CISA KEV listesi    │        │ 📱 SiberRadar uygulaması │
-│  • kritik haber tespiti│──Pages─▶  (ana ekrana eklenmiş)   │
-│  • haber → ders eşleşme│        │  📚 25 ders, test, XP     │
-│    (docs/lessons.json) │        └──────────────────────────┘
-└────────────────────────┘
+GitHub Actions (her saat)              Telefonun (SiberRadar APK)
+┌──────────────────────────┐          ┌───────────────────────────────┐
+│ news_bot.py              │          │ 📱 Haberler, 25 ders, test, XP │
+│  • 13 RSS + CISA KEV     │──Pages──▶│    (news.json'u açılışta çeker)│
+│  • kritik haber tespiti  │          │                               │
+│  • haber → ders eşleşme  │          │ 🔔 Arka plan kontrolü         │
+│  • docs/alerts.json      │──Pages──▶│    (~30 dk'da bir, birkaç KB) │
+└──────────────────────────┘          └───────────────────────────────┘
+GitHub Actions (uygulama değişince) → APK derler, imzalar, Releases'e koyar
 ```
 
 ### 📚 Haberden derse
@@ -36,11 +36,14 @@ olanlar) ve seviyeye göre (Başlangıç / Orta / İleri) tüm dersler durur. He
 **“🎓 Günün dersi”** bildirimi gelir: son 2 günün en çok konuşulan konusu seçilir, dokununca ders açılır.
 Kritik haber bildirimlerinde de “📚 İlgili ders: …” satırı yer alır.
 
-- **Kritik haberler** (zero-day, aktif sömürülen açık, RCE, CVSS 9-10, veri ihlali…) ve
-  **CISA KEV**'e yeni eklenen açıklar → her biri **ayrı ve yüksek öncelikli** bildirim.
-- Diğer yeni haberler → saatte en fazla **bir özet bildirim** (spam yok).
-- Uygulamada: sekmeler (Kritik / Siber / AI / AI Güvenliği / Aktif Sömürü / Kaydedilenler),
-  arama, haber kaydetme, okundu işareti ve kendini geliştirmen için **“Günün kavramı”** kartı.
+- **Bildirimleri uygulamanın kendisi gösterir** (ntfy gibi ayrı bir uygulama gerekmez). Android uygulamayı
+  ~30 dakikada bir birkaç saniyeliğine uyandırır; uygulama küçük `alerts.json` dosyasına bakar:
+  - Yeni **kritik haber** (zero-day, aktif sömürülen açık, RCE, CVSS 9-10, veri ihlali, CISA KEV) → ayrı bildirim
+    (tek seferde en fazla 3, fazlası tek özet).
+  - Her akşam **🎓 Günün dersi** (adınla: “Deniz, günün dersi: XSS”).
+- İlk açılışta **adını sorar**; seni adınla karşılar (Günaydın / İyi akşamlar…).
+- Uygulamada: Akış / Kritik / Öğren / Kayıtlı sekmeleri, arama, haber kaydetme, okundu işareti,
+  **Günün kavramı** kartı ve kavram sözlüğü.
 
 **Kaynaklar:** The Hacker News, BleepingComputer, Krebs on Security, Dark Reading, SecurityWeek,
 CISA Advisories, Schneier, CISA KEV · OpenAI, Google AI, Hugging Face, The Verge AI,
@@ -48,48 +51,28 @@ TechCrunch AI, MIT Technology Review. (`feeds.json`'dan ekleyip çıkarabilirsin
 
 ---
 
-## Kurulum (≈15 dakika)
+## Telefona kurulum
 
-### 1. Telefona ntfy uygulamasını kur
-- Android: Play Store → **ntfy** · iPhone: App Store → **ntfy**
-- Uygulamada **+** → **Subscribe to topic** → sana özel konu adını yaz
-  (ör. `siberradar-` + rastgele harfler). Bu ad bir **parola gibidir**: bilen herkes
-  bildirimlerini görebilir, kimseyle paylaşma.
+1. Telefonda şu adresi aç: **https://github.com/nissfdn/siberradar/releases/latest**
+2. **SiberRadar.apk** dosyasına dokun ve indir.
+3. İndirilen dosyayı aç. Android “bilinmeyen uygulama” izni isterse, sadece o anki uygulamaya
+   (Chrome veya Dosyalar) izin ver; kurulumdan sonra bu izni kapatabilirsin.
+   Play Protect “tanınmayan uygulama” derse **Yine de yükle** de.
+4. Uygulamayı aç, adını yaz, bildirim iznine **İzin ver** de.
+5. (Önerilir) **Ayarlar → Uygulamalar → SiberRadar → Pil → Kısıtlama yok**. Bazı markalar
+   (Xiaomi, Huawei, Samsung) arka plan kontrollerini uyutabilir; bu ayar bildirimlerin gecikmesini önler.
 
-### 2. GitHub'da depo oluştur
-1. [github.com](https://github.com) hesabın yoksa aç.
-2. **New repository** → ad: `siberradar` → **Public** → *Create* (ücretsiz Pages için public olmalı;
-   konu adın gizli “secret” olarak saklandığı için görünmez).
+### Güncelleme
+- **Haberler** her saat kendiliğinden güncellenir; APK'yı yeniden kurmana gerek yok.
+- **Uygulama** (ekranlar, dersler) değişince GitHub yeni bir APK derler ve Releases'e koyar
+  (`APK derle` workflow'u). Yeni APK'yı eskisinin üzerine kurarsın; XP, seri ve kayıtların silinmez.
+- Her APK aynı imza anahtarıyla imzalanır. Anahtar GitHub'da **Secrets** olarak
+  (`ANDROID_KEYSTORE_B64`, `ANDROID_KEYSTORE_PASSWORD`) ve bilgisayarında depo dışındaki
+  yedek klasöründe durur. **Yedeği kaybetme ve kimseyle paylaşma.**
 
-### 3. Dosyaları yükle
-Bu klasörde PowerShell aç ve (`KULLANICI_ADIN` kısmını değiştirerek) çalıştır:
-
-```powershell
-git init -b main
-git add .
-git commit -m "SiberRadar ilk sürüm"
-git remote add origin https://github.com/KULLANICI_ADIN/siberradar.git
-git push -u origin main
-```
-
-### 4. Bildirim konusunu gizli olarak ekle
-Depoda **Settings → Secrets and variables → Actions**:
-- **Secrets** sekmesi → *New repository secret* → Ad: `NTFY_TOPIC`, Değer: 1. adımdaki konu adın.
-
-### 5. Okuyucu uygulamayı yayına al
-- **Settings → Pages** → *Source: Deploy from a branch* → Branch: `main`, klasör: `/docs` → *Save*.
-- Birkaç dakika sonra adresin: `https://KULLANICI_ADIN.github.io/siberradar/`
-- **Settings → Secrets and variables → Actions → Variables** sekmesi → `PAGES_URL` = bu adres
-  (özet bildirimlerine tıklayınca uygulama açılsın diye).
-
-### 6. İlk çalıştırma
-- **Actions** sekmesi → (istenirse workflow'ları etkinleştir) → **Haberleri topla** → **Run workflow**.
-- Telefonuna “✅ Haber botu kuruldu” bildirimi gelmeli. Bundan sonra her saat kendiliğinden çalışır.
-
-### 7. Uygulamayı telefona ekle
-Pages adresini telefonda aç:
-- Android (Chrome): ⋮ menü → **Ana ekrana ekle / Uygulamayı yükle**
-- iPhone (Safari): Paylaş → **Ana Ekrana Ekle**
+### Web sürümü
+Uygulama aynı zamanda **https://nissfdn.github.io/siberradar/** adresinde de çalışır
+(iPhone için Safari → Paylaş → Ana Ekrana Ekle). Web sürümünde arka plan bildirimi yoktur.
 
 ---
 
@@ -100,13 +83,14 @@ Pages adresini telefonda aç:
 | Kaynak ekle/çıkar | `feeds.json` (RSS veya Atom adresi) |
 | Neyin “kritik” sayılacağı | `news_bot.py` → `CRITICAL_PATTERNS` |
 | Çalışma sıklığı | `.github/workflows/news.yml` → `cron` (ör. `17 */2 * * *` = 2 saatte bir) |
-| Tek seferde kaç kritik bildirim | `news_bot.py` → `MAX_CRITICAL_PUSH` |
-| Gece sessizliği | ntfy uygulamasında konu ayarları → bildirim/rahatsız etme ayarları |
+| Tek seferde kaç kritik bildirim | `docs/runner.js` → `MAX_SINGLE` |
+| Kontrol sıklığı (dakika) | `app/capacitor.config.json` → `interval` (Android en az 15) |
+| Gece sessizliği | Telefonun **Rahatsız etme** modu ya da Ayarlar → Bildirimler → SiberRadar |
 | Günün kavramları | `docs/index.html` → `TERMS` listesi |
 | Günün dersi saati | Variables: `DAILY_HOUR` (varsayılan 18, İstanbul saati) |
 | Dersleri düzenle / yeni ders ekle | `docs/lessons.json` (`anahtar` = habere eşleşme kalıbı; dosyadaki sıra önceliktir) |
 
-Yerelde denemek için (bildirim göndermeden ekrana yazar):
+Yerelde denemek için (dosyalara yazmadan özet basar):
 
 ```powershell
 python news_bot.py --dry-run
