@@ -1,7 +1,71 @@
 {
- "updated": "2026-12-13T06:25:50+00:00",
+ "updated": "2026-12-13T22:50:29+00:00",
  "errors": {},
  "items": [
+  {
+   "id": "8f5741f38e620522",
+   "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+   "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+   "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-13T21:51:05+00:00"
+  },
+  {
+   "id": "602f3ea3b04b6803",
+   "title": "Claude users’ biggest request is AI safety",
+   "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-13T19:33:17+00:00"
+  },
+  {
+   "id": "392619e752cb566f",
+   "title": "There’s more to the AI viking slop that’s circulating the internet",
+   "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-13T16:00:00+00:00"
+  },
+  {
+   "id": "ee9febba20f1564c",
+   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+   "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+   "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-13T15:26:13+00:00"
+  },
+  {
+   "id": "4d64bf9561c2cf8d",
+   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-13T15:00:00+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "56a924eb7a65c88e",
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volex…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-13T06:14:43+00:00",
+   "ders": "backdoor"
+  },
   {
    "id": "1092c7a737a34361",
    "title": "Google may have paused its work with data labeling startup Mercor",
@@ -276,7 +340,7 @@
    "id": "9a083be75ede1562",
    "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
    "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
-   "summary": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
+   "summary": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
    "source": "Dark Reading",
    "category": "security",
    "tags": [],
@@ -2361,7 +2425,7 @@
    "id": "19945d1a6ce4dfc0",
    "title": "A Security Skeptic's Guide to Frontier Model Speculation",
    "link": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
-   "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
+   "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models. More issues will surface, but don't panic.",
    "source": "Dark Reading",
    "category": "security",
    "tags": [
@@ -2820,9 +2884,9 @@
   },
   {
    "id": "ef90db223412a48c",
-   "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+   "title": "ArtexPot Looks to Turn Tables on AI Pen-Testing Tool",
    "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
-   "summary": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+   "summary": "Researchers have developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
    "source": "Dark Reading",
    "category": "security",
    "tags": [
