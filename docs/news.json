@@ -1,7 +1,73 @@
 {
- "updated": "2026-12-12T15:35:10+00:00",
+ "updated": "2026-12-13T06:25:50+00:00",
  "errors": {},
  "items": [
+  {
+   "id": "1092c7a737a34361",
+   "title": "Google may have paused its work with data labeling startup Mercor",
+   "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-12T20:50:56+00:00"
+  },
+  {
+   "id": "1221b6ac423178de",
+   "title": "Researchers derailed AI cyberattacks with video games",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers le…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-12T19:13:34+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "2f46df91b6db5113",
+   "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "link": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-12T18:00:00+00:00"
+  },
+  {
+   "id": "d39a5d4bbfae4ef8",
+   "title": "EVE Online data breach exposes players' real-world identities",
+   "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+   "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-12T17:50:56+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "77edadc1211cf3ff",
+   "title": "OpenAI reportedly sees major revenue slowdown",
+   "link": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-12T17:27:55+00:00"
+  },
+  {
+   "id": "be3cd8a1227feda5",
+   "title": "OpenAI’s new water and power numbers are missing the big picture",
+   "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours …",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-12T17:24:57+00:00"
+  },
   {
    "id": "eb2a7f886e20d335",
    "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",

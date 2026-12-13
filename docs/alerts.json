@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-12T15:35:10+00:00",
+ "updated": "2026-12-13T06:25:50+00:00",
  "critical": [
+  {
+   "id": "d39a5d4bbfae4ef8",
+   "title": "EVE Online data breach exposes players' real-world identities",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
   {
    "id": "d304b035c868e58d",
    "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
@@ -144,22 +152,6 @@
    "kev": false,
    "ders": "kod-enjeksiyonu",
    "konu": "Uzaktan kod çalıştırma (RCE)"
-  },
-  {
-   "id": "226662514f447c08",
-   "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "yetki-yukseltme",
-   "konu": "Yetki yükseltme (Privilege escalation)"
-  },
-  {
-   "id": "3a4281ecb508da86",
-   "title": "CVE-2026-136858: JetBrains TeamCity — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "phishing",
-   "konu": "Oltalama (Phishing)"
   }
  ],
  "daily": {
