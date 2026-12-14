@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-13T22:50:29+00:00",
+ "updated": "2026-12-14T10:44:56+00:00",
  "critical": [
+  {
+   "id": "35d88e5af934db76",
+   "title": "Deloitte discloses data breach affecting employee payroll info",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
+  {
+   "id": "0d972e5b3035891f",
+   "title": "Five European Airlines Disclose Customer Data Breaches",
+   "source": "SecurityWeek",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
+  {
+   "id": "17c50380101bd944",
+   "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "zero-day",
+   "konu": "Zero-day ve yama yönetimi"
+  },
+  {
+   "id": "3e56e12bb5cf3228",
+   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "backdoor",
+   "konu": "Arka kapılar ve kalıcılık"
+  },
+  {
+   "id": "42c9ac6e168d1465",
+   "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "zero-day",
+   "konu": "Zero-day ve yama yönetimi"
+  },
   {
    "id": "d39a5d4bbfae4ef8",
    "title": "EVE Online data breach exposes players' real-world identities",
@@ -48,46 +88,6 @@
    "kev": false,
    "ders": "veri-ihlali",
    "konu": "Veri ihlali"
-  },
-  {
-   "id": "5d221824c4b53e9f",
-   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "ai-guvenligi",
-   "konu": "Yapay zekâ modellerinin güvenliği"
-  },
-  {
-   "id": "1108d4cb65c7c097",
-   "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "apt",
-   "konu": "Devlet destekli saldırganlar (APT)"
-  },
-  {
-   "id": "a51ebae2e51f3e13",
-   "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "auth-bypass",
-   "konu": "Kimlik doğrulama ve yetki atlatma"
-  },
-  {
-   "id": "9675ffafb6dabb79",
-   "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "kod-enjeksiyonu",
-   "konu": "Uzaktan kod çalıştırma (RCE)"
-  },
-  {
-   "id": "4f084cefd8373b1f",
-   "title": "CVE-2026-140097: Vite Vite — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "kod-enjeksiyonu",
-   "konu": "Uzaktan kod çalıştırma (RCE)"
   }
  ],
  "daily": {
