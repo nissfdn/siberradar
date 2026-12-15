@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-14T10:44:56+00:00",
+ "updated": "2026-12-15T08:39:16+00:00",
  "critical": [
+  {
+   "id": "4941ee6ec4763a8e",
+   "title": "Barnes & Noble discloses data breach exposing customer info",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
+  {
+   "id": "a0ba47e25fe0a8bf",
+   "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "backdoor",
+   "konu": "Arka kapılar ve kalıcılık"
+  },
+  {
+   "id": "8b4c150c767e6708",
+   "title": "Official Windows Mailbird installer compromised to push malware",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "zararli-yazilim",
+   "konu": "Zararlı yazılım ve bilgi hırsızları"
+  },
+  {
+   "id": "0d092bdeb2f413ba",
+   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "cve-okuma",
+   "konu": "Bir açık haberini nasıl okursun?"
+  },
+  {
+   "id": "3992292084d6774e",
+   "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "backdoor",
+   "konu": "Arka kapılar ve kalıcılık"
+  },
+  {
+   "id": "31e7110cd77f6797",
+   "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+   "source": "SecurityWeek",
+   "kev": false,
+   "ders": "auth-bypass",
+   "konu": "Kimlik doğrulama ve yetki atlatma"
+  },
+  {
+   "id": "2e4e0e7733c5d12f",
+   "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "zararli-yazilim",
+   "konu": "Zararlı yazılım ve bilgi hırsızları"
+  },
+  {
+   "id": "1ac1c1c88ca960d7",
+   "title": "MedCom Solutions Data Breach Affects 500,000 People",
+   "source": "SecurityWeek",
+   "kev": false,
+   "ders": "tedarik-zinciri",
+   "konu": "Tedarik zinciri saldırısı"
+  },
+  {
+   "id": "6e879cc02750c3e2",
+   "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+   "source": "SecurityWeek",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
   {
    "id": "35d88e5af934db76",
    "title": "Deloitte discloses data breach affecting employee payroll info",
@@ -56,38 +128,6 @@
    "kev": false,
    "ders": "backdoor",
    "konu": "Arka kapılar ve kalıcılık"
-  },
-  {
-   "id": "4de1312a6e4ea174",
-   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
-  },
-  {
-   "id": "cd1b6540d11ada62",
-   "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
-   "source": "Dark Reading",
-   "kev": false,
-   "ders": "cve-okuma",
-   "konu": "Bir açık haberini nasıl okursun?"
-  },
-  {
-   "id": "b3ddc07874c36089",
-   "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "tedarik-zinciri",
-   "konu": "Tedarik zinciri saldırısı"
-  },
-  {
-   "id": "4939b7216228d009",
-   "title": "Avant Data Breach Impacts Close to 11 Million People",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
   }
  ],
  "daily": {

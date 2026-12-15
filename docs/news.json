@@ -1,7 +1,593 @@
 {
- "updated": "2026-12-14T10:44:56+00:00",
+ "updated": "2026-12-15T08:39:16+00:00",
  "errors": {},
  "items": [
+  {
+   "id": "c5bd04e3d0a0d901",
+   "title": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
+   "link": "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/",
+   "summary": "Israeli youngsters are conscripted into the Israel Defense Forces for a period of 32 months. Alon Noy stayed for around 150 months. The post Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-15T07:56:38+00:00"
+  },
+  {
+   "id": "b15295eb6df21177",
+   "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
+   "link": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
+   "summary": "SØPHIA is an Android app that detects undercover police cars by their electromagnetic broadcasting: More details from the dev: “SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supp…",
+   "source": "Schneier on Security",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-15T07:52:57+00:00",
+   "ders": "mobil"
+  },
+  {
+   "id": "4941ee6ec4763a8e",
+   "title": "Barnes & Noble discloses data breach exposing customer info",
+   "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+   "summary": "US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-15T07:29:12+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "aa83af113eb30d38",
+   "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+   "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+   "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-15T00:46:47+00:00"
+  },
+  {
+   "id": "01529c92313317c7",
+   "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+   "summary": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
+   "source": "Dark Reading",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-14T22:32:08+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "a0ba47e25fe0a8bf",
+   "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+   "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-14T21:56:54+00:00",
+   "ders": "backdoor"
+  },
+  {
+   "id": "91f25bb73689731a",
+   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+   "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "summary": "",
+   "source": "Hugging Face",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-14T21:49:44+00:00"
+  },
+  {
+   "id": "8b4c150c767e6708",
+   "title": "Official Windows Mailbird installer compromised to push malware",
+   "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+   "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-14T20:59:49+00:00",
+   "ders": "zararli-yazilim"
+  },
+  {
+   "id": "f3c1d6a9e2d94859",
+   "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
+   "summary": "The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.",
+   "source": "Dark Reading",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-14T20:49:59+00:00",
+   "ders": "phishing"
+  },
+  {
+   "id": "c4d283eb67132a0e",
+   "title": "AI fan films have none of their low-budget predecessors’ human charm",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+   "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the lat…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-14T20:44:15+00:00"
+  },
+  {
+   "id": "84ba1eb00f3040a1",
+   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+   "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+   "summary": "Perplexity's pivot to enterprise AI is working.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-14T20:41:52+00:00"
+  },
+  {
+   "id": "596894ac2d3e333e",
+   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "link": "https://openai.com/index/norad-tracks-santa-2026",
+   "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+   "source": "OpenAI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-14T20:00:00+00:00"
+  },
+  {
+   "id": "dd0a1ccf9ed935bc",
+   "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+   "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+   "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-14T19:38:11+00:00"
+  },
+  {
+   "id": "a88f38f77d6d1d53",
+   "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+   "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, …",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-14T19:34:24+00:00"
+  },
+  {
+   "id": "91f91bd975c7e8bb",
+   "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+   "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+   "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-14T19:32:28+00:00"
+  },
+  {
+   "id": "0d092bdeb2f413ba",
+   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+   "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-14T19:32:22+00:00",
+   "ders": "cve-okuma"
+  },
+  {
+   "id": "6766033d8d609575",
+   "title": "Apple’s iOS 27.3 update expands Siri AI",
+   "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+   "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, wit…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-14T18:32:19+00:00"
+  },
+  {
+   "id": "568ba423a4c2f3bd",
+   "title": "Apple is delaying Siri Recap and Live Rewind",
+   "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+   "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback fr…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-14T18:24:00+00:00"
+  },
+  {
+   "id": "f87c9385f8d3d058",
+   "title": "The AI clone economy",
+   "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys),…",
+   "source": "MIT Tech Review AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-14T18:07:49+00:00"
+  },
+  {
+   "id": "250fe17bbcbb989e",
+   "title": "Meet Skydive",
+   "link": "https://openai.com/index/meet-skydive",
+   "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+   "source": "OpenAI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-14T18:00:00+00:00"
+  },
+  {
+   "id": "6b47347d51fbf3ad",
+   "title": "Is insurance the answer?",
+   "link": "https://openai.com/index/is-insurance-the-answer",
+   "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+   "source": "OpenAI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-14T18:00:00+00:00"
+  },
+  {
+   "id": "ae77276cff230bae",
+   "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+   "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+   "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the com…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-14T17:37:01+00:00"
+  },
+  {
+   "id": "58079d2cbe56325c",
+   "title": "Upcoming Speaking Engagements",
+   "link": "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
+   "summary": "This is a current list of where and when I am scheduled to speak: I’m speaking at Capricon 47 in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th. The list is maintained on this page .",
+   "source": "Schneier on Security",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-14T17:10:06+00:00"
+  },
+  {
+   "id": "9fcdb2188011bf2f",
+   "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+   "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+   "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in …",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-14T17:01:55+00:00",
+   "ders": "phishing"
+  },
+  {
+   "id": "5194aaaa867e3d84",
+   "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+   "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+   "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-14T17:00:00+00:00"
+  },
+  {
+   "id": "9c625edf745daf76",
+   "title": "Google’s new Gemini agent takes on Muse and Instinct",
+   "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-14T17:00:00+00:00"
+  },
+  {
+   "id": "1f785d3760824dba",
+   "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+   "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+   "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on …",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-14T16:52:05+00:00",
+   "ders": "ransomware"
+  },
+  {
+   "id": "beb531d9ede50fce",
+   "title": "Gemini AI is getting a Muse-like agentic makeover",
+   "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+   "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gate…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-14T16:49:08+00:00"
+  },
+  {
+   "id": "898ba13ce58d7a3c",
+   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+   "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+   "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [..…",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-14T16:36:17+00:00",
+   "ders": "ransomware"
+  },
+  {
+   "id": "841bfb967b9d5175",
+   "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+   "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+   "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of c…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-14T15:40:17+00:00"
+  },
+  {
+   "id": "3992292084d6774e",
+   "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+   "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+   "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some ha…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-14T15:37:39+00:00",
+   "ders": "backdoor"
+  },
+  {
+   "id": "dfc31c910864cb04",
+   "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
+   "summary": "A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far.",
+   "source": "Dark Reading",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-14T15:33:19+00:00",
+   "ders": "tedarik-zinciri"
+  },
+  {
+   "id": "be3cd8a1227feda5",
+   "title": "OpenAI’s new water and power numbers are missing the big picture",
+   "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours …",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-14T15:16:47+00:00"
+  },
+  {
+   "id": "764fda784ae2921f",
+   "title": "Stack Overflow’s boss insists it isn’t dying",
+   "link": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+   "summary": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are n…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-14T15:05:50+00:00"
+  },
+  {
+   "id": "147f053cda64f0a9",
+   "title": "Backup is now a security control: Building the 2027 MSP stack",
+   "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+   "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. […",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-14T15:01:11+00:00",
+   "ders": "ransomware"
+  },
+  {
+   "id": "b39a79c95080f1d2",
+   "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+   "link": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
+   "summary": "Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government. The post Suspected Kazu Ransomware Operator Arrested in Morocco appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-14T14:27:10+00:00",
+   "ders": "ransomware"
+  },
+  {
+   "id": "c66761e38d579d85",
+   "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
+   "link": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
+   "summary": "The company has observed an increase in AI-assisted intrusion attempts but has not specifically attributed the incidents to AI. The post Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-14T14:20:20+00:00"
+  },
+  {
+   "id": "866887b8bf38059e",
+   "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+   "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-14T14:04:56+00:00",
+   "ders": "phishing"
+  },
+  {
+   "id": "31e7110cd77f6797",
+   "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
+   "link": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
+   "summary": "Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution. The post Critical Vite Vulnerability Exploited Before CVE Publication appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-14T13:30:05+00:00",
+   "ders": "auth-bypass"
+  },
+  {
+   "id": "2e4e0e7733c5d12f",
+   "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
+   "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+   "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confi…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-14T13:16:33+00:00",
+   "ders": "zararli-yazilim"
+  },
+  {
+   "id": "44d4ce5377d12013",
+   "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+   "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+   "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly i…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-14T13:16:08+00:00",
+   "ders": "zararli-yazilim"
+  },
+  {
+   "id": "2c60047e90684b90",
+   "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+   "summary": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-14T12:53:26+00:00",
+   "ders": "zero-day"
+  },
+  {
+   "id": "3c502d57a017c198",
+   "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
+   "link": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
+   "summary": "The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits. The post Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-14T12:53:15+00:00"
+  },
+  {
+   "id": "1ac1c1c88ca960d7",
+   "title": "MedCom Solutions Data Breach Affects 500,000 People",
+   "link": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+   "summary": "Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider. The post MedCom Solutions Data Breach Affects 500,000 People appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-14T12:19:01+00:00",
+   "ders": "tedarik-zinciri"
+  },
+  {
+   "id": "6e879cc02750c3e2",
+   "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+   "link": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+   "summary": "In September, a threat actor accessed Deloitte’s payroll records, which contain employees’ personal and financial information. The post Deloitte Notifies US Employees of Payroll Data Breach appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-14T12:06:52+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "366391dfd5e0a8e6",
+   "title": "AI Solves J.O. Mauborgone’s 1915 Cipher",
+   "link": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
+   "summary": "Another historical cipher is solved using AI. The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth; the school circulated …",
+   "source": "Schneier on Security",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-14T12:05:32+00:00"
+  },
+  {
+   "id": "2695eb3bd9fb881e",
+   "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+   "link": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+   "summary": "This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. …",
+   "source": "CISA Advisories",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-14T12:00:00+00:00",
+   "ders": "tedarik-zinciri"
+  },
+  {
+   "id": "763f7b94f11864e5",
+   "title": "Preserving human understanding in the age of superintelligence",
+   "link": "https://openai.com/index/preserving-human-understanding",
+   "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+   "source": "OpenAI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-14T12:00:00+00:00"
+  },
+  {
+   "id": "b498d000705fa838",
+   "title": "Microsoft says December security updates may fail on some PCs",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+   "summary": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-14T11:46:23+00:00",
+   "ders": "zero-day"
+  },
+  {
+   "id": "7c671f72088225d3",
+   "title": "Your CI/CD Pipeline Has Production Access. Who Controls It?",
+   "link": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
+   "summary": "CI/CD pipeline security requires controlling who can modify workflows, which production systems jobs can access and how deployment credentials are used. CI/CD workflows with production access should be governed like any other privileged identity. A typical deployment job might r…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-14T11:40:03+00:00"
+  },
+  {
+   "id": "5ff47bf4859482d9",
+   "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+   "link": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+   "summary": "A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS. The post US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-14T11:03:06+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "7ee9d368aae004f3",
+   "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
+   "link": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
+   "summary": "The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply. The post British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-14T11:00:00+00:00"
+  },
+  {
+   "id": "e79eb756a4d3f885",
+   "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+   "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+   "summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company ca…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-14T10:59:08+00:00",
+   "ders": "zararli-yazilim"
+  },
   {
    "id": "35d88e5af934db76",
    "title": "Deloitte discloses data breach affecting employee payroll info",
@@ -113,6 +699,36 @@
    "ders": "zero-day"
   },
   {
+   "id": "b14c2b6f4293d599",
+   "title": "How teams across MIXI build software with Codex",
+   "link": "https://openai.com/business/customer-stories/mixi-codex",
+   "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+   "source": "OpenAI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-14T00:00:00+00:00"
+  },
+  {
+   "id": "9c6dcac455d4dd97",
+   "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+   "link": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+   "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+   "source": "OpenAI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-14T00:00:00+00:00"
+  },
+  {
+   "id": "e7d1442e165695bf",
+   "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+   "link": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+   "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+   "source": "OpenAI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-14T00:00:00+00:00"
+  },
+  {
    "id": "8f5741f38e620522",
    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
    "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
@@ -136,6 +752,16 @@
    "id": "392619e752cb566f",
    "title": "There’s more to the AI viking slop that’s circulating the internet",
    "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-13T16:00:00+00:00"
+  },
+  {
+   "id": "81c6dac764a08b66",
+   "title": "There’s more to the AI Viking slop that’s circulating on the internet",
+   "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
    "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
    "source": "TechCrunch AI",
    "category": "ai",
@@ -178,7 +804,7 @@
   },
   {
    "id": "1092c7a737a34361",
-   "title": "Google may have paused its work with data labeling startup Mercor",
+   "title": "Google may have paused its work with data-labeling startup Mercor",
    "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
    "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
    "source": "TechCrunch AI",
@@ -231,16 +857,6 @@
    "category": "ai",
    "tags": [],
    "published": "2026-12-12T17:27:55+00:00"
-  },
-  {
-   "id": "be3cd8a1227feda5",
-   "title": "OpenAI’s new water and power numbers are missing the big picture",
-   "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-   "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours …",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-12T17:24:57+00:00"
   },
   {
    "id": "eb2a7f886e20d335",
@@ -350,16 +966,6 @@
    "published": "2026-12-11T23:13:05+00:00"
   },
   {
-   "id": "c4d283eb67132a0e",
-   "title": "AI fan films have none of their low-budget predecessors’ human charm",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-   "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the lat…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-11T22:14:33+00:00"
-  },
-  {
    "id": "04627befd7b67328",
    "title": "Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean",
    "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
@@ -373,7 +979,7 @@
    "id": "7576f24162a61003",
    "title": "International Police Take Down Chaos Ransomware, Arrest 4",
    "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-   "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+   "summary": "It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members.",
    "source": "Dark Reading",
    "category": "security",
    "tags": [],
@@ -448,9 +1054,9 @@
   },
   {
    "id": "9a083be75ede1562",
-   "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
+   "title": "GitHub Tightens Security for Development Workflows, but Threats Persist",
    "link": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
-   "summary": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
+   "summary": "GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
    "source": "Dark Reading",
    "category": "security",
    "tags": [],
@@ -1421,7 +2027,7 @@
    "id": "a248d9f05fd70f8f",
    "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
-   "summary": "Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on Micr…",
+   "summary": "Update December 14, 2026: CISA has updated this Alert to include new guidance from Microsoft on the exploitation of these vulnerabilities and steps to take if compromised. Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition …",
    "source": "CISA Advisories",
    "category": "security",
    "tags": [],
@@ -2596,17 +3202,6 @@
     "ai-guvenlik"
    ],
    "published": "2026-12-04T14:14:58+00:00"
-  },
-  {
-   "id": "b15295eb6df21177",
-   "title": "Detecting Police Cars Using Wi-Fi and Bluetooth",
-   "link": "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
-   "summary": "SØPHIA is an Android app that detects undercover police cars by their electromagnetic broadcasting: More details from the dev: “SØPHIA observes wireless information available to your phone. Some drones, cameras, vehicles, and other equipment may be observable when they emit supp…",
-   "source": "Schneier on Security",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-04T12:02:54+00:00",
-   "ders": "mobil"
   },
   {
    "id": "e5bffe57f495b981",
