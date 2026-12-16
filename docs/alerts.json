@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-16T04:19:08+00:00",
+ "updated": "2026-12-16T15:57:53+00:00",
  "critical": [
+  {
+   "id": "bcce8936e7bfc936",
+   "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "kod-enjeksiyonu",
+   "konu": "Uzaktan kod çalıştırma (RCE)"
+  },
+  {
+   "id": "33b1db43646da4ac",
+   "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "auth-bypass",
+   "konu": "Kimlik doğrulama ve yetki atlatma"
+  },
+  {
+   "id": "5f79b1219512982b",
+   "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
+   "source": "SecurityWeek",
+   "kev": false,
+   "ders": "auth-bypass",
+   "konu": "Kimlik doğrulama ve yetki atlatma"
+  },
   {
    "id": "8d286c5d2a39445b",
    "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
@@ -136,36 +160,12 @@
    "kev": false,
    "ders": "cve-okuma",
    "konu": "Bir açık haberini nasıl okursun?"
-  },
-  {
-   "id": "3992292084d6774e",
-   "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "backdoor",
-   "konu": "Arka kapılar ve kalıcılık"
-  },
-  {
-   "id": "31e7110cd77f6797",
-   "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "auth-bypass",
-   "konu": "Kimlik doğrulama ve yetki atlatma"
-  },
-  {
-   "id": "2e4e0e7733c5d12f",
-   "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "zararli-yazilim",
-   "konu": "Zararlı yazılım ve bilgi hırsızları"
   }
  ],
  "daily": {
-  "date": "2026-12-12",
-  "id": "ai-guvenligi",
-  "konu": "Yapay zekâ modellerinin güvenliği",
-  "text": "Yapay zekâ sistemleri yeni saldırı türleri getirir: güvenlik kurallarını aşmaya çalışan 'jailbreak', eğitim verisini boz… Bu konu son 2 günde 5 haberde geçti."
+  "date": "2026-12-16",
+  "id": "auth-bypass",
+  "konu": "Kimlik doğrulama ve yetki atlatma",
+  "text": "Bu açıklar, saldırganın giriş yapmadan veya kendi yetkisinin ötesinde işlem yapabilmesine yol açar. Örneğin bir yönetim … Bu konu son 2 günde 8 haberde geçti."
  }
 }
