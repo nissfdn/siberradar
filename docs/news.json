@@ -1,16 +1,301 @@
 {
- "updated": "2026-12-16T15:57:53+00:00",
+ "updated": "2026-12-16T23:03:04+00:00",
  "errors": {},
  "items": [
   {
+   "id": "fe64bcefc279755e",
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-16T22:32:21+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "0254b078945f9157",
+   "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+   "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+   "summary": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
+   "source": "Dark Reading",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-16T22:23:17+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "d475ccd61a368a39",
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-16T22:01:11+00:00",
+   "ders": "zero-day"
+  },
+  {
+   "id": "0e570f4b2e8a199a",
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+   "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-16T21:37:40+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "c958c4d0f87efd4c",
+   "title": "State AGs say they don’t need new laws to rein in frontier AI",
+   "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+   "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-16T20:48:54+00:00"
+  },
+  {
+   "id": "15568c30b1427a15",
+   "title": "Resy dining reservation service taken offline after security incident",
+   "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+   "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-16T20:46:03+00:00"
+  },
+  {
+   "id": "05223b703a89e957",
+   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+   "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-16T20:42:34+00:00",
+   "ders": "auth-bypass"
+  },
+  {
+   "id": "9762098f81f115f5",
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-16T20:40:00+00:00"
+  },
+  {
+   "id": "548c8e1007f2fd37",
+   "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+   "summary": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
+   "source": "Dark Reading",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-16T20:38:20+00:00",
+   "ders": "zararli-yazilim"
+  },
+  {
+   "id": "24e793dbe03aa6fc",
+   "title": "Muse arrives on Meta AI glasses in the US",
+   "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-16T20:38:07+00:00"
+  },
+  {
+   "id": "2d5e1291902f1cd0",
+   "title": "Google scraps plan to force schools to allow AI summaries to use search",
+   "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+   "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let sc…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-16T20:13:54+00:00"
+  },
+  {
+   "id": "69f115acb15eaa53",
+   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+   "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-14593…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-16T19:26:51+00:00",
+   "ders": "yetki-yukseltme"
+  },
+  {
+   "id": "c819d0ec677506c6",
+   "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+   "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+   "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-16T19:13:34+00:00"
+  },
+  {
+   "id": "b8d645fae3361806",
+   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+   "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-16T19:04:36+00:00",
+   "ders": "kod-enjeksiyonu"
+  },
+  {
+   "id": "85e7263061ac3e81",
+   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-16T18:49:03+00:00",
+   "ders": "kod-enjeksiyonu"
+  },
+  {
+   "id": "b58f395e0bf10354",
+   "title": "OpenAI thinks AI agents need to get simpler",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+   "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle rea…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-16T18:36:51+00:00"
+  },
+  {
+   "id": "d48dfdfb3e97620c",
+   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+   "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+   "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-16T18:15:05+00:00",
+   "ders": "yetki-yukseltme"
+  },
+  {
+   "id": "ea7daf6e72e11bfe",
+   "title": "You can talk to Muse on Meta’s AI smart glasses now",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+   "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping,…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-16T18:00:15+00:00"
+  },
+  {
+   "id": "14a15c302f35bf37",
+   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+   "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+   "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-16T18:00:00+00:00"
+  },
+  {
+   "id": "db43181a3d671b1e",
+   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-16T17:39:53+00:00"
+  },
+  {
+   "id": "9aeecdebea99c6ef",
+   "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+   "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+   "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to …",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-16T17:00:55+00:00",
+   "ders": "backdoor"
+  },
+  {
+   "id": "6d181fbae6884077",
+   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+   "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+   "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the mai…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-16T16:56:17+00:00",
+   "ders": "sir-sizintisi"
+  },
+  {
+   "id": "b11e4ef71bd8d2d6",
+   "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
+   "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+   "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows CHKDSK operation. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-16T16:46:07+00:00"
+  },
+  {
+   "id": "49d14c1f92e54aec",
+   "title": "Advancing frontier cyber defense with Gemini Titanium",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "summary": "Gemini Titanium logo on a metallic blue background",
+   "source": "Google AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-16T16:00:00+00:00"
+  },
+  {
    "id": "09e0afba4943c19e",
-   "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
+   "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
    "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
    "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
    "source": "TechCrunch AI",
    "category": "ai",
    "tags": [],
    "published": "2026-12-16T15:54:58+00:00"
+  },
+  {
+   "id": "e4df2e47d58da60e",
+   "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+   "summary": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
+   "source": "Dark Reading",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-16T15:48:55+00:00",
+   "ders": "phishing"
   },
   {
    "id": "abd11cb3bd40f8e3",
@@ -42,6 +327,19 @@
    "tags": [],
    "published": "2026-12-16T15:28:51+00:00",
    "ders": "auth-bypass"
+  },
+  {
+   "id": "e6870311d610386d",
+   "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+   "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+   "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was fi…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-16T15:16:11+00:00",
+   "ders": "backdoor"
   },
   {
    "id": "d258602b7feeb718",
@@ -178,7 +476,7 @@
    "id": "d0b6930b6246aa5a",
    "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
    "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-   "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux s…",
+   "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system …",
    "source": "The Hacker News",
    "category": "security",
    "tags": [],
@@ -215,6 +513,17 @@
    "tags": [],
    "published": "2026-12-16T12:03:36+00:00",
    "ders": "ai-guvenligi"
+  },
+  {
+   "id": "5699739de2726f27",
+   "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+   "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerab…",
+   "source": "CISA Advisories",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-16T12:00:00+00:00",
+   "ders": "auth-bypass"
   },
   {
    "id": "0c4016648d8053a9",
@@ -394,7 +703,7 @@
    "id": "bdbf3bef21229869",
    "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
    "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-   "summary": "Muse app will be available only on iOS in India at launch",
+   "summary": "The Muse app will be available only on iOS in India at launch.",
    "source": "TechCrunch AI",
    "category": "ai",
    "tags": [],
@@ -443,6 +752,326 @@
    "category": "ai",
    "tags": [],
    "published": "2026-12-16T00:00:00+00:00"
+  },
+  {
+   "id": "4c652b4198480763",
+   "title": "How Brex is testing Daybreak to speed up security reviews",
+   "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+   "source": "OpenAI",
+   "category": "ai",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-16T00:00:00+00:00"
+  },
+  {
+   "id": "99f4018f67cbead6",
+   "title": "CVE-2022-32793: Apple Multiple Products — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
+   "summary": "Apple Multiple Products Out-of-Bounds Write Vulnerability. Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory. Önerilen eylem: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see …",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-16T00:00:00+00:00",
+   "ders": "mobil"
+  },
+  {
+   "id": "a940ace2b33c4e45",
+   "title": "CVE-2022-26771: Apple Multiple Products — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
+   "summary": "Apple Multiple Products Out-of-Bounds Write Vulnerability. Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator. Önerilen eylem: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-16T00:00:00+00:00",
+   "ders": "kod-enjeksiyonu"
+  },
+  {
+   "id": "f69fc4843ca8924e",
+   "title": "CVE-2024-3157: Google Chromium — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
+   "summary": "Google Chromium Out-of-Bounds Write Vulnerability. Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome,…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-16T00:00:00+00:00",
+   "ders": "yetki-yukseltme"
+  },
+  {
+   "id": "92c66f9dfb1ab196",
+   "title": "CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
+   "summary": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability. SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation co…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-16T00:00:00+00:00",
+   "ders": "auth-bypass"
+  },
+  {
+   "id": "440d75661206c144",
+   "title": "CVE-2025-29927: Vercel Next.js — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
+   "summary": "Vercel Next.js Improper Authorization Vulnerability. \"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources. Önerilen eylem: Apply mitigations per vendor instructions, follow applicable BOD 2…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-16T00:00:00+00:00",
+   "ders": "auth-bypass"
+  },
+  {
+   "id": "d78e3d7635390a89",
+   "title": "CVE-2026-86934: Claris FileMaker Server — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
+   "summary": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability. Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface. Önerilen eylem: Apply mitigations in accordance with vendor instru…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-16T00:00:00+00:00",
+   "ders": "cve-okuma"
+  },
+  {
+   "id": "c0bd8f701c3f7e60",
+   "title": "CVE-2026-58072: Veeam Service Provider Console — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
+   "summary": "Veeam Service Provider Console Path Traversal Vulnerability. Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution. Önerilen eylem: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security U…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-16T00:00:00+00:00",
+   "ders": "path-traversal"
+  },
+  {
+   "id": "6ffd618a5d0faa13",
+   "title": "CVE-2026-58073: Veeam Service Provider Console — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
+   "summary": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability. Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials. Önerilen eylem: Apply mitigations in accordance with vendor instructi…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-16T00:00:00+00:00",
+   "ders": "deepfake"
+  },
+  {
+   "id": "60d9b7cc35fe0c6c",
+   "title": "CVE-2026-41225: F5 BIG-IP — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
+   "summary": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability. F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands. Önerilen eylem: Apply mitigations in accordance with vendor instructions, ensuring compliance with CIS…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-16T00:00:00+00:00",
+   "ders": "kod-enjeksiyonu"
+  },
+  {
+   "id": "b953bf9ff2b46490",
+   "title": "CVE-2025-54249: Adobe Experience Manager — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
+   "summary": "Adobe Experience Manager Server-Side Request Forgery Vulnerability. Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access Önerilen eylem: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-16T00:00:00+00:00",
+   "ders": "ssrf"
+  },
+  {
+   "id": "676734c04f15d126",
+   "title": "CVE-2025-4576: Liferay Portal and DXP — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
+   "summary": "Liferay Portal and DXP Cross-Site Scripting Vulnerability. Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser. Önerilen eylem: Apply mitigations in accordance with vendor instruction…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-16T00:00:00+00:00",
+   "ders": "xss"
+  },
+  {
+   "id": "7bc1b1c69f3690b5",
+   "title": "CVE-2025-4123: Grafana Grafana — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
+   "summary": "Grafana Cross-Site Scripting and Open Redirect Vulnerability. Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect co…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-16T00:00:00+00:00",
+   "ders": "xss"
+  },
+  {
+   "id": "1fb59d90a35064d8",
+   "title": "CVE-2025-4388: Liferay Portal and DXP — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
+   "summary": "Liferay Portal and DXP Cross-Site Scripting Vulnerability. Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser. Önerilen eylem: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-16T00:00:00+00:00",
+   "ders": "xss"
+  },
+  {
+   "id": "dae95701b226f1ec",
+   "title": "CVE-2025-46337: ADOdb ADOdb — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
+   "summary": "ADOdb SQL Injection Vulnerability. ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method. Önerilen eylem: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing S…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-16T00:00:00+00:00",
+   "ders": "sql-injection"
+  },
+  {
+   "id": "cbedae5893ab0dd8",
+   "title": "CVE-2024-38474: Apache HTTP Server — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
+   "summary": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability. Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-16T00:00:00+00:00",
+   "ders": "kod-enjeksiyonu"
+  },
+  {
+   "id": "943d305b57654afd",
+   "title": "CVE-2024-25608: Liferay Portal and DXP — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
+   "summary": "Liferay Portal and DXP Open Redirect Vulnerability. Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL. Önerilen eylem: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see UR…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-16T00:00:00+00:00",
+   "ders": "cve-okuma"
+  },
+  {
+   "id": "db6bfefd543a233b",
+   "title": "CVE-2024-37152: Argo Project Argo CD — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
+   "summary": "Argo Project Argo CD Improper Authentication Vulnerability. Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting. Önerilen eylem: Apply mitigations in accordance with vendor instructions, ensuring c…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-16T00:00:00+00:00",
+   "ders": "auth-bypass"
+  },
+  {
+   "id": "bb02b7671e0e90e4",
+   "title": "CVE-2023-45648: Apache Tomcat — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
+   "summary": "Apache Tomcat Improper Input Validation Vulnerability. Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a re…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-16T00:00:00+00:00",
+   "ders": "cve-okuma"
+  },
+  {
+   "id": "1de2527fcd27832b",
+   "title": "CVE-2022-0342: Zyxel Multiple Firewalls — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
+   "summary": "Zyxel Multiple Firewalls Improper Authentication Vulnerability. Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-16T00:00:00+00:00",
+   "ders": "auth-bypass"
+  },
+  {
+   "id": "83d2cf6b702371aa",
+   "title": "CVE-2026-142383: Fortinet FortiWeb — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+   "summary": "Fortinet FortiWeb Path Traversal Vulnerability. Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator. Önerilen eylem: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see …",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-16T00:00:00+00:00",
+   "ders": "path-traversal"
+  },
+  {
+   "id": "60ecf59967fc78f6",
+   "title": "CVE-2026-131524: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+   "summary": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability. Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. Önerilen eylem: Apply…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-16T00:00:00+00:00",
+   "ders": "kod-enjeksiyonu"
+  },
+  {
+   "id": "4eb48399a97e7d63",
+   "title": "CVE-2026-145705: Microsoft Windows — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
+   "summary": "Microsoft Windows Out-of-bounds Read Vulnerability. Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests. Önerilen eylem: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (s…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-16T00:00:00+00:00",
+   "ders": "cve-okuma"
   },
   {
    "id": "244b9197c2f15eb2",
@@ -502,7 +1131,7 @@
    "id": "fd16184607fc9ab2",
    "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
    "link": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
-   "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration roadmap to accelerate work on identity, digital signatures, and public/private keys.",
+   "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
    "source": "Dark Reading",
    "category": "security",
    "tags": [
@@ -3899,588 +4528,6 @@
    "tags": [],
    "published": "2026-12-09T14:27:04+00:00",
    "ders": "zararli-yazilim"
-  },
-  {
-   "id": "967ee173229c6bb6",
-   "title": "Fraud prevention as a catalyst for growth",
-   "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-   "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process …",
-   "source": "MIT Tech Review AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-09T14:22:13+00:00"
-  },
-  {
-   "id": "5c89b66aa0e548d8",
-   "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
-   "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-   "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVis…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-09T12:40:00+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "9a4713342588c766",
-   "title": "AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity",
-   "link": "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
-   "summary": "This essay originally appeared in The Guardian . It’s been a crazy week for cryptography and AI. For those who aren’t following the details, cryptography is the complex mathematics of modern secret codes. It’s what lets us do email, banking and other transactions knowing our mes…",
-   "source": "Schneier on Security",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-09T12:03:33+00:00"
-  },
-  {
-   "id": "3748abd0ec64ba6e",
-   "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
-   "summary": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux Kernel BPF Reuseport Race Condition Vulnera…",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-09T12:00:00+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "e1edf236ba7235e9",
-   "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
-   "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
-   "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows …",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-09T11:30:00+00:00"
-  },
-  {
-   "id": "738d16ee7a8154d2",
-   "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-   "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
-   "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code exec…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-09T11:26:24+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "1726a447b5551293",
-   "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
-   "link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-   "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. \"The attackers…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-09T11:07:42+00:00",
-   "ders": "tedarik-zinciri"
-  },
-  {
-   "id": "e76431827bf285ba",
-   "title": "How much water and electricity does AI use?",
-   "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-   "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-   "source": "OpenAI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-09T09:00:00+00:00"
-  },
-  {
-   "id": "6348a63569da729d",
-   "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-   "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-   "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's …",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-09T07:04:21+00:00",
-   "ders": "kod-enjeksiyonu"
-  },
-  {
-   "id": "134cf6f58fbcfa18",
-   "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-   "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
-   "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-14274…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-09T06:42:54+00:00",
-   "ders": "kod-enjeksiyonu"
-  },
-  {
-   "id": "694b664bacc6069a",
-   "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
-   "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-   "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, …",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-09T06:22:36+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "31259a415776392d",
-   "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
-   "link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
-   "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service M…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-09T06:22:09+00:00",
-   "ders": "hesap-guvenligi"
-  },
-  {
-   "id": "2e324e0132d8fdfa",
-   "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
-   "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
-   "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to devel…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-09T04:52:38+00:00",
-   "ders": "ai-guvenligi"
-  },
-  {
-   "id": "bc27b9dab8998e39",
-   "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
-   "summary": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
-   "source": "Dark Reading",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-09T02:00:00+00:00",
-   "ders": "veri-ihlali"
-  },
-  {
-   "id": "a1a2256693cab4e7",
-   "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-   "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-   "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read…",
-   "source": "Krebs on Security",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-09T00:42:14+00:00",
-   "ders": "zero-day"
-  },
-  {
-   "id": "26005cd2c688a9cc",
-   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-   "link": "https://huggingface.co/blog/recall-eval",
-   "summary": "",
-   "source": "Hugging Face",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-09T00:00:00+00:00"
-  },
-  {
-   "id": "5f3993b37dbb1e9b",
-   "title": "CVE-2026-23871: Meta Platforms WhatsApp — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
-   "summary": "Meta Platforms WhatsApp Improper Input Validation Vulnerability. Meta Platforms WhatsApp contains an improper input validation that could have caused a target's device to reveal its IP information to an attacker if an attacker sent media from an attacker-controlled URL when a crafted Click to WhatsApp ad-reply message was rendered and displayed in a message thread. Önerilen eylem: Apply mitigatio…",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-09T00:00:00+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "0969ce83b2361cac",
-   "title": "CVE-2026-52910: Linux Kernel — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
-   "summary": "Linux Kernel BPF Reuseport Race Condition Vulnerability. Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronization when a cBPF program is detached while existing readers may still access it. This condition can result in use-after-free and memory corruption. An attacker with local access may exploit the vulnerability to escalate privileges and potentiall…",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-09T00:00:00+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "3b6e92d521267717",
-   "title": "CVE-2026-142748: Microsoft .NET Framework — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
-   "summary": "Microsoft .NET Framework Code Injection Vulnerability. Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application. Önerilen eylem: Apply mitigations in accordance with vendor instructions, ensuring compli…",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev",
-    "fidye"
-   ],
-   "published": "2026-12-09T00:00:00+00:00",
-   "ders": "auth-bypass"
-  },
-  {
-   "id": "0d266aac77f03c12",
-   "title": "CVE-2026-145717: F5 BIG-IP APM — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
-   "summary": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability. F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests …",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-09T00:00:00+00:00",
-   "ders": "kod-enjeksiyonu"
-  },
-  {
-   "id": "605f713fc039c4e3",
-   "title": "CVE-2026-144435: F5 AI Guardrails and Red Team — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
-   "summary": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability. F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local …",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-09T00:00:00+00:00",
-   "ders": "ai-guvenligi"
-  },
-  {
-   "id": "daddf4a3cc369862",
-   "title": "CVE-2026-131530: Cisco Secure Email Gateway — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
-   "summary": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability. Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code i…",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-09T00:00:00+00:00",
-   "ders": "kod-enjeksiyonu"
-  },
-  {
-   "id": "e686b76762616d4a",
-   "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
-   "summary": "December's release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed \"NemesIIS.\"",
-   "source": "Dark Reading",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-08T22:35:06+00:00",
-   "ders": "zero-day"
-  },
-  {
-   "id": "fe5433e1a1e53ad6",
-   "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
-   "summary": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
-   "source": "Dark Reading",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-08T21:38:32+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "fd2e93ce955a9adb",
-   "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
-   "link": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
-   "summary": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
-   "source": "Dark Reading",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-08T21:19:05+00:00",
-   "ders": "zararli-yazilim"
-  },
-  {
-   "id": "6db162d8f4f631a0",
-   "title": "Ready, Set, Remediate! Lessons From the Outlook Outage & Beyond",
-   "link": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
-   "summary": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.",
-   "source": "Dark Reading",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-08T18:37:33+00:00"
-  },
-  {
-   "id": "32a73805d6620782",
-   "title": "Scaling a coordinated response to critical vulnerabilities",
-   "link": "https://openai.com/index/vulnerability-response-with-ai",
-   "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-   "source": "OpenAI",
-   "category": "ai",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-08T18:00:00+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "6beea8712156a3d5",
-   "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-   "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-   "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-   "source": "Google AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-08T17:00:00+00:00"
-  },
-  {
-   "id": "2539737451c2a10a",
-   "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-   "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-   "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-   "source": "Google AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-08T17:00:00+00:00"
-  },
-  {
-   "id": "aba798d2b850f203",
-   "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-   "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-   "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will hel…",
-   "source": "MIT Tech Review AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-08T17:00:00+00:00"
-  },
-  {
-   "id": "2da8441cf1ff46d0",
-   "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-   "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-   "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases t…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-08T16:41:03+00:00",
-   "ders": "prompt-injection"
-  },
-  {
-   "id": "42e11bb13ddee50c",
-   "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
-   "link": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
-   "summary": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
-   "source": "Dark Reading",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-08T15:35:21+00:00",
-   "ders": "ddos"
-  },
-  {
-   "id": "7553aa309634ed79",
-   "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-   "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-   "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or …",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-08T13:31:48+00:00",
-   "ders": "ai-guvenligi"
-  },
-  {
-   "id": "ecb5439fd5d39f2a",
-   "title": "What Apple Knows About Its Users",
-   "link": "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
-   "summary": "Interesting : What if we told you that every Mac ships a pair of daemons whose only purpose in life is to build a graph about you and the people around you: who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where yo…",
-   "source": "Schneier on Security",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-08T12:08:25+00:00"
-  },
-  {
-   "id": "ab5a942725c75eae",
-   "title": "Schneider Electric Oracle Java SE and OpenJDK",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
-   "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across dif…",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-08T12:00:00+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "56266a2bf3d5ce1d",
-   "title": "CISA Malcolm",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm <=v26.…",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-08T12:00:00+00:00",
-   "ders": "auth-bypass"
-  },
-  {
-   "id": "33145c7fa3e2425c",
-   "title": "Siemens Industrial Edge Management Pro/Virtual",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
-   "summary": "View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of the following conditi…",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-08T12:00:00+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "d5543be50fe9abfc",
-   "title": "Hitachi Energy RTU500 series CMU",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
-   "summary": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate A…",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-08T12:00:00+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "68d3a67cdbd4ceee",
-   "title": "Siemens Mendix OIDC Provider",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
-   "summary": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Sieme…",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-08T12:00:00+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "95c9b5a17f756fe7",
-   "title": "CEFALY Connected",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected vers:all/* (CVE-2026-3414) CVSS Vendor E…",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-08T12:00:00+00:00",
-   "ders": "phishing"
-  },
-  {
-   "id": "7da7fdd2dbb6e455",
-   "title": "Siemens Desigo CC, Siveillance Control",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-   "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability i…",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-08T12:00:00+00:00",
-   "ders": "zero-day"
-  },
-  {
-   "id": "d4561b9aded02ba4",
-   "title": "Siemens Mendix Runtime",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
-   "summary": "View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several a…",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-08T12:00:00+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "d3b1f6b9d9fc5aac",
-   "title": "Siemens Industrial Edge",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
-   "summary": "View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or …",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-08T12:00:00+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "cc87b25e86111816",
-   "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-   "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-   "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-   "source": "OpenAI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-08T08:00:00+00:00"
-  },
-  {
-   "id": "9d8294588bf0e28a",
-   "title": "Millennium expands access to OpenAI models and expertise",
-   "link": "https://openai.com/index/millennium-expands-openai-access",
-   "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-   "source": "OpenAI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-08T05:00:00+00:00"
-  },
-  {
-   "id": "58b934a41ffdc688",
-   "title": "Post-quantum SSH on the Hub",
-   "link": "https://huggingface.co/blog/ssh-post-quantum",
-   "summary": "",
-   "source": "Hugging Face",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-08T00:00:00+00:00"
-  },
-  {
-   "id": "ea24c16257a0ecc7",
-   "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
-   "summary": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
-   "source": "Dark Reading",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-07T22:53:21+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "167a8a0811fe2883",
-   "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
-   "link": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
-   "summary": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
-   "source": "Dark Reading",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-07T21:35:47+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "7c6e87c8ffebf590",
-   "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-   "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hea…",
-   "source": "MIT Tech Review AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-07T18:28:21+00:00"
-  },
-  {
-   "id": "ac8b0746c5c2eae7",
-   "title": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
-   "link": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
-   "summary": "Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.",
-   "source": "Dark Reading",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-07T18:20:28+00:00"
   }
  ]
 }

@@ -1,6 +1,70 @@
 {
- "updated": "2026-12-16T15:57:53+00:00",
+ "updated": "2026-12-16T23:03:04+00:00",
  "critical": [
+  {
+   "id": "fe64bcefc279755e",
+   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
+  {
+   "id": "0e570f4b2e8a199a",
+   "title": "Hostelworld data breach exposes guest bookings, contact details",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
+  {
+   "id": "05223b703a89e957",
+   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "auth-bypass",
+   "konu": "Kimlik doğrulama ve yetki atlatma"
+  },
+  {
+   "id": "b8d645fae3361806",
+   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "kod-enjeksiyonu",
+   "konu": "Uzaktan kod çalıştırma (RCE)"
+  },
+  {
+   "id": "85e7263061ac3e81",
+   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "kod-enjeksiyonu",
+   "konu": "Uzaktan kod çalıştırma (RCE)"
+  },
+  {
+   "id": "d48dfdfb3e97620c",
+   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "yetki-yukseltme",
+   "konu": "Yetki yükseltme (Privilege escalation)"
+  },
+  {
+   "id": "9aeecdebea99c6ef",
+   "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "backdoor",
+   "konu": "Arka kapılar ve kalıcılık"
+  },
+  {
+   "id": "e6870311d610386d",
+   "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "backdoor",
+   "konu": "Arka kapılar ve kalıcılık"
+  },
   {
    "id": "bcce8936e7bfc936",
    "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
@@ -34,132 +98,68 @@
    "konu": "Yapay zekâ modellerinin güvenliği"
   },
   {
-   "id": "44d51d4265d82579",
-   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "ai-guvenligi",
-   "konu": "Yapay zekâ modellerinin güvenliği"
+   "id": "99f4018f67cbead6",
+   "title": "CVE-2022-32793: Apple Multiple Products — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "mobil",
+   "konu": "Mobil cihaz güvenliği"
   },
   {
-   "id": "9381a719dcc65228",
-   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "tedarik-zinciri",
-   "konu": "Tedarik zinciri saldırısı"
-  },
-  {
-   "id": "af19ba0e8c96608c",
-   "title": "Trend Micro discloses data breach after NemesIIS attacks",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
-  },
-  {
-   "id": "3b9e5235c2570c45",
-   "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "tedarik-zinciri",
-   "konu": "Tedarik zinciri saldırısı"
-  },
-  {
-   "id": "fa5dc94dd95bfe65",
-   "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "yetki-yukseltme",
-   "konu": "Yetki yükseltme (Privilege escalation)"
-  },
-  {
-   "id": "baa8b775c7662d6d",
-   "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-   "source": "CISA Advisories",
-   "kev": false,
-   "ders": "cve-okuma",
-   "konu": "Bir açık haberini nasıl okursun?"
-  },
-  {
-   "id": "7c0546592b7ab868",
-   "title": "Schneider Electric Google Brotli Decoder",
-   "source": "CISA Advisories",
-   "kev": false,
-   "ders": "cve-okuma",
-   "konu": "Bir açık haberini nasıl okursun?"
-  },
-  {
-   "id": "6094a408a0c15d60",
-   "title": "Siemens Private Mendix Platform",
-   "source": "CISA Advisories",
-   "kev": false,
-   "ders": "zero-day",
-   "konu": "Zero-day ve yama yönetimi"
-  },
-  {
-   "id": "22aca5320f7ead6a",
-   "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "zararli-yazilim",
-   "konu": "Zararlı yazılım ve bilgi hırsızları"
-  },
-  {
-   "id": "97523fa24044ab8c",
-   "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "kod-enjeksiyonu",
-   "konu": "Uzaktan kod çalıştırma (RCE)"
-  },
-  {
-   "id": "4941ee6ec4763a8e",
-   "title": "Barnes & Noble discloses data breach exposing customer info",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
-  },
-  {
-   "id": "f4a70a0d8de263a8",
-   "title": "CVE-2026-142119: ONLYOFFICE Workspace — aktif olarak sömürülüyor",
+   "id": "a940ace2b33c4e45",
+   "title": "CVE-2022-26771: Apple Multiple Products — aktif olarak sömürülüyor",
    "source": "CISA KEV",
    "kev": true,
    "ders": "kod-enjeksiyonu",
    "konu": "Uzaktan kod çalıştırma (RCE)"
   },
   {
-   "id": "81e393d4a1dc2b74",
-   "title": "CVE-2026-123903: Broadcom VMware vCenter Server — aktif olarak sömürülüyor",
+   "id": "f69fc4843ca8924e",
+   "title": "CVE-2024-3157: Google Chromium — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "yetki-yukseltme",
+   "konu": "Yetki yükseltme (Privilege escalation)"
+  },
+  {
+   "id": "92c66f9dfb1ab196",
+   "title": "CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform — aktif olarak sömürülüyor",
    "source": "CISA KEV",
    "kev": true,
    "ders": "auth-bypass",
    "konu": "Kimlik doğrulama ve yetki atlatma"
   },
   {
-   "id": "a0ba47e25fe0a8bf",
-   "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "backdoor",
-   "konu": "Arka kapılar ve kalıcılık"
+   "id": "440d75661206c144",
+   "title": "CVE-2025-29927: Vercel Next.js — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "auth-bypass",
+   "konu": "Kimlik doğrulama ve yetki atlatma"
   },
   {
-   "id": "8b4c150c767e6708",
-   "title": "Official Windows Mailbird installer compromised to push malware",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "zararli-yazilim",
-   "konu": "Zararlı yazılım ve bilgi hırsızları"
-  },
-  {
-   "id": "0d092bdeb2f413ba",
-   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-   "source": "BleepingComputer",
-   "kev": false,
+   "id": "d78e3d7635390a89",
+   "title": "CVE-2026-86934: Claris FileMaker Server — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
    "ders": "cve-okuma",
    "konu": "Bir açık haberini nasıl okursun?"
+  },
+  {
+   "id": "c0bd8f701c3f7e60",
+   "title": "CVE-2026-58072: Veeam Service Provider Console — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "path-traversal",
+   "konu": "Dizin aşma (Path traversal)"
+  },
+  {
+   "id": "6ffd618a5d0faa13",
+   "title": "CVE-2026-58073: Veeam Service Provider Console — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "deepfake",
+   "konu": "Deepfake ve AI dolandırıcılığı"
   }
  ],
  "daily": {
