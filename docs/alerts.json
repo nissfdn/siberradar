@@ -1,6 +1,94 @@
 {
- "updated": "2026-12-15T08:39:16+00:00",
+ "updated": "2026-12-16T04:19:08+00:00",
  "critical": [
+  {
+   "id": "8d286c5d2a39445b",
+   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+   "source": "Krebs on Security",
+   "kev": false,
+   "ders": "ai-guvenligi",
+   "konu": "Yapay zekâ modellerinin güvenliği"
+  },
+  {
+   "id": "44d51d4265d82579",
+   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "ai-guvenligi",
+   "konu": "Yapay zekâ modellerinin güvenliği"
+  },
+  {
+   "id": "9381a719dcc65228",
+   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "tedarik-zinciri",
+   "konu": "Tedarik zinciri saldırısı"
+  },
+  {
+   "id": "af19ba0e8c96608c",
+   "title": "Trend Micro discloses data breach after NemesIIS attacks",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
+  {
+   "id": "3b9e5235c2570c45",
+   "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+   "source": "SecurityWeek",
+   "kev": false,
+   "ders": "tedarik-zinciri",
+   "konu": "Tedarik zinciri saldırısı"
+  },
+  {
+   "id": "fa5dc94dd95bfe65",
+   "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
+   "source": "SecurityWeek",
+   "kev": false,
+   "ders": "yetki-yukseltme",
+   "konu": "Yetki yükseltme (Privilege escalation)"
+  },
+  {
+   "id": "baa8b775c7662d6d",
+   "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+   "source": "CISA Advisories",
+   "kev": false,
+   "ders": "cve-okuma",
+   "konu": "Bir açık haberini nasıl okursun?"
+  },
+  {
+   "id": "7c0546592b7ab868",
+   "title": "Schneider Electric Google Brotli Decoder",
+   "source": "CISA Advisories",
+   "kev": false,
+   "ders": "cve-okuma",
+   "konu": "Bir açık haberini nasıl okursun?"
+  },
+  {
+   "id": "6094a408a0c15d60",
+   "title": "Siemens Private Mendix Platform",
+   "source": "CISA Advisories",
+   "kev": false,
+   "ders": "zero-day",
+   "konu": "Zero-day ve yama yönetimi"
+  },
+  {
+   "id": "22aca5320f7ead6a",
+   "title": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
+   "source": "SecurityWeek",
+   "kev": false,
+   "ders": "zararli-yazilim",
+   "konu": "Zararlı yazılım ve bilgi hırsızları"
+  },
+  {
+   "id": "97523fa24044ab8c",
+   "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "kod-enjeksiyonu",
+   "konu": "Uzaktan kod çalıştırma (RCE)"
+  },
   {
    "id": "4941ee6ec4763a8e",
    "title": "Barnes & Noble discloses data breach exposing customer info",
@@ -8,6 +96,22 @@
    "kev": false,
    "ders": "veri-ihlali",
    "konu": "Veri ihlali"
+  },
+  {
+   "id": "f4a70a0d8de263a8",
+   "title": "CVE-2026-142119: ONLYOFFICE Workspace — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "kod-enjeksiyonu",
+   "konu": "Uzaktan kod çalıştırma (RCE)"
+  },
+  {
+   "id": "81e393d4a1dc2b74",
+   "title": "CVE-2026-123903: Broadcom VMware vCenter Server — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "auth-bypass",
+   "konu": "Kimlik doğrulama ve yetki atlatma"
   },
   {
    "id": "a0ba47e25fe0a8bf",
@@ -56,78 +160,6 @@
    "kev": false,
    "ders": "zararli-yazilim",
    "konu": "Zararlı yazılım ve bilgi hırsızları"
-  },
-  {
-   "id": "1ac1c1c88ca960d7",
-   "title": "MedCom Solutions Data Breach Affects 500,000 People",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "tedarik-zinciri",
-   "konu": "Tedarik zinciri saldırısı"
-  },
-  {
-   "id": "6e879cc02750c3e2",
-   "title": "Deloitte Notifies US Employees of Payroll Data Breach",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
-  },
-  {
-   "id": "35d88e5af934db76",
-   "title": "Deloitte discloses data breach affecting employee payroll info",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
-  },
-  {
-   "id": "0d972e5b3035891f",
-   "title": "Five European Airlines Disclose Customer Data Breaches",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
-  },
-  {
-   "id": "17c50380101bd944",
-   "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "zero-day",
-   "konu": "Zero-day ve yama yönetimi"
-  },
-  {
-   "id": "3e56e12bb5cf3228",
-   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "backdoor",
-   "konu": "Arka kapılar ve kalıcılık"
-  },
-  {
-   "id": "42c9ac6e168d1465",
-   "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "zero-day",
-   "konu": "Zero-day ve yama yönetimi"
-  },
-  {
-   "id": "d39a5d4bbfae4ef8",
-   "title": "EVE Online data breach exposes players' real-world identities",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
-  },
-  {
-   "id": "d304b035c868e58d",
-   "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "backdoor",
-   "konu": "Arka kapılar ve kalıcılık"
   }
  ],
  "daily": {
