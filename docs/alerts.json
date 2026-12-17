@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-17T03:15:11+00:00",
+ "updated": "2026-12-17T09:56:04+00:00",
  "critical": [
+  {
+   "id": "7829509fb294d566",
+   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "yetki-yukseltme",
+   "konu": "Yetki yükseltme (Privilege escalation)"
+  },
+  {
+   "id": "d8320cc8fccaf298",
+   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "zero-day",
+   "konu": "Zero-day ve yama yönetimi"
+  },
+  {
+   "id": "bd106659f970e724",
+   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "backdoor",
+   "konu": "Arka kapılar ve kalıcılık"
+  },
   {
    "id": "25817a02b56c0938",
    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
@@ -136,30 +160,6 @@
    "kev": true,
    "ders": "auth-bypass",
    "konu": "Kimlik doğrulama ve yetki atlatma"
-  },
-  {
-   "id": "440d75661206c144",
-   "title": "CVE-2025-29927: Vercel Next.js — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "auth-bypass",
-   "konu": "Kimlik doğrulama ve yetki atlatma"
-  },
-  {
-   "id": "d78e3d7635390a89",
-   "title": "CVE-2026-86934: Claris FileMaker Server — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "cve-okuma",
-   "konu": "Bir açık haberini nasıl okursun?"
-  },
-  {
-   "id": "c0bd8f701c3f7e60",
-   "title": "CVE-2026-58072: Veeam Service Provider Console — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "path-traversal",
-   "konu": "Dizin aşma (Path traversal)"
   }
  ],
  "daily": {
