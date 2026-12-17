@@ -1,7 +1,41 @@
 {
- "updated": "2026-12-16T23:03:04+00:00",
+ "updated": "2026-12-17T03:15:11+00:00",
  "errors": {},
  "items": [
+  {
+   "id": "25817a02b56c0938",
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+   "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-17T01:34:34+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "624cc6e8f0812054",
+   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-17T01:09:22+00:00"
+  },
+  {
+   "id": "5d5f694a882697b1",
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-17T00:21:58+00:00"
+  },
   {
    "id": "fe64bcefc279755e",
    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
@@ -58,7 +92,7 @@
    "id": "c958c4d0f87efd4c",
    "title": "State AGs say they don’t need new laws to rein in frontier AI",
    "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-   "summary": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+   "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
    "source": "TechCrunch AI",
    "category": "ai",
    "tags": [],
@@ -4496,38 +4530,6 @@
    ],
    "published": "2026-12-09T15:41:45+00:00",
    "ders": "yetki-yukseltme"
-  },
-  {
-   "id": "b098f669c844c1f5",
-   "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-   "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-   "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former…",
-   "source": "MIT Tech Review AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-09T14:54:05+00:00"
-  },
-  {
-   "id": "948d6f5b32c2d03a",
-   "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-   "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
-   "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already ou…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-09T14:54:01+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "8723576118b67902",
-   "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
-   "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
-   "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at sc…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-09T14:27:04+00:00",
-   "ders": "zararli-yazilim"
   }
  ]
 }

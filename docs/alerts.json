@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-16T23:03:04+00:00",
+ "updated": "2026-12-17T03:15:11+00:00",
  "critical": [
+  {
+   "id": "25817a02b56c0938",
+   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "ai-guvenligi",
+   "konu": "Yapay zekâ modellerinin güvenliği"
+  },
   {
    "id": "fe64bcefc279755e",
    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
@@ -152,14 +160,6 @@
    "kev": true,
    "ders": "path-traversal",
    "konu": "Dizin aşma (Path traversal)"
-  },
-  {
-   "id": "6ffd618a5d0faa13",
-   "title": "CVE-2026-58073: Veeam Service Provider Console — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "deepfake",
-   "konu": "Deepfake ve AI dolandırıcılığı"
   }
  ],
  "daily": {
