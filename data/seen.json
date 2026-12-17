@@ -1,5 +1,36 @@
 {
  "ids": [
+  "0fefa541990cf9bd",
+  "9620e9e43540e5d5",
+  "5537250a4071b8bb",
+  "0a2deefea7204723",
+  "a82e564db209e945",
+  "d5942b39bff049f3",
+  "8b06de24739f252f",
+  "837108cf9ff089ce",
+  "4c83a0ad4a3da12a",
+  "f585c5791cb60ecd",
+  "9536f9f14d7960b7",
+  "7df030751b5ec488",
+  "6183de788c54d1c2",
+  "f0b359787748b7df",
+  "09daa46bdf04485b",
+  "4181c01c2849daff",
+  "d38ef773975dc9b6",
+  "f1f2690fdbd5b8c4",
+  "58e0f1a22027ed87",
+  "b361d2655869deac",
+  "cbc26c00e41a1c54",
+  "0187562893802501",
+  "ec7ab52d85d4e791",
+  "f5301bb035a0cab9",
+  "8d05e35d6bc5176e",
+  "399e2435fe2b3336",
+  "94b0f5e33b2f4b61",
+  "ae85e8ca46ca3597",
+  "2521eacaea280db2",
+  "824bc9422260b81c",
+  "beea060f09140f09",
   "7852360d63cf3c33",
   "7829509fb294d566",
   "f999c1ba40bf221c",
@@ -577,14 +608,15 @@
   "24755a352d3db087"
  ],
  "daily_ids": [
+  "zararli-yazilim",
   "auth-bypass",
   "ai-guvenligi",
   "kod-enjeksiyonu"
  ],
  "daily": {
-  "date": "2026-12-16",
-  "id": "auth-bypass",
-  "konu": "Kimlik doğrulama ve yetki atlatma",
-  "text": "Bu açıklar, saldırganın giriş yapmadan veya kendi yetkisinin ötesinde işlem yapabilmesine yol açar. Örneğin bir yönetim … Bu konu son 2 günde 8 haberde geçti."
+  "date": "2026-12-17",
+  "id": "zararli-yazilim",
+  "konu": "Zararlı yazılım ve bilgi hırsızları",
+  "text": "Zararlı yazılım (malware), cihaza gizlice kurulup zarar veren her türlü programdır. Günümüzde en yaygınlarından biri 'in… Bu konu son 2 günde 5 haberde geçti."
  }
 }

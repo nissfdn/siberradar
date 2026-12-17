@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-17T09:56:04+00:00",
+ "updated": "2026-12-17T16:32:12+00:00",
  "critical": [
+  {
+   "id": "a82e564db209e945",
+   "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "zero-day",
+   "konu": "Zero-day ve yama yönetimi"
+  },
+  {
+   "id": "d5942b39bff049f3",
+   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "tedarik-zinciri",
+   "konu": "Tedarik zinciri saldırısı"
+  },
+  {
+   "id": "8d05e35d6bc5176e",
+   "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+   "source": "SecurityWeek",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
   {
    "id": "7829509fb294d566",
    "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
@@ -136,36 +160,12 @@
    "kev": true,
    "ders": "mobil",
    "konu": "Mobil cihaz güvenliği"
-  },
-  {
-   "id": "a940ace2b33c4e45",
-   "title": "CVE-2022-26771: Apple Multiple Products — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "kod-enjeksiyonu",
-   "konu": "Uzaktan kod çalıştırma (RCE)"
-  },
-  {
-   "id": "f69fc4843ca8924e",
-   "title": "CVE-2024-3157: Google Chromium — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "yetki-yukseltme",
-   "konu": "Yetki yükseltme (Privilege escalation)"
-  },
-  {
-   "id": "92c66f9dfb1ab196",
-   "title": "CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "auth-bypass",
-   "konu": "Kimlik doğrulama ve yetki atlatma"
   }
  ],
  "daily": {
-  "date": "2026-12-16",
-  "id": "auth-bypass",
-  "konu": "Kimlik doğrulama ve yetki atlatma",
-  "text": "Bu açıklar, saldırganın giriş yapmadan veya kendi yetkisinin ötesinde işlem yapabilmesine yol açar. Örneğin bir yönetim … Bu konu son 2 günde 8 haberde geçti."
+  "date": "2026-12-17",
+  "id": "zararli-yazilim",
+  "konu": "Zararlı yazılım ve bilgi hırsızları",
+  "text": "Zararlı yazılım (malware), cihaza gizlice kurulup zarar veren her türlü programdır. Günümüzde en yaygınlarından biri 'in… Bu konu son 2 günde 5 haberde geçti."
  }
 }
