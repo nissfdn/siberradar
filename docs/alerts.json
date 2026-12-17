@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-17T16:32:12+00:00",
+ "updated": "2026-12-17T21:12:03+00:00",
  "critical": [
+  {
+   "id": "03ae1b5cd9473d93",
+   "title": "Booking.com warns of third-party breach exposing ID verification data",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
+  {
+   "id": "abc6c2fe5d52cfc4",
+   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "kod-enjeksiyonu",
+   "konu": "Uzaktan kod çalıştırma (RCE)"
+  },
+  {
+   "id": "dc804eb1f524e344",
+   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "cve-okuma",
+   "konu": "Bir açık haberini nasıl okursun?"
+  },
+  {
+   "id": "099115c88672f3f0",
+   "title": "Germany sends Android device alerts to Keenadu malware victims",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "mobil",
+   "konu": "Mobil cihaz güvenliği"
+  },
+  {
+   "id": "4c405e0a3b38b9bd",
+   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "kod-enjeksiyonu",
+   "konu": "Uzaktan kod çalıştırma (RCE)"
+  },
   {
    "id": "a82e564db209e945",
    "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
@@ -58,6 +98,30 @@
    "konu": "Yapay zekâ modellerinin güvenliği"
   },
   {
+   "id": "fd4755bbbab7a29f",
+   "title": "CVE-2026-151754: Barracuda Networks Email Security Gateway (ESG) — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "kod-enjeksiyonu",
+   "konu": "Uzaktan kod çalıştırma (RCE)"
+  },
+  {
+   "id": "77ef0b8f26e91580",
+   "title": "CVE-2026-154269: Drupal Core — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "cve-okuma",
+   "konu": "Bir açık haberini nasıl okursun?"
+  },
+  {
+   "id": "b5e6996d5010cefa",
+   "title": "CVE-2026-133146: Ping Identity PingAM — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "cve-okuma",
+   "konu": "Bir açık haberini nasıl okursun?"
+  },
+  {
    "id": "fe64bcefc279755e",
    "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
    "source": "BleepingComputer",
@@ -96,70 +160,6 @@
    "kev": false,
    "ders": "kod-enjeksiyonu",
    "konu": "Uzaktan kod çalıştırma (RCE)"
-  },
-  {
-   "id": "d48dfdfb3e97620c",
-   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "yetki-yukseltme",
-   "konu": "Yetki yükseltme (Privilege escalation)"
-  },
-  {
-   "id": "9aeecdebea99c6ef",
-   "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "backdoor",
-   "konu": "Arka kapılar ve kalıcılık"
-  },
-  {
-   "id": "e6870311d610386d",
-   "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "backdoor",
-   "konu": "Arka kapılar ve kalıcılık"
-  },
-  {
-   "id": "bcce8936e7bfc936",
-   "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "kod-enjeksiyonu",
-   "konu": "Uzaktan kod çalıştırma (RCE)"
-  },
-  {
-   "id": "33b1db43646da4ac",
-   "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "auth-bypass",
-   "konu": "Kimlik doğrulama ve yetki atlatma"
-  },
-  {
-   "id": "5f79b1219512982b",
-   "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "auth-bypass",
-   "konu": "Kimlik doğrulama ve yetki atlatma"
-  },
-  {
-   "id": "8d286c5d2a39445b",
-   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
-   "source": "Krebs on Security",
-   "kev": false,
-   "ders": "ai-guvenligi",
-   "konu": "Yapay zekâ modellerinin güvenliği"
-  },
-  {
-   "id": "99f4018f67cbead6",
-   "title": "CVE-2022-32793: Apple Multiple Products — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "mobil",
-   "konu": "Mobil cihaz güvenliği"
   }
  ],
  "daily": {
