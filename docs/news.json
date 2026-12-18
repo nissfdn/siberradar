@@ -1,7 +1,63 @@
 {
- "updated": "2026-12-17T21:12:03+00:00",
+ "updated": "2026-12-18T00:33:10+00:00",
  "errors": {},
  "items": [
+  {
+   "id": "59f1bf3e6f68d026",
+   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+   "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+   "summary": "",
+   "source": "Hugging Face",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-17T22:51:03+00:00"
+  },
+  {
+   "id": "45b9ec9960f02c63",
+   "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+   "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+   "source": "Dark Reading",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-17T22:35:32+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "7557cda0620750f0",
+   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+   "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+   "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-17T22:16:36+00:00"
+  },
+  {
+   "id": "cdc41b42f54c7b29",
+   "title": "Congress found a guy they’re madder at than Jensen Huang",
+   "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+   "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senato…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-17T21:56:23+00:00"
+  },
+  {
+   "id": "166f2de1005adfa4",
+   "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+   "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+   "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+   "source": "Dark Reading",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-17T21:30:07+00:00",
+   "ders": "veri-ihlali"
+  },
   {
    "id": "6ee19beacb8e0e85",
    "title": "Mercor acknowledges customers paused projects after security incident",
@@ -493,7 +549,7 @@
    "id": "cbc26c00e41a1c54",
    "title": "Oxford Instruments Imaris Viewer",
    "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
-   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-1234, CVE-2026-12345) CVSS Ve…",
+   "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS…",
    "source": "CISA Advisories",
    "category": "security",
    "tags": [],
@@ -587,6 +643,17 @@
    "tags": [],
    "published": "2026-12-17T12:00:00+00:00",
    "ders": "auth-bypass"
+  },
+  {
+   "id": "608a7b5f5d6998f3",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS C…",
+   "source": "CISA Advisories",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-17T12:00:00+00:00",
+   "ders": "cve-okuma"
   },
   {
    "id": "0187562893802501",
@@ -4471,71 +4538,6 @@
    "category": "ai",
    "tags": [],
    "published": "2026-12-11T01:02:05+00:00"
-  },
-  {
-   "id": "55e4423f901062cc",
-   "title": "Nvidia’s stock gives back its Huang bump entirely",
-   "link": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-   "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-11T00:55:42+00:00"
-  },
-  {
-   "id": "e9e709dd7903baff",
-   "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-   "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-   "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-   "source": "OpenAI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-11T00:00:00+00:00"
-  },
-  {
-   "id": "51f2b3cffcab07e4",
-   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-   "link": "https://huggingface.co/blog/training-swarms-part-2",
-   "summary": "",
-   "source": "Hugging Face",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-11T00:00:00+00:00"
-  },
-  {
-   "id": "347d71f1c41d10e8",
-   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-   "link": "https://huggingface.co/blog/hf-s3ream",
-   "summary": "",
-   "source": "Hugging Face",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-11T00:00:00+00:00"
-  },
-  {
-   "id": "4f084cefd8373b1f",
-   "title": "CVE-2026-140097: Vite Vite — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
-   "summary": "Vite Improper Encoding or Escaping of Output Vulnerability. Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution. Önerilen eylem: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s …",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-11T00:00:00+00:00",
-   "ders": "kod-enjeksiyonu"
-  },
-  {
-   "id": "2a67482d8c89ecf2",
-   "title": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-   "link": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
-   "summary": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-10T23:15:51+00:00",
-   "ders": "ransomware"
   }
  ]
 }

@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-17T21:12:03+00:00",
+ "updated": "2026-12-18T00:33:10+00:00",
  "critical": [
+  {
+   "id": "45b9ec9960f02c63",
+   "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+   "source": "Dark Reading",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
   {
    "id": "03ae1b5cd9473d93",
    "title": "Booking.com warns of third-party breach exposing ID verification data",
@@ -149,14 +157,6 @@
    "id": "b8d645fae3361806",
    "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
    "source": "BleepingComputer",
-   "kev": false,
-   "ders": "kod-enjeksiyonu",
-   "konu": "Uzaktan kod çalıştırma (RCE)"
-  },
-  {
-   "id": "85e7263061ac3e81",
-   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-   "source": "The Hacker News",
    "kev": false,
    "ders": "kod-enjeksiyonu",
    "konu": "Uzaktan kod çalıştırma (RCE)"
