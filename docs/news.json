@@ -1,7 +1,228 @@
 {
- "updated": "2026-12-18T06:33:36+00:00",
+ "updated": "2026-12-18T13:51:00+00:00",
  "errors": {},
  "items": [
+  {
+   "id": "2d01740fb775e6fe",
+   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+   "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so.…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-18T13:00:03+00:00"
+  },
+  {
+   "id": "f055506286166982",
+   "title": "Microsoft Security Scan Triggered Major Azure Outage",
+   "link": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+   "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-18T12:53:57+00:00",
+   "ders": "cve-okuma"
+  },
+  {
+   "id": "9616900b4a35fef0",
+   "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+   "link": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+   "summary": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-18T12:20:42+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "3ae866dfddc080fb",
+   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+   "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+   "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an ope…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-18T12:02:23+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "2328275b7d044f19",
+   "title": "AI Used to Recover Shredded Documents",
+   "link": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
+   "summary": "This technology isn’t new, but now it’s commonly available : 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior co…",
+   "source": "Schneier on Security",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-18T12:02:07+00:00"
+  },
+  {
+   "id": "52eb28b41ea437e9",
+   "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+   "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+   "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-18T11:41:57+00:00",
+   "ders": "cve-okuma"
+  },
+  {
+   "id": "12db1dfe5357769f",
+   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+   "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+   "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-18T11:37:38+00:00",
+   "ders": "backdoor"
+  },
+  {
+   "id": "8a086d7abc3495e4",
+   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+   "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+   "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into p…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-18T11:25:19+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "6536eaddc32dd109",
+   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+   "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-18T11:24:48+00:00",
+   "ders": "kod-enjeksiyonu"
+  },
+  {
+   "id": "e1dc9bae8138cb85",
+   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+   "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+   "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip …",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-18T11:13:35+00:00",
+   "ders": "zero-day"
+  },
+  {
+   "id": "c738d75e21f66357",
+   "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+   "link": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+   "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-18T11:04:15+00:00",
+   "ders": "auth-bypass"
+  },
+  {
+   "id": "f23de44869f1aeda",
+   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+   "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+   "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-18T10:20:40+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "3a41d3cb0e15f7b3",
+   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+   "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-18T09:16:32+00:00",
+   "ders": "auth-bypass"
+  },
+  {
+   "id": "ad4e33f9e9d76f03",
+   "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+   "link": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+   "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-18T09:12:30+00:00",
+   "ders": "yetki-yukseltme"
+  },
+  {
+   "id": "8dd5a2defac949e1",
+   "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+   "link": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+   "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-18T09:06:31+00:00",
+   "ders": "auth-bypass"
+  },
+  {
+   "id": "73d77e45cf9bd7fb",
+   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. T…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-18T08:56:08+00:00",
+   "ders": "cve-okuma"
+  },
+  {
+   "id": "d188e5713effe4b4",
+   "title": "1Password links November security breach to fake job interview",
+   "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+   "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-18T08:13:51+00:00",
+   "ders": "zararli-yazilim"
+  },
+  {
+   "id": "1cd8a463c6b19422",
+   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+   "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+   "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidenc…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-18T06:04:58+00:00",
+   "ders": "hesap-guvenligi"
+  },
+  {
+   "id": "2621a255233d0a9a",
+   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+   "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privil…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-18T06:00:54+00:00",
+   "ders": "yetki-yukseltme"
+  },
   {
    "id": "e20f692d93d667d9",
    "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
@@ -30,9 +251,9 @@
   },
   {
    "id": "559a1aa04ff3deee",
-   "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+   "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
    "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-   "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed bel…",
+   "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are …",
    "source": "The Hacker News",
    "category": "security",
    "tags": [],
@@ -61,7 +282,7 @@
   },
   {
    "id": "1fd9096066a5613b",
-   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "title": "Thinking Machines launches its real-time AI model in limited preview",
    "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
    "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
    "source": "TechCrunch AI",
@@ -88,6 +309,16 @@
    "category": "ai",
    "tags": [],
    "published": "2026-12-18T00:37:57+00:00"
+  },
+  {
+   "id": "2bce7c1a02278a90",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "summary": "",
+   "source": "Hugging Face",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-18T00:00:00+00:00"
   },
   {
    "id": "59f1bf3e6f68d026",
@@ -396,7 +627,7 @@
   },
   {
    "id": "fbd471c91c49638b",
-   "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+   "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
    "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
    "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
    "source": "TechCrunch AI",
@@ -4303,239 +4534,6 @@
    "category": "ai",
    "tags": [],
    "published": "2026-12-11T14:24:25+00:00"
-  },
-  {
-   "id": "1e4f01741d7fcdfd",
-   "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
-   "link": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
-   "summary": "Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover. The post Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time? appeared first on Securit…",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-11T14:15:00+00:00"
-  },
-  {
-   "id": "2b7c6bbbd66de77b",
-   "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
-   "link": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
-   "summary": "Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure. The post IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption appeared…",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-11T14:00:00+00:00",
-   "ders": "ai-guvenligi"
-  },
-  {
-   "id": "84420e3b9d5b88c6",
-   "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-   "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-   "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerabili…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-11T13:37:18+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "6751ced816978c61",
-   "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
-   "link": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
-   "summary": "A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers. The post GitHub Confirms Customer Data Stolen in May Cyberattack appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-11T13:32:50+00:00",
-   "ders": "veri-ihlali"
-  },
-  {
-   "id": "54802469835836f7",
-   "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-   "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-   "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- current…",
-   "source": "Krebs on Security",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-11T13:07:34+00:00",
-   "ders": "ddos"
-  },
-  {
-   "id": "890cda0046bce597",
-   "title": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-   "link": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-   "summary": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed …",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-11T12:40:00+00:00",
-   "ders": "ai-guvenligi"
-  },
-  {
-   "id": "3049ecb46af97488",
-   "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
-   "link": "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
-   "summary": "Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine. The post Authorities Dismantle Chaos Ransomware Infrastructure appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-11T12:15:28+00:00",
-   "ders": "ransomware"
-  },
-  {
-   "id": "b4969d4266856b28",
-   "title": "Stealing Cryptocurrency Using Look-Alike Addresses",
-   "link": "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
-   "summary": "One of the worst aspects of cryptocurrency is the inability to undo transaction mistakes. This means that if a scammer convinces you to transfer money to them, you have no recourse. You’ve lost the money. This scam is new to me. Imagine that your cryptocurrency wallet has a list…",
-   "source": "Schneier on Security",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-11T12:04:04+00:00",
-   "ders": "kripto"
-  },
-  {
-   "id": "b3ddc07874c36089",
-   "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-   "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-   "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Micro…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-11T12:00:03+00:00",
-   "ders": "tedarik-zinciri"
-  },
-  {
-   "id": "ba3f53ba5ba504f6",
-   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
-   "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious c…",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-11T12:00:00+00:00",
-   "ders": "kod-enjeksiyonu"
-  },
-  {
-   "id": "4939b7216228d009",
-   "title": "Avant Data Breach Impacts Close to 11 Million People",
-   "link": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
-   "summary": "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026. The post Avant Data Breach Impacts Close to 11 Million People appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-11T11:54:55+00:00",
-   "ders": "veri-ihlali"
-  },
-  {
-   "id": "66a252309adcfac1",
-   "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-   "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-   "summary": "In an update published Thursday, GitHub said that attackers breached approximately 4,300 internal repositories in a May 2026 incident. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-11T10:58:58+00:00",
-   "ders": "veri-ihlali"
-  },
-  {
-   "id": "968842a2ced480f2",
-   "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
-   "link": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
-   "summary": "CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service (DoS). The post Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-11T10:42:05+00:00",
-   "ders": "ddos"
-  },
-  {
-   "id": "5d221824c4b53e9f",
-   "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-   "summary": "F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-11T09:34:17+00:00",
-   "ders": "ai-guvenligi"
-  },
-  {
-   "id": "b002b83678acb386",
-   "title": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
-   "link": "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/",
-   "summary": "Intel’s INT31 team showed how a malicious cloud tenant could escape a VM and run code in the host kernel via network card drivers. The post Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-11T09:33:14+00:00",
-   "ders": "yetki-yukseltme"
-  },
-  {
-   "id": "1108d4cb65c7c097",
-   "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
-   "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
-   "summary": "A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intellig…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-11T09:19:37+00:00",
-   "ders": "apt"
-  },
-  {
-   "id": "c5732a93a8de8dd0",
-   "title": "After outcry, Chamberlain decides it doesn’t own your data",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-   "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But i…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-11T09:07:13+00:00"
-  },
-  {
-   "id": "4682b140e99c03d8",
-   "title": "Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw",
-   "link": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
-   "summary": "There are more than 2 million internet-accessible IIS servers and approximately 17.8 million IIS web properties. The post Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-11T08:56:38+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "432a74b117e669b4",
-   "title": "Microsoft confirms Windows Hello issues after December updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-   "summary": "Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-11T08:23:15+00:00",
-   "ders": "zero-day"
-  },
-  {
-   "id": "a10399d12c891ef2",
-   "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
-   "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-   "summary": "GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-11T08:13:21+00:00",
-   "ders": "prompt-injection"
   }
  ]
 }

@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-18T06:33:36+00:00",
+ "updated": "2026-12-18T13:51:00+00:00",
  "critical": [
+  {
+   "id": "12db1dfe5357769f",
+   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "backdoor",
+   "konu": "Arka kapılar ve kalıcılık"
+  },
+  {
+   "id": "6536eaddc32dd109",
+   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "kod-enjeksiyonu",
+   "konu": "Uzaktan kod çalıştırma (RCE)"
+  },
+  {
+   "id": "f23de44869f1aeda",
+   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
   {
    "id": "7ad7d1ad5b679869",
    "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
@@ -136,30 +160,6 @@
    "kev": true,
    "ders": "cve-okuma",
    "konu": "Bir açık haberini nasıl okursun?"
-  },
-  {
-   "id": "fe64bcefc279755e",
-   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
-  },
-  {
-   "id": "0e570f4b2e8a199a",
-   "title": "Hostelworld data breach exposes guest bookings, contact details",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
-  },
-  {
-   "id": "05223b703a89e957",
-   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "auth-bypass",
-   "konu": "Kimlik doğrulama ve yetki atlatma"
   }
  ],
  "daily": {
