@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-18T18:53:07+00:00",
+ "updated": "2026-12-18T22:46:04+00:00",
  "critical": [
+  {
+   "id": "f2bf7c7ca86faf41",
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
   {
    "id": "3f7cfb7c7d371236",
    "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
@@ -58,6 +66,86 @@
    "konu": "Bir açık haberini nasıl okursun?"
   },
   {
+   "id": "61dbfbe3026c3014",
+   "title": "CVE-2026-152070: Acronis Acronis Backup — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "auth-bypass",
+   "konu": "Kimlik doğrulama ve yetki atlatma"
+  },
+  {
+   "id": "ca6af9e29383ec17",
+   "title": "CVE-2026-152079: Acronis Acronis Backup — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "yetki-yukseltme",
+   "konu": "Yetki yükseltme (Privilege escalation)"
+  },
+  {
+   "id": "374ee233d0acb7d4",
+   "title": "CVE-2026-146888: Mitel MiCollab — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "kod-enjeksiyonu",
+   "konu": "Uzaktan kod çalıştırma (RCE)"
+  },
+  {
+   "id": "2118a70ec4884535",
+   "title": "CVE-2026-146879: Mitel MiCollab — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "cve-okuma",
+   "konu": "Bir açık haberini nasıl okursun?"
+  },
+  {
+   "id": "be571fee50427abd",
+   "title": "CVE-2026-146868: Mitel MiCollab and MiVoice — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "cve-okuma",
+   "konu": "Bir açık haberini nasıl okursun?"
+  },
+  {
+   "id": "3de4f222d356e1dd",
+   "title": "CVE-2026-146859: Mitel MiCollab — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "kod-enjeksiyonu",
+   "konu": "Uzaktan kod çalıştırma (RCE)"
+  },
+  {
+   "id": "2ec9af65f5fe4826",
+   "title": "CVE-2026-146857: Mitel MiCollab — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "sql-injection",
+   "konu": "SQL Injection"
+  },
+  {
+   "id": "08620d43f650d913",
+   "title": "CVE-2026-155117: Mitel MiCollab — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "kod-enjeksiyonu",
+   "konu": "Uzaktan kod çalıştırma (RCE)"
+  },
+  {
+   "id": "63c91cfbbd772862",
+   "title": "CVE-2026-155111: Mitel MiCollab — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "auth-bypass",
+   "konu": "Kimlik doğrulama ve yetki atlatma"
+  },
+  {
+   "id": "9e9da787dd4f9168",
+   "title": "CVE-2026-155112: Mitel MiCollab — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "kod-enjeksiyonu",
+   "konu": "Uzaktan kod çalıştırma (RCE)"
+  },
+  {
    "id": "45b9ec9960f02c63",
    "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
    "source": "Dark Reading",
@@ -72,94 +160,6 @@
    "kev": false,
    "ders": "veri-ihlali",
    "konu": "Veri ihlali"
-  },
-  {
-   "id": "abc6c2fe5d52cfc4",
-   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "kod-enjeksiyonu",
-   "konu": "Uzaktan kod çalıştırma (RCE)"
-  },
-  {
-   "id": "dc804eb1f524e344",
-   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "cve-okuma",
-   "konu": "Bir açık haberini nasıl okursun?"
-  },
-  {
-   "id": "099115c88672f3f0",
-   "title": "Germany sends Android device alerts to Keenadu malware victims",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "mobil",
-   "konu": "Mobil cihaz güvenliği"
-  },
-  {
-   "id": "4c405e0a3b38b9bd",
-   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "kod-enjeksiyonu",
-   "konu": "Uzaktan kod çalıştırma (RCE)"
-  },
-  {
-   "id": "a82e564db209e945",
-   "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "zero-day",
-   "konu": "Zero-day ve yama yönetimi"
-  },
-  {
-   "id": "d5942b39bff049f3",
-   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "tedarik-zinciri",
-   "konu": "Tedarik zinciri saldırısı"
-  },
-  {
-   "id": "8d05e35d6bc5176e",
-   "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
-  },
-  {
-   "id": "7829509fb294d566",
-   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "yetki-yukseltme",
-   "konu": "Yetki yükseltme (Privilege escalation)"
-  },
-  {
-   "id": "d8320cc8fccaf298",
-   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "zero-day",
-   "konu": "Zero-day ve yama yönetimi"
-  },
-  {
-   "id": "bd106659f970e724",
-   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "backdoor",
-   "konu": "Arka kapılar ve kalıcılık"
-  },
-  {
-   "id": "25817a02b56c0938",
-   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "ai-guvenligi",
-   "konu": "Yapay zekâ modellerinin güvenliği"
   }
  ],
  "daily": {
