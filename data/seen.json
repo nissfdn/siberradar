@@ -1,5 +1,18 @@
 {
  "ids": [
+  "60eaf6ccf8c83ea7",
+  "3f7cfb7c7d371236",
+  "76687b0fff96a887",
+  "2eef5e54d0f9770d",
+  "21ab7510fabbc415",
+  "6538180a1b239eab",
+  "890f0950b3438343",
+  "4c319c4a75e37a72",
+  "24098f0ad5561f3f",
+  "d7e1ba763c15f50e",
+  "3aeade938fbaf241",
+  "73dd2a7b8870ab58",
+  "3818f5121552a717",
   "2d01740fb775e6fe",
   "f055506286166982",
   "9616900b4a35fef0",
@@ -676,15 +689,16 @@
   "24755a352d3db087"
  ],
  "daily_ids": [
+  "yetki-yukseltme",
   "zararli-yazilim",
   "auth-bypass",
   "ai-guvenligi",
   "kod-enjeksiyonu"
  ],
  "daily": {
-  "date": "2026-12-17",
-  "id": "zararli-yazilim",
-  "konu": "Zararlı yazılım ve bilgi hırsızları",
-  "text": "Zararlı yazılım (malware), cihaza gizlice kurulup zarar veren her türlü programdır. Günümüzde en yaygınlarından biri 'in… Bu konu son 2 günde 5 haberde geçti."
+  "date": "2026-12-18",
+  "id": "yetki-yukseltme",
+  "konu": "Yetki yükseltme (Privilege escalation)",
+  "text": "Yetki yükseltme, saldırganın sistemde sahip olduğu düşük yetkiyi (sıradan kullanıcı) yönetici, root veya SYSTEM seviyesi… Bu konu son 2 günde 5 haberde geçti."
  }
 }

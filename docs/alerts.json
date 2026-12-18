@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-18T13:51:00+00:00",
+ "updated": "2026-12-18T18:53:07+00:00",
  "critical": [
+  {
+   "id": "3f7cfb7c7d371236",
+   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "backdoor",
+   "konu": "Arka kapılar ve kalıcılık"
+  },
+  {
+   "id": "76687b0fff96a887",
+   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "kod-enjeksiyonu",
+   "konu": "Uzaktan kod çalıştırma (RCE)"
+  },
+  {
+   "id": "4c319c4a75e37a72",
+   "title": "Fake Job Interview Led to 1Password Data Breach",
+   "source": "SecurityWeek",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
   {
    "id": "12db1dfe5357769f",
    "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
@@ -136,36 +160,12 @@
    "kev": false,
    "ders": "ai-guvenligi",
    "konu": "Yapay zekâ modellerinin güvenliği"
-  },
-  {
-   "id": "fd4755bbbab7a29f",
-   "title": "CVE-2026-151754: Barracuda Networks Email Security Gateway (ESG) — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "kod-enjeksiyonu",
-   "konu": "Uzaktan kod çalıştırma (RCE)"
-  },
-  {
-   "id": "77ef0b8f26e91580",
-   "title": "CVE-2026-154269: Drupal Core — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "cve-okuma",
-   "konu": "Bir açık haberini nasıl okursun?"
-  },
-  {
-   "id": "b5e6996d5010cefa",
-   "title": "CVE-2026-133146: Ping Identity PingAM — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "cve-okuma",
-   "konu": "Bir açık haberini nasıl okursun?"
   }
  ],
  "daily": {
-  "date": "2026-12-17",
-  "id": "zararli-yazilim",
-  "konu": "Zararlı yazılım ve bilgi hırsızları",
-  "text": "Zararlı yazılım (malware), cihaza gizlice kurulup zarar veren her türlü programdır. Günümüzde en yaygınlarından biri 'in… Bu konu son 2 günde 5 haberde geçti."
+  "date": "2026-12-18",
+  "id": "yetki-yukseltme",
+  "konu": "Yetki yükseltme (Privilege escalation)",
+  "text": "Yetki yükseltme, saldırganın sistemde sahip olduğu düşük yetkiyi (sıradan kullanıcı) yönetici, root veya SYSTEM seviyesi… Bu konu son 2 günde 5 haberde geçti."
  }
 }
