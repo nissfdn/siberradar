@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-19T18:24:21+00:00",
+ "updated": "2026-12-19T22:06:18+00:00",
  "errors": {},
  "items": [
+  {
+   "id": "ec58ed4a7e9cc211",
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-19T20:43:28+00:00"
+  },
+  {
+   "id": "a064e7997338f178",
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-19T20:05:57+00:00"
+  },
+  {
+   "id": "628588c4c4ef8887",
+   "title": "Our favorite Installer things of 2026",
+   "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers an…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-19T18:42:05+00:00"
+  },
   {
    "id": "f595eb2636fcbbf5",
    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
@@ -19,7 +49,7 @@
    "id": "dd53c142f6d7bf42",
    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
    "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
    "source": "BleepingComputer",
    "category": "security",
    "tags": [],
@@ -211,16 +241,6 @@
    "category": "security",
    "tags": [],
    "published": "2026-12-18T20:12:09+00:00"
-  },
-  {
-   "id": "628588c4c4ef8887",
-   "title": "Our favorite Installer things of 2026",
-   "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-   "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers an…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-18T19:59:49+00:00"
   },
   {
    "id": "80944e86e4239b54",
@@ -4536,32 +4556,6 @@
    "category": "security",
    "tags": [],
    "published": "2026-12-14T09:28:23+00:00"
-  },
-  {
-   "id": "f6507bc35208c30a",
-   "title": "Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States",
-   "link": "https://www.securityweek.com/trump-orders-federal-cybersecurity-review-as-ai-fueled-attacks-hit-states/",
-   "summary": "Trump’s memo directs his administration to use advanced AI tools to shore up their own cybersecurity. The post Trump Orders Federal Cybersecurity Review as AI-Fueled Attacks Hit States appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-14T09:26:25+00:00",
-   "ders": "ai-guvenligi"
-  },
-  {
-   "id": "0d972e5b3035891f",
-   "title": "Five European Airlines Disclose Customer Data Breaches",
-   "link": "https://www.securityweek.com/five-european-airlines-disclose-customer-data-breaches/",
-   "summary": "A breach at payment provider APEXX Global alone has impacted more than 575,000 customers of three European airlines. The post Five European Airlines Disclose Customer Data Breaches appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-14T09:02:47+00:00",
-   "ders": "veri-ihlali"
   }
  ]
 }
