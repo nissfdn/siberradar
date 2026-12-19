@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-19T02:07:39+00:00",
+ "updated": "2026-12-19T07:53:00+00:00",
  "errors": {},
  "items": [
+  {
+   "id": "2bccd793874989e3",
+   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+   "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-19T06:57:04+00:00",
+   "ders": "mobil"
+  },
+  {
+   "id": "fb7a1aeafc6003be",
+   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-19T06:49:06+00:00",
+   "ders": "cve-okuma"
+  },
   {
    "id": "2cdcfbd5f187b6d6",
    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
@@ -530,7 +554,7 @@
    "id": "559a1aa04ff3deee",
    "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
    "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-   "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are …",
+   "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. Four of the 13 vulnerabi…",
    "source": "The Hacker News",
    "category": "security",
    "tags": [],
@@ -4540,26 +4564,6 @@
    "category": "ai",
    "tags": [],
    "published": "2026-12-13T19:33:17+00:00"
-  },
-  {
-   "id": "392619e752cb566f",
-   "title": "There’s more to the AI viking slop that’s circulating the internet",
-   "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-   "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-13T16:00:00+00:00"
-  },
-  {
-   "id": "81c6dac764a08b66",
-   "title": "There’s more to the AI Viking slop that’s circulating on the internet",
-   "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
-   "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-13T16:00:00+00:00"
   }
  ]
 }
