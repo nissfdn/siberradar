@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-19T07:53:00+00:00",
+ "updated": "2026-12-19T14:08:36+00:00",
  "critical": [
+  {
+   "id": "a325a7c33da245ba",
+   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "cve-okuma",
+   "konu": "Bir açık haberini nasıl okursun?"
+  },
   {
    "id": "f2bf7c7ca86faf41",
    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
@@ -149,14 +157,6 @@
    "id": "45b9ec9960f02c63",
    "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
    "source": "Dark Reading",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
-  },
-  {
-   "id": "03ae1b5cd9473d93",
-   "title": "Booking.com warns of third-party breach exposing ID verification data",
-   "source": "BleepingComputer",
    "kev": false,
    "ders": "veri-ihlali",
    "konu": "Veri ihlali"
