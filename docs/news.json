@@ -1,7 +1,30 @@
 {
- "updated": "2026-12-18T22:46:04+00:00",
+ "updated": "2026-12-19T02:07:39+00:00",
  "errors": {},
  "items": [
+  {
+   "id": "2cdcfbd5f187b6d6",
+   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-18T23:43:27+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "2fe628f83eba969f",
+   "title": "ChatGPT’s Skydive voice control is now on Windows",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporari…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-18T23:04:08+00:00"
+  },
   {
    "id": "f2bf7c7ca86faf41",
    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
@@ -725,6 +748,36 @@
    "ders": "kod-enjeksiyonu"
   },
   {
+   "id": "82e2ef08ecd121b5",
+   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+   "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+   "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+   "source": "OpenAI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-18T00:00:00+00:00"
+  },
+  {
+   "id": "d0c14dbf5a76a849",
+   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+   "link": "https://openai.com/business/customer-stories/qodo",
+   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+   "source": "OpenAI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-18T00:00:00+00:00"
+  },
+  {
+   "id": "d89c0cd582d77935",
+   "title": "From better models to faster inference with Etched",
+   "link": "https://openai.com/index/faster-inference-with-etched",
+   "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+   "source": "OpenAI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-18T00:00:00+00:00"
+  },
+  {
    "id": "3818f5121552a717",
    "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
    "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
@@ -970,7 +1023,7 @@
    "id": "c2548b031d4fa200",
    "title": "Claude will now let you trigger tasks and write emails by voice",
    "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-   "summary": "Claude can also now live translate a conversation with another person",
+   "summary": "Claude can also now live translate a conversation with another person.",
    "source": "TechCrunch AI",
    "category": "ai",
    "tags": [],
@@ -4507,63 +4560,6 @@
    "category": "ai",
    "tags": [],
    "published": "2026-12-13T16:00:00+00:00"
-  },
-  {
-   "id": "ee9febba20f1564c",
-   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-   "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-   "summary": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-13T15:26:13+00:00"
-  },
-  {
-   "id": "4d64bf9561c2cf8d",
-   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-   "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-   "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-13T15:00:00+00:00",
-   "ders": "ai-guvenligi"
-  },
-  {
-   "id": "56a924eb7a65c88e",
-   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-   "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-   "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volex…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-13T06:14:43+00:00",
-   "ders": "backdoor"
-  },
-  {
-   "id": "1092c7a737a34361",
-   "title": "Google may have paused its work with data-labeling startup Mercor",
-   "link": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-   "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-12T20:50:56+00:00"
-  },
-  {
-   "id": "1221b6ac423178de",
-   "title": "Researchers derailed AI cyberattacks with video games",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-   "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers le…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-12T19:13:34+00:00",
-   "ders": "ai-guvenligi"
   }
  ]
 }
