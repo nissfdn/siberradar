@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:08:36+00:00",
+ "updated": "2026-12-19T18:24:21+00:00",
  "critical": [
   {
    "id": "a325a7c33da245ba",
@@ -163,9 +163,9 @@
   }
  ],
  "daily": {
-  "date": "2026-12-18",
-  "id": "yetki-yukseltme",
-  "konu": "Yetki yükseltme (Privilege escalation)",
-  "text": "Yetki yükseltme, saldırganın sistemde sahip olduğu düşük yetkiyi (sıradan kullanıcı) yönetici, root veya SYSTEM seviyesi… Bu konu son 2 günde 5 haberde geçti."
+  "date": "2026-12-19",
+  "id": "backdoor",
+  "konu": "Arka kapılar ve kalıcılık",
+  "text": "Arka kapı (backdoor), saldırganın sisteme ilk girdikten sonra tekrar tekrar girebilmesi için bıraktığı gizli erişim yolu… Bu konu son 2 günde 2 haberde geçti."
  }
 }

@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-19T14:08:36+00:00",
+ "updated": "2026-12-19T18:24:21+00:00",
  "errors": {},
  "items": [
+  {
+   "id": "f595eb2636fcbbf5",
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [.…",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-19T15:26:32+00:00",
+   "ders": "zararli-yazilim"
+  },
+  {
+   "id": "dd53c142f6d7bf42",
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-19T15:17:34+00:00",
+   "ders": "veri-ihlali"
+  },
   {
    "id": "bfbb9f36e58091c0",
    "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
@@ -59,6 +83,16 @@
    "tags": [],
    "published": "2026-12-19T06:49:06+00:00",
    "ders": "cve-okuma"
+  },
+  {
+   "id": "62ac0a4ffafce5f9",
+   "title": "The year AI got better, and the backlash got worse",
+   "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the p…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-19T05:56:32+00:00"
   },
   {
    "id": "e6d959b1ae835dec",
@@ -4528,46 +4562,6 @@
    ],
    "published": "2026-12-14T09:02:47+00:00",
    "ders": "veri-ihlali"
-  },
-  {
-   "id": "17c50380101bd944",
-   "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
-   "summary": "Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-14T08:44:29+00:00",
-   "ders": "zero-day"
-  },
-  {
-   "id": "3e56e12bb5cf3228",
-   "title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-   "link": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-   "summary": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI. …",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-14T07:57:25+00:00",
-   "ders": "backdoor"
-  },
-  {
-   "id": "42c9ac6e168d1465",
-   "title": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-   "link": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-   "summary": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited. \"Partners and …",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-14T07:48:35+00:00",
-   "ders": "zero-day"
   }
  ]
 }
