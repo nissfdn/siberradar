@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-19T22:06:18+00:00",
+ "updated": "2026-12-20T00:55:35+00:00",
  "errors": {},
  "items": [
+  {
+   "id": "62ac0a4ffafce5f9",
+   "title": "The year AI got better, and the backlash got worse",
+   "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the p…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-20T00:06:08+00:00"
+  },
   {
    "id": "ec58ed4a7e9cc211",
    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -113,16 +123,6 @@
    "tags": [],
    "published": "2026-12-19T06:49:06+00:00",
    "ders": "cve-okuma"
-  },
-  {
-   "id": "62ac0a4ffafce5f9",
-   "title": "The year AI got better, and the backlash got worse",
-   "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the p…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-19T05:56:32+00:00"
   },
   {
    "id": "e6d959b1ae835dec",
