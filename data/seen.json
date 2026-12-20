@@ -1,5 +1,9 @@
 {
  "ids": [
+  "a0b59f8d6d20dd6c",
+  "727ee636288c657c",
+  "4c1e91f01a2ec832",
+  "d01a38becf658f0f",
   "c42d35410246bad7",
   "d79cdbe81e4a2a56",
   "ec58ed4a7e9cc211",
@@ -730,6 +734,7 @@
   "24755a352d3db087"
  ],
  "daily_ids": [
+  "apt",
   "backdoor",
   "yetki-yukseltme",
   "zararli-yazilim",
@@ -738,9 +743,9 @@
   "kod-enjeksiyonu"
  ],
  "daily": {
-  "date": "2026-12-19",
-  "id": "backdoor",
-  "konu": "Arka kapılar ve kalıcılık",
-  "text": "Arka kapı (backdoor), saldırganın sisteme ilk girdikten sonra tekrar tekrar girebilmesi için bıraktığı gizli erişim yolu… Bu konu son 2 günde 2 haberde geçti."
+  "date": "2026-12-20",
+  "id": "apt",
+  "konu": "Devlet destekli saldırganlar (APT)",
+  "text": "APT (Advanced Persistent Threat), genelde bir devlet adına çalışan, uzun süre fark edilmeden içeride kalmayı hedefleyen … Bu konu son 2 günde 1 haberde geçti."
  }
 }

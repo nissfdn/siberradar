@@ -1,7 +1,38 @@
 {
- "updated": "2026-12-20T13:17:16+00:00",
+ "updated": "2026-12-20T18:20:29+00:00",
  "errors": {},
  "items": [
+  {
+   "id": "a0b59f8d6d20dd6c",
+   "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-20T17:26:34+00:00"
+  },
+  {
+   "id": "727ee636288c657c",
+   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-20T16:10:00+00:00"
+  },
+  {
+   "id": "4c1e91f01a2ec832",
+   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-20T15:26:44+00:00",
+   "ders": "apt"
+  },
   {
    "id": "c42d35410246bad7",
    "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
@@ -262,6 +293,16 @@
    "category": "security",
    "tags": [],
    "published": "2026-12-18T20:12:09+00:00"
+  },
+  {
+   "id": "d01a38becf658f0f",
+   "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+   "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+   "summary": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
+   "source": "Dark Reading",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-18T20:11:56+00:00"
   },
   {
    "id": "80944e86e4239b54",
@@ -4512,51 +4553,6 @@
    ],
    "published": "2026-12-14T11:03:06+00:00",
    "ders": "ai-guvenligi"
-  },
-  {
-   "id": "7ee9d368aae004f3",
-   "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
-   "link": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/",
-   "summary": "The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply. The post British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-14T11:00:00+00:00"
-  },
-  {
-   "id": "e79eb756a4d3f885",
-   "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
-   "link": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
-   "summary": "Some official Windows installers and in-app updates for Mailbird Next, the rebuilt version of the Mailbird email client, were modified to include malware, the company said over the weekend. The malware gave a potential attacker a way into an affected computer, and the company ca…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-14T10:59:08+00:00",
-   "ders": "zararli-yazilim"
-  },
-  {
-   "id": "35d88e5af934db76",
-   "title": "Deloitte discloses data breach affecting employee payroll info",
-   "link": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
-   "summary": "Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-14T10:40:07+00:00",
-   "ders": "veri-ihlali"
-  },
-  {
-   "id": "e783a32bf3059e9f",
-   "title": "Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-   "link": "https://thehackernews.com/2026/12/etherscan-says-attackers-exploited.html",
-   "summary": "Ethereum blockchain explorer and search engine Etherscan disclosed on Monday that some of its servers were compromised by exploiting two recently disclosed security flaws in Microsoft ASP.NET and Internet Information Services (IIS), known as NemesIIS and IIS2Bleed, respectively.…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-14T10:03:00+00:00",
-   "ders": "bulut"
   }
  ]
 }
