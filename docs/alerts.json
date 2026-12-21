@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-21T08:52:08+00:00",
+ "updated": "2026-12-21T18:55:29+00:00",
  "critical": [
+  {
+   "id": "cee293d629becc94",
+   "title": "Coinbase data breach exposes customer KYC verification information",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "kripto",
+   "konu": "Kripto cüzdan ve borsa saldırıları"
+  },
+  {
+   "id": "aeb5948deedaf5ba",
+   "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+   "source": "SecurityWeek",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
+  {
+   "id": "fc6d92de1dd578b3",
+   "title": "Nestlé data breach exposed information of 1 million accounts",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
+  {
+   "id": "3be4202b51c6d2a8",
+   "title": "European railway operator Eurostar discloses data breach",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
+  {
+   "id": "4ce86ff394664e6b",
+   "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+   "source": "SecurityWeek",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
+  {
+   "id": "87a8c49ee22c5219",
+   "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+   "source": "SecurityWeek",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
   {
    "id": "6943de7bd0b9cf12",
    "title": "Konami Data Breach May Affect 2.2 Million Records",
@@ -24,60 +72,12 @@
    "kev": false,
    "ders": "veri-ihlali",
    "konu": "Veri ihlali"
-  },
-  {
-   "id": "3f7cfb7c7d371236",
-   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "backdoor",
-   "konu": "Arka kapılar ve kalıcılık"
-  },
-  {
-   "id": "76687b0fff96a887",
-   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "kod-enjeksiyonu",
-   "konu": "Uzaktan kod çalıştırma (RCE)"
-  },
-  {
-   "id": "4c319c4a75e37a72",
-   "title": "Fake Job Interview Led to 1Password Data Breach",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
-  },
-  {
-   "id": "12db1dfe5357769f",
-   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "backdoor",
-   "konu": "Arka kapılar ve kalıcılık"
-  },
-  {
-   "id": "6536eaddc32dd109",
-   "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "kod-enjeksiyonu",
-   "konu": "Uzaktan kod çalıştırma (RCE)"
-  },
-  {
-   "id": "f23de44869f1aeda",
-   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
   }
  ],
  "daily": {
-  "date": "2026-12-20",
-  "id": "apt",
-  "konu": "Devlet destekli saldırganlar (APT)",
-  "text": "APT (Advanced Persistent Threat), genelde bir devlet adına çalışan, uzun süre fark edilmeden içeride kalmayı hedefleyen … Bu konu son 2 günde 1 haberde geçti."
+  "date": "2026-12-21",
+  "id": "phishing",
+  "konu": "Oltalama (Phishing)",
+  "text": "Oltalama, kullanıcıyı sahte bir e-posta, SMS, telefon veya web sitesiyle kandırıp parola, kart bilgisi veya erişim elde … Bu konu son 2 günde 2 haberde geçti."
  }
 }

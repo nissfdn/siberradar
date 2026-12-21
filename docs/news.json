@@ -1,7 +1,452 @@
 {
- "updated": "2026-12-21T08:52:08+00:00",
+ "updated": "2026-12-21T18:55:29+00:00",
  "errors": {},
  "items": [
+  {
+   "id": "26f65af84593b239",
+   "title": "Another AI employee leaves Google over frontier pacing concerns",
+   "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+   "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-21T18:13:37+00:00"
+  },
+  {
+   "id": "a1a890e0b687450f",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "summary": "",
+   "source": "Hugging Face",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-21T18:12:39+00:00"
+  },
+  {
+   "id": "0709c648c56e5159",
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-21T18:05:35+00:00"
+  },
+  {
+   "id": "8f47520dc9a151f9",
+   "title": "Proton takes on Google Translate with a privacy-focused translation service",
+   "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+   "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-21T17:42:29+00:00"
+  },
+  {
+   "id": "d7185ea5b9e127b4",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "summary": "",
+   "source": "Hugging Face",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-21T17:08:49+00:00"
+  },
+  {
+   "id": "24f7cebdd11cf8e6",
+   "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+   "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+   "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-21T17:00:00+00:00"
+  },
+  {
+   "id": "a9305b21338ca334",
+   "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+   "link": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
+   "summary": "Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline. The post AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-21T16:59:49+00:00"
+  },
+  {
+   "id": "9ba978cd7e71d585",
+   "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+   "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+   "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-21T16:42:11+00:00"
+  },
+  {
+   "id": "1467247adfd34a93",
+   "title": "LastPass warns of new phishing attacks targeting master passwords",
+   "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+   "summary": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-21T16:01:21+00:00",
+   "ders": "phishing"
+  },
+  {
+   "id": "e6d959b1ae835dec",
+   "title": "Of course AI can’t make GTA VI",
+   "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafte…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-21T15:54:57+00:00"
+  },
+  {
+   "id": "006278598f52a0c7",
+   "title": "How SelectQuote Turned Compliance Into Better Access Control",
+   "link": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
+   "summary": "Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.",
+   "source": "Dark Reading",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-21T15:27:39+00:00"
+  },
+  {
+   "id": "cee293d629becc94",
+   "title": "Coinbase data breach exposes customer KYC verification information",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+   "summary": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-21T15:26:55+00:00",
+   "ders": "kripto"
+  },
+  {
+   "id": "6f66ab28bc635518",
+   "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+   "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+   "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on t…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-21T15:19:38+00:00"
+  },
+  {
+   "id": "2bfa370fefb6ac67",
+   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+   "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+   "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An offic…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-21T15:10:41+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "d98fb7b1696184fb",
+   "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
+   "link": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+   "summary": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued use.…",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-21T15:01:11+00:00",
+   "ders": "zararli-yazilim"
+  },
+  {
+   "id": "9d5c7c324c85b93f",
+   "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+   "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+   "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-21T14:52:36+00:00"
+  },
+  {
+   "id": "e83611b2fea1ec19",
+   "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+   "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-21T14:34:10+00:00"
+  },
+  {
+   "id": "7ed4470b81691d5e",
+   "title": "America's Cybersecurity Wake-Up Call",
+   "link": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
+   "summary": "How the US cybersecurity community can put its expertise and know-how behind solutions to today's mounting risk.",
+   "source": "Dark Reading",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-21T14:00:24+00:00"
+  },
+  {
+   "id": "9c1d65794f56e224",
+   "title": "2026: The Year Cybersecurity Changed Speed",
+   "link": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
+   "summary": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026: The Year Cybersecurity Changed Speed appeared first on Sec…",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-21T14:00:00+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "6c6bf9729b708b2e",
+   "title": "Introducing OpenAI Voyager",
+   "link": "https://openai.com/index/voyager",
+   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "source": "OpenAI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-21T14:00:00+00:00"
+  },
+  {
+   "id": "aeb5948deedaf5ba",
+   "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+   "link": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+   "summary": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-21T13:45:35+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "c42d35410246bad7",
+   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the fie…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-21T13:40:01+00:00"
+  },
+  {
+   "id": "305e0e084d57ace6",
+   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" a…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-21T13:39:36+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "590a5bff973cd79f",
+   "title": "When we look at AI all we see is ourselves",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+   "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Ear…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-21T13:39:12+00:00"
+  },
+  {
+   "id": "130099018c78206b",
+   "title": "Instinct is the first AI agent given access to Amazon listings",
+   "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from …",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-21T13:30:22+00:00"
+  },
+  {
+   "id": "30b0043abb032814",
+   "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+   "link": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
+   "summary": "Fresh ATS updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low. The post Max-Severity Vulnerabilities Patched in Apache Traffic Server appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-21T13:10:55+00:00",
+   "ders": "cve-okuma"
+  },
+  {
+   "id": "fc6d92de1dd578b3",
+   "title": "Nestlé data breach exposed information of 1 million accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+   "summary": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million accounts. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-21T12:56:24+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "e28c0645ad000947",
+   "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+   "link": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+   "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up …",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-21T12:29:54+00:00",
+   "ders": "zararli-yazilim"
+  },
+  {
+   "id": "448dec40e6428622",
+   "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+   "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+   "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs use…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-21T12:21:36+00:00",
+   "ders": "sir-sizintisi"
+  },
+  {
+   "id": "27448f7f45e7123a",
+   "title": "Meta Spies on Muse Conversations",
+   "link": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+   "summary": "Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “ interests “: We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta’s other apps, i…",
+   "source": "Schneier on Security",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-21T12:02:15+00:00"
+  },
+  {
+   "id": "3be4202b51c6d2a8",
+   "title": "European railway operator Eurostar discloses data breach",
+   "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+   "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-21T11:38:02+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "3b559a864c9c98a8",
+   "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
+   "link": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
+   "summary": "Hollie Hennessy of Omdia explains why air gapping and legacy defenses no longer protect OT environments, and how AI, weak visibility and slow identity management adoption widen security gaps.",
+   "source": "Dark Reading",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-21T11:30:35+00:00"
+  },
+  {
+   "id": "993e626fc65ec7d7",
+   "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+   "link": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+   "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of GhostBroker on Android devices and DarkSwordBroker on iPhones, acc…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-21T11:30:25+00:00",
+   "ders": "mobil"
+  },
+  {
+   "id": "5d21b2cf1a703a16",
+   "title": "Your Post-Quantum Migration Needs Five Deadlines",
+   "link": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+   "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic published a theoretical quantum attack on the math behind ML-KEM and…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-21T11:30:00+00:00"
+  },
+  {
+   "id": "207bd46ddb30e954",
+   "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+   "link": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+   "summary": "OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-21T11:17:50+00:00"
+  },
+  {
+   "id": "4781ef22d7fa33b6",
+   "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+   "link": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
+   "summary": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience.",
+   "source": "Dark Reading",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-21T11:14:11+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "6db80059b48f678c",
+   "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
+   "link": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
+   "summary": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.",
+   "source": "Dark Reading",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-21T11:05:15+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "4ce86ff394664e6b",
+   "title": "British Tax Agency Data Breach Impacts 8.5 Million",
+   "link": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+   "summary": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-21T10:40:10+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "87a8c49ee22c5219",
+   "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+   "link": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+   "summary": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. The post Guitar Center Data Breach Hits Nearly 4.4 Million People appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-21T09:50:31+00:00",
+   "ders": "veri-ihlali"
+  },
   {
    "id": "1834648a13ab4590",
    "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
@@ -39,6 +484,26 @@
    "ders": "phishing"
   },
   {
+   "id": "161319e6b534ba7a",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "link": "https://openai.com/index/gpt-ada-physics",
+   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "source": "OpenAI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-21T06:00:00+00:00"
+  },
+  {
+   "id": "f63c4d8b71c53fa6",
+   "title": "The next generation of game development",
+   "link": "https://openai.com/index/next-generation-game-development",
+   "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "source": "OpenAI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-21T05:44:00+00:00"
+  },
+  {
    "id": "922b219737d5c516",
    "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
    "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
@@ -48,19 +513,6 @@
    "tags": [],
    "published": "2026-12-21T03:53:54+00:00",
    "ders": "auth-bypass"
-  },
-  {
-   "id": "305e0e084d57ace6",
-   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-   "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" a…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-21T02:08:49+00:00",
-   "ders": "ai-guvenligi"
   },
   {
    "id": "53b50c02e22b87a3",
@@ -132,16 +584,6 @@
    "tags": [],
    "published": "2026-12-20T15:26:44+00:00",
    "ders": "apt"
-  },
-  {
-   "id": "c42d35410246bad7",
-   "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-   "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the fie…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-20T11:59:15+00:00"
   },
   {
    "id": "d79cdbe81e4a2a56",
@@ -265,16 +707,6 @@
    "tags": [],
    "published": "2026-12-19T06:49:06+00:00",
    "ders": "cve-okuma"
-  },
-  {
-   "id": "e6d959b1ae835dec",
-   "title": "Of course AI can’t make GTA VI",
-   "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-   "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafte…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-19T00:45:16+00:00"
   },
   {
    "id": "2cdcfbd5f187b6d6",
@@ -4135,421 +4567,6 @@
    ],
    "published": "2026-12-14T22:32:08+00:00",
    "ders": "ai-guvenligi"
-  },
-  {
-   "id": "a0ba47e25fe0a8bf",
-   "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-   "summary": "Hackers abused the official notification feed for the Popup Maker WordPress plugin in a supply-chain attack to distribute malicious JavaScript. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-14T21:56:54+00:00",
-   "ders": "backdoor"
-  },
-  {
-   "id": "91f25bb73689731a",
-   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-   "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-   "summary": "",
-   "source": "Hugging Face",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-14T21:49:44+00:00"
-  },
-  {
-   "id": "8b4c150c767e6708",
-   "title": "Official Windows Mailbird installer compromised to push malware",
-   "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-   "summary": "An official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access to Windows systems. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-14T20:59:49+00:00",
-   "ders": "zararli-yazilim"
-  },
-  {
-   "id": "f3c1d6a9e2d94859",
-   "title": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
-   "summary": "The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.",
-   "source": "Dark Reading",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-14T20:49:59+00:00",
-   "ders": "phishing"
-  },
-  {
-   "id": "c4d283eb67132a0e",
-   "title": "AI fan films have none of their low-budget predecessors’ human charm",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-   "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the lat…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-14T20:44:15+00:00"
-  },
-  {
-   "id": "84ba1eb00f3040a1",
-   "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-   "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-   "summary": "Perplexity's pivot to enterprise AI is working.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-14T20:41:52+00:00"
-  },
-  {
-   "id": "596894ac2d3e333e",
-   "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-   "link": "https://openai.com/index/norad-tracks-santa-2026",
-   "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-   "source": "OpenAI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-14T20:00:00+00:00"
-  },
-  {
-   "id": "dd0a1ccf9ed935bc",
-   "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-   "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-   "summary": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-14T19:38:11+00:00"
-  },
-  {
-   "id": "a88f38f77d6d1d53",
-   "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-   "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, …",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-14T19:34:24+00:00"
-  },
-  {
-   "id": "91f91bd975c7e8bb",
-   "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-   "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-   "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-14T19:32:28+00:00"
-  },
-  {
-   "id": "0d092bdeb2f413ba",
-   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-   "summary": "A critical vulnerability in the widely used Python library fastcore remains unpatched months after it was responsibly disclosed to the maintainer and proof-of-concept exploit code became available. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-14T19:32:22+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "6766033d8d609575",
-   "title": "Apple’s iOS 27.3 update expands Siri AI",
-   "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-   "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, wit…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-14T18:32:19+00:00"
-  },
-  {
-   "id": "568ba423a4c2f3bd",
-   "title": "Apple is delaying Siri Recap and Live Rewind",
-   "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-   "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback fr…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-14T18:24:00+00:00"
-  },
-  {
-   "id": "f87c9385f8d3d058",
-   "title": "We might be easier to clone than we think",
-   "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys),…",
-   "source": "MIT Tech Review AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-14T18:07:49+00:00"
-  },
-  {
-   "id": "250fe17bbcbb989e",
-   "title": "Meet Skydive",
-   "link": "https://openai.com/index/meet-skydive",
-   "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-   "source": "OpenAI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-14T18:00:00+00:00"
-  },
-  {
-   "id": "6b47347d51fbf3ad",
-   "title": "Is insurance the answer?",
-   "link": "https://openai.com/index/is-insurance-the-answer",
-   "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-   "source": "OpenAI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-14T18:00:00+00:00"
-  },
-  {
-   "id": "ae77276cff230bae",
-   "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-   "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-   "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the com…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-14T17:37:01+00:00"
-  },
-  {
-   "id": "58079d2cbe56325c",
-   "title": "Upcoming Speaking Engagements",
-   "link": "https://www.schneier.com/blog/archives/2026/12/upcoming-speaking-engagements-63.html",
-   "summary": "This is a current list of where and when I am scheduled to speak: I’m speaking at Capricon 47 in Chicago, Illinois, USA. The convention runs January 28-31, 2027, and my talk is on Friday the 29th. The list is maintained on this page .",
-   "source": "Schneier on Security",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-14T17:10:06+00:00"
-  },
-  {
-   "id": "9fcdb2188011bf2f",
-   "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-   "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-   "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in …",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-14T17:01:55+00:00",
-   "ders": "phishing"
-  },
-  {
-   "id": "5194aaaa867e3d84",
-   "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-   "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-   "summary": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-14T17:00:00+00:00"
-  },
-  {
-   "id": "9c625edf745daf76",
-   "title": "Google’s new Gemini agent takes on Muse and Instinct",
-   "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-   "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-14T17:00:00+00:00"
-  },
-  {
-   "id": "1f785d3760824dba",
-   "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-   "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-   "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on …",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-14T16:52:05+00:00",
-   "ders": "ransomware"
-  },
-  {
-   "id": "beb531d9ede50fce",
-   "title": "Gemini AI is getting a Muse-like agentic makeover",
-   "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-   "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gate…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-14T16:49:08+00:00"
-  },
-  {
-   "id": "898ba13ce58d7a3c",
-   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-   "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-   "summary": "An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency. [..…",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-14T16:36:17+00:00",
-   "ders": "ransomware"
-  },
-  {
-   "id": "841bfb967b9d5175",
-   "title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-   "link": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-   "summary": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico. Internal documents revealed as part of c…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-14T15:40:17+00:00"
-  },
-  {
-   "id": "3992292084d6774e",
-   "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-   "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-   "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some ha…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-14T15:37:39+00:00",
-   "ders": "backdoor"
-  },
-  {
-   "id": "dfc31c910864cb04",
-   "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
-   "summary": "A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far.",
-   "source": "Dark Reading",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-14T15:33:19+00:00",
-   "ders": "tedarik-zinciri"
-  },
-  {
-   "id": "be3cd8a1227feda5",
-   "title": "OpenAI’s new water and power numbers are missing the big picture",
-   "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-   "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours …",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-14T15:16:47+00:00"
-  },
-  {
-   "id": "764fda784ae2921f",
-   "title": "Stack Overflow’s boss insists it isn’t dying",
-   "link": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
-   "summary": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are n…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-14T15:05:50+00:00"
-  },
-  {
-   "id": "147f053cda64f0a9",
-   "title": "Backup is now a security control: Building the 2027 MSP stack",
-   "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-   "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. […",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-14T15:01:11+00:00",
-   "ders": "ransomware"
-  },
-  {
-   "id": "b39a79c95080f1d2",
-   "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
-   "link": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/",
-   "summary": "Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government. The post Suspected Kazu Ransomware Operator Arrested in Morocco appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-14T14:27:10+00:00",
-   "ders": "ransomware"
-  },
-  {
-   "id": "c66761e38d579d85",
-   "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
-   "link": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
-   "summary": "The company has observed an increase in AI-assisted intrusion attempts but has not specifically attributed the incidents to AI. The post Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-14T14:20:20+00:00"
-  },
-  {
-   "id": "866887b8bf38059e",
-   "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-   "summary": "Attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw in the service dubbed SoftSeal. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-14T14:04:56+00:00",
-   "ders": "phishing"
-  },
-  {
-   "id": "31e7110cd77f6797",
-   "title": "Critical Vite Vulnerability Exploited Before CVE Publication",
-   "link": "https://www.securityweek.com/critical-vite-vulnerability-exploited-before-cve-publication/",
-   "summary": "Tracked as CVE-2026-140097, the flaw allows unauthenticated attackers to achieve remote code execution. The post Critical Vite Vulnerability Exploited Before CVE Publication appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-14T13:30:05+00:00",
-   "ders": "auth-bypass"
-  },
-  {
-   "id": "2e4e0e7733c5d12f",
-   "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-   "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-   "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today. The company confi…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-14T13:16:33+00:00",
-   "ders": "zararli-yazilim"
-  },
-  {
-   "id": "44d4ce5377d12013",
-   "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-   "link": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-   "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems. \"Zotero-mcp-server\" is a Python package that allows AI assistants to directly i…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-14T13:16:08+00:00",
-   "ders": "zararli-yazilim"
-  },
-  {
-   "id": "2c60047e90684b90",
-   "title": "Microsoft: Windows Server 2016 reaches end of support next month",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
-   "summary": "Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-14T12:53:26+00:00",
-   "ders": "zero-day"
-  },
-  {
-   "id": "3c502d57a017c198",
-   "title": "Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks",
-   "link": "https://www.securityweek.com/social-security-administration-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
-   "summary": "The decision could make it harder for some people who are out of work — especially those making new claims — to get benefits. The post Social Security Administration Cuts Off Some Computer Connections From States Amid Cyberattacks appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-14T12:53:15+00:00"
   }
  ]
 }

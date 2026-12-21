@@ -1,5 +1,43 @@
 {
  "ids": [
+  "26f65af84593b239",
+  "a1a890e0b687450f",
+  "0709c648c56e5159",
+  "8f47520dc9a151f9",
+  "d7185ea5b9e127b4",
+  "24f7cebdd11cf8e6",
+  "a9305b21338ca334",
+  "9ba978cd7e71d585",
+  "1467247adfd34a93",
+  "006278598f52a0c7",
+  "cee293d629becc94",
+  "6f66ab28bc635518",
+  "2bfa370fefb6ac67",
+  "d98fb7b1696184fb",
+  "9d5c7c324c85b93f",
+  "e83611b2fea1ec19",
+  "7ed4470b81691d5e",
+  "9c1d65794f56e224",
+  "6c6bf9729b708b2e",
+  "aeb5948deedaf5ba",
+  "590a5bff973cd79f",
+  "130099018c78206b",
+  "30b0043abb032814",
+  "fc6d92de1dd578b3",
+  "e28c0645ad000947",
+  "448dec40e6428622",
+  "27448f7f45e7123a",
+  "3be4202b51c6d2a8",
+  "3b559a864c9c98a8",
+  "993e626fc65ec7d7",
+  "5d21b2cf1a703a16",
+  "207bd46ddb30e954",
+  "4781ef22d7fa33b6",
+  "6db80059b48f678c",
+  "4ce86ff394664e6b",
+  "87a8c49ee22c5219",
+  "161319e6b534ba7a",
+  "f63c4d8b71c53fa6",
   "1834648a13ab4590",
   "6943de7bd0b9cf12",
   "f22b26f961876ba7",
@@ -742,6 +780,7 @@
   "24755a352d3db087"
  ],
  "daily_ids": [
+  "phishing",
   "apt",
   "backdoor",
   "yetki-yukseltme",
@@ -751,9 +790,9 @@
   "kod-enjeksiyonu"
  ],
  "daily": {
-  "date": "2026-12-20",
-  "id": "apt",
-  "konu": "Devlet destekli saldırganlar (APT)",
-  "text": "APT (Advanced Persistent Threat), genelde bir devlet adına çalışan, uzun süre fark edilmeden içeride kalmayı hedefleyen … Bu konu son 2 günde 1 haberde geçti."
+  "date": "2026-12-21",
+  "id": "phishing",
+  "konu": "Oltalama (Phishing)",
+  "text": "Oltalama, kullanıcıyı sahte bir e-posta, SMS, telefon veya web sitesiyle kandırıp parola, kart bilgisi veya erişim elde … Bu konu son 2 günde 2 haberde geçti."
  }
 }
