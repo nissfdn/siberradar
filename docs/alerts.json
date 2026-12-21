@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-21T02:01:47+00:00",
+ "updated": "2026-12-21T08:52:08+00:00",
  "critical": [
+  {
+   "id": "6943de7bd0b9cf12",
+   "title": "Konami Data Breach May Affect 2.2 Million Records",
+   "source": "SecurityWeek",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
   {
    "id": "a325a7c33da245ba",
    "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
@@ -64,14 +72,6 @@
    "kev": false,
    "ders": "veri-ihlali",
    "konu": "Veri ihlali"
-  },
-  {
-   "id": "7ad7d1ad5b679869",
-   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "cve-okuma",
-   "konu": "Bir açık haberini nasıl okursun?"
   }
  ],
  "daily": {

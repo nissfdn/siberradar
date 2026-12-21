@@ -1,7 +1,67 @@
 {
- "updated": "2026-12-21T02:01:47+00:00",
+ "updated": "2026-12-21T08:52:08+00:00",
  "errors": {},
  "items": [
+  {
+   "id": "1834648a13ab4590",
+   "title": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+   "link": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/",
+   "summary": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-21T08:37:18+00:00"
+  },
+  {
+   "id": "6943de7bd0b9cf12",
+   "title": "Konami Data Breach May Affect 2.2 Million Records",
+   "link": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/",
+   "summary": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. The post Konami Data Breach May Affect 2.2 Million Records appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-21T08:26:35+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "f22b26f961876ba7",
+   "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+   "link": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+   "summary": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting development operations (DevOps) employees of blockchain and crypt…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-21T07:27:23+00:00",
+   "ders": "phishing"
+  },
+  {
+   "id": "922b219737d5c516",
+   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+   "summary": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-21T03:53:54+00:00",
+   "ders": "auth-bypass"
+  },
+  {
+   "id": "305e0e084d57ace6",
+   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" a…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-21T02:08:49+00:00",
+   "ders": "ai-guvenligi"
+  },
   {
    "id": "53b50c02e22b87a3",
    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
@@ -4490,65 +4550,6 @@
    "category": "security",
    "tags": [],
    "published": "2026-12-14T12:53:15+00:00"
-  },
-  {
-   "id": "1ac1c1c88ca960d7",
-   "title": "MedCom Solutions Data Breach Affects 500,000 People",
-   "link": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
-   "summary": "Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider. The post MedCom Solutions Data Breach Affects 500,000 People appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-14T12:19:01+00:00",
-   "ders": "tedarik-zinciri"
-  },
-  {
-   "id": "6e879cc02750c3e2",
-   "title": "Deloitte Notifies US Employees of Payroll Data Breach",
-   "link": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
-   "summary": "In September, a threat actor accessed Deloitte’s payroll records, which contain employees’ personal and financial information. The post Deloitte Notifies US Employees of Payroll Data Breach appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-14T12:06:52+00:00",
-   "ders": "veri-ihlali"
-  },
-  {
-   "id": "366391dfd5e0a8e6",
-   "title": "AI Solves J.O. Mauborgone’s 1915 Cipher",
-   "link": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
-   "summary": "Another historical cipher is solved using AI. The cipher: A challenge cipher of 499 letters in 100 groups, sent from Manila on 21 October 1915 by First Lieutenant J. O. Mauborgne, 8th Infantry, to the Director of the Army Signal School at Fort Leavenworth; the school circulated …",
-   "source": "Schneier on Security",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-14T12:05:32+00:00"
-  },
-  {
-   "id": "2695eb3bd9fb881e",
-   "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
-   "link": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
-   "summary": "This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. …",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-14T12:00:00+00:00",
-   "ders": "tedarik-zinciri"
-  },
-  {
-   "id": "763f7b94f11864e5",
-   "title": "Preserving human understanding in the age of superintelligence",
-   "link": "https://openai.com/index/preserving-human-understanding",
-   "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-   "source": "OpenAI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-14T12:00:00+00:00"
   }
  ]
 }
