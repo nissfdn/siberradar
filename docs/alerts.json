@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:21:24+00:00",
+ "updated": "2026-12-21T02:01:47+00:00",
  "critical": [
   {
    "id": "a325a7c33da245ba",
@@ -72,94 +72,6 @@
    "kev": false,
    "ders": "cve-okuma",
    "konu": "Bir açık haberini nasıl okursun?"
-  },
-  {
-   "id": "61dbfbe3026c3014",
-   "title": "CVE-2026-152070: Acronis Acronis Backup — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "auth-bypass",
-   "konu": "Kimlik doğrulama ve yetki atlatma"
-  },
-  {
-   "id": "ca6af9e29383ec17",
-   "title": "CVE-2026-152079: Acronis Acronis Backup — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "yetki-yukseltme",
-   "konu": "Yetki yükseltme (Privilege escalation)"
-  },
-  {
-   "id": "374ee233d0acb7d4",
-   "title": "CVE-2026-146888: Mitel MiCollab — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "kod-enjeksiyonu",
-   "konu": "Uzaktan kod çalıştırma (RCE)"
-  },
-  {
-   "id": "2118a70ec4884535",
-   "title": "CVE-2026-146879: Mitel MiCollab — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "cve-okuma",
-   "konu": "Bir açık haberini nasıl okursun?"
-  },
-  {
-   "id": "be571fee50427abd",
-   "title": "CVE-2026-146868: Mitel MiCollab and MiVoice — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "cve-okuma",
-   "konu": "Bir açık haberini nasıl okursun?"
-  },
-  {
-   "id": "3de4f222d356e1dd",
-   "title": "CVE-2026-146859: Mitel MiCollab — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "kod-enjeksiyonu",
-   "konu": "Uzaktan kod çalıştırma (RCE)"
-  },
-  {
-   "id": "2ec9af65f5fe4826",
-   "title": "CVE-2026-146857: Mitel MiCollab — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "sql-injection",
-   "konu": "SQL Injection"
-  },
-  {
-   "id": "08620d43f650d913",
-   "title": "CVE-2026-155117: Mitel MiCollab — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "kod-enjeksiyonu",
-   "konu": "Uzaktan kod çalıştırma (RCE)"
-  },
-  {
-   "id": "63c91cfbbd772862",
-   "title": "CVE-2026-155111: Mitel MiCollab — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "auth-bypass",
-   "konu": "Kimlik doğrulama ve yetki atlatma"
-  },
-  {
-   "id": "9e9da787dd4f9168",
-   "title": "CVE-2026-155112: Mitel MiCollab — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "kod-enjeksiyonu",
-   "konu": "Uzaktan kod çalıştırma (RCE)"
-  },
-  {
-   "id": "45b9ec9960f02c63",
-   "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
-   "source": "Dark Reading",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
   }
  ],
  "daily": {

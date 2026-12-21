@@ -1,7 +1,27 @@
 {
- "updated": "2026-12-20T22:21:24+00:00",
+ "updated": "2026-12-21T02:01:47+00:00",
  "errors": {},
  "items": [
+  {
+   "id": "53b50c02e22b87a3",
+   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-21T01:00:00+00:00"
+  },
+  {
+   "id": "62ac0a4ffafce5f9",
+   "title": "The year AI got better, and the backlash got worse",
+   "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the p…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-20T23:34:02+00:00"
+  },
   {
    "id": "a7de0e012d46f7b3",
    "title": "‘Dune’ director says ‘there’s no AI in the film’",
@@ -73,16 +93,6 @@
    "tags": [],
    "published": "2026-12-20T11:00:00+00:00",
    "ders": "cve-okuma"
-  },
-  {
-   "id": "62ac0a4ffafce5f9",
-   "title": "The year AI got better, and the backlash got worse",
-   "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-   "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the p…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-20T00:06:08+00:00"
   },
   {
    "id": "ec58ed4a7e9cc211",
@@ -4539,17 +4549,6 @@
    "category": "ai",
    "tags": [],
    "published": "2026-12-14T12:00:00+00:00"
-  },
-  {
-   "id": "b498d000705fa838",
-   "title": "Microsoft says December security updates may fail on some PCs",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
-   "summary": "Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-14T11:46:23+00:00",
-   "ders": "zero-day"
   }
  ]
 }
