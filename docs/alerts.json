@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-22T16:43:52+00:00",
+ "updated": "2026-12-22T21:56:29+00:00",
  "critical": [
+  {
+   "id": "b872206fd0433ccc",
+   "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+   "source": "Dark Reading",
+   "kev": false,
+   "ders": "kod-enjeksiyonu",
+   "konu": "Uzaktan kod çalıştırma (RCE)"
+  },
   {
    "id": "7633dadf49bd0560",
    "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
@@ -46,6 +54,22 @@
    "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
    "source": "The Hacker News",
    "kev": false,
+   "ders": "mobil",
+   "konu": "Mobil cihaz güvenliği"
+  },
+  {
+   "id": "16a934af3c59f4ae",
+   "title": "CVE-2026-138442: ServiceNow ServiceNow AI Platform — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "ai-guvenligi",
+   "konu": "Yapay zekâ modellerinin güvenliği"
+  },
+  {
+   "id": "b62a1c261e2480d3",
+   "title": "CVE-2026-145459: Apple iOS and iPadOS — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
    "ders": "mobil",
    "konu": "Mobil cihaz güvenliği"
   },

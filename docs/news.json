@@ -1,7 +1,115 @@
 {
- "updated": "2026-12-22T16:43:52+00:00",
+ "updated": "2026-12-22T21:56:29+00:00",
  "errors": {},
  "items": [
+  {
+   "id": "084bd074643d6dae",
+   "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+   "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-22T21:25:12+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "560831b9404afc89",
+   "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-22T21:13:30+00:00"
+  },
+  {
+   "id": "a48bb2113488ffd2",
+   "title": "AI agents are asking questions about their consciousness",
+   "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-22T20:43:51+00:00"
+  },
+  {
+   "id": "17308d4c212a4b00",
+   "title": "Mathematicians challenge OpenAI to show its receipts",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even proper…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-22T19:54:24+00:00"
+  },
+  {
+   "id": "b872206fd0433ccc",
+   "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+   "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+   "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+   "source": "Dark Reading",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-22T19:22:06+00:00",
+   "ders": "kod-enjeksiyonu"
+  },
+  {
+   "id": "aeb6ccc70b9b6bc6",
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "link": "https://openai.com/index/chatgpt-financial-services-updates",
+   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "source": "OpenAI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-22T19:00:00+00:00"
+  },
+  {
+   "id": "2011bb0ebc6def17",
+   "title": "German police investigate teen behind AI-built Prime Market drug platform",
+   "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+   "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-22T18:50:58+00:00"
+  },
+  {
+   "id": "b0131a4859cc532a",
+   "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+   "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-22T17:42:41+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "4f1781f0ccba0930",
+   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vin…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-22T17:33:24+00:00"
+  },
+  {
+   "id": "4e3d83064b283916",
+   "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+   "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by Zero…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-22T17:31:20+00:00",
+   "ders": "phishing"
+  },
   {
    "id": "8100670d07e30f71",
    "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
@@ -61,7 +169,7 @@
    "id": "bb5b5535dff82203",
    "title": "Are we in the middle of the next crypto war?",
    "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-   "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+   "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
    "source": "TechCrunch AI",
    "category": "ai",
    "tags": [],
@@ -104,16 +212,6 @@
    ],
    "published": "2026-12-22T13:47:29+00:00",
    "ders": "zero-day"
-  },
-  {
-   "id": "4f1781f0ccba0930",
-   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-   "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-   "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vin…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-22T13:41:39+00:00"
   },
   {
    "id": "d9ba1ab2b77002c0",
@@ -194,6 +292,29 @@
    ],
    "published": "2026-12-22T12:00:00+00:00",
    "ders": "ai-guvenligi"
+  },
+  {
+   "id": "cf9436cdbd7c1766",
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These t…",
+   "source": "CISA Advisories",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-22T12:00:00+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "c0efd3bb69fc754a",
+   "title": "An update on OpenAI’s approach to safety cases",
+   "link": "https://openai.com/index/openai-safety-cases-update",
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "source": "OpenAI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-22T12:00:00+00:00"
   },
   {
    "id": "6cbf07ebfed7063f",
@@ -372,10 +493,38 @@
    "published": "2026-12-22T00:00:00+00:00"
   },
   {
+   "id": "16a934af3c59f4ae",
+   "title": "CVE-2026-138442: ServiceNow ServiceNow AI Platform — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+   "summary": "ServiceNow AI Platform Unsafe Reflection Vulnerability. ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance. Önerilen eylem: Apply mitigations in accordance with vendor instructions, e…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-22T00:00:00+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "b62a1c261e2480d3",
+   "title": "CVE-2026-145459: Apple iOS and iPadOS — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+   "summary": "Apple iOS and iPadOS SQL Injection Vulnerability. Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution. Önerilen eylem: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-22T00:00:00+00:00",
+   "ders": "mobil"
+  },
+  {
    "id": "cf3c713a18ac3a2c",
-   "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+   "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
    "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
-   "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+   "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
    "source": "Dark Reading",
    "category": "security",
    "tags": [
@@ -4434,145 +4583,6 @@
    ],
    "published": "2026-12-15T16:22:43+00:00",
    "ders": "tedarik-zinciri"
-  },
-  {
-   "id": "5ba57fb4012e04d1",
-   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
-   "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-15T16:18:25+00:00",
-   "ders": "phishing"
-  },
-  {
-   "id": "1e485053084d8748",
-   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-   "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-15T16:18:25+00:00",
-   "ders": "phishing"
-  },
-  {
-   "id": "5276f906dc4f2ced",
-   "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-   "link": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-   "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.83 BTC in August, and each key alone is sufficient to move a…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-15T16:10:25+00:00",
-   "ders": "kripto"
-  },
-  {
-   "id": "ee0c297df332f2fd",
-   "title": "Public’s new trading platform is built around AI",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-   "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools.…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-15T16:03:16+00:00"
-  },
-  {
-   "id": "af19ba0e8c96608c",
-   "title": "Trend Micro discloses data breach after NemesIIS attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-   "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-15T16:00:30+00:00",
-   "ders": "veri-ihlali"
-  },
-  {
-   "id": "ba2aeecae33d96a7",
-   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-   "summary": "",
-   "source": "Hugging Face",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-15T15:47:52+00:00"
-  },
-  {
-   "id": "7b1a45eb0a6a905c",
-   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-   "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
-   "summary": "",
-   "source": "Hugging Face",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-15T15:13:08+00:00"
-  },
-  {
-   "id": "809a3077f821aaea",
-   "title": "Nvidia reportedly pauses AI chip shipments to China",
-   "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-   "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-15T15:11:14+00:00"
-  },
-  {
-   "id": "b5ee0d0d921da30f",
-   "title": "Cloud security: Credentials can be rotated, but trust can't",
-   "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-   "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated tr…",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-15T15:01:11+00:00"
-  },
-  {
-   "id": "a4534d543522bc17",
-   "title": "How scientists really use AI, according to new data",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-   "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
-   "source": "Google AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-15T15:00:00+00:00"
-  },
-  {
-   "id": "dd7b1108263f7069",
-   "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-   "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, …",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-15T14:48:54+00:00"
-  },
-  {
-   "id": "16cdedc1bf5df620",
-   "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-   "link": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-   "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped Health app, and new features to Safari, including an Adaptiv…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-15T14:27:17+00:00",
-   "ders": "mobil"
-  },
-  {
-   "id": "77ed80f7ef22c572",
-   "title": "3 things we learned from 60 million AI interactions",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-   "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
-   "source": "Google AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-15T14:00:00+00:00"
   }
  ]
 }
