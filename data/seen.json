@@ -1,5 +1,33 @@
 {
  "ids": [
+  "8100670d07e30f71",
+  "d64fa61346b3619e",
+  "b40b894716086405",
+  "d06ce4079344a29f",
+  "cd20216b17a8f3af",
+  "bb5b5535dff82203",
+  "7633dadf49bd0560",
+  "3909bd126ca44dbb",
+  "31d8be9ba9563bff",
+  "4f1781f0ccba0930",
+  "d9ba1ab2b77002c0",
+  "5ea2b5edf09cf9a6",
+  "fa2ba818e09e515b",
+  "83ae15a09ba91b51",
+  "34a0837d72dfcff9",
+  "8823f98bd34d121b",
+  "1d74cd32766aafa2",
+  "6cbf07ebfed7063f",
+  "5c9dde347603a288",
+  "45768f51e97c09c9",
+  "ea13722bb6763dac",
+  "21bd7aa4c1f71130",
+  "454545459dcac2b5",
+  "03beff685cdedee7",
+  "d036d4c5678e5c39",
+  "6897a54dd161ef7d",
+  "28d968d7b7b008c0",
+  "cf3c713a18ac3a2c",
   "bc872b7ed5670ead",
   "e490a367aec6bedb",
   "faf1780da4d82ad2",
@@ -807,6 +835,7 @@
   "24755a352d3db087"
  ],
  "daily_ids": [
+  "mobil",
   "phishing",
   "apt",
   "backdoor",
@@ -817,9 +846,9 @@
   "kod-enjeksiyonu"
  ],
  "daily": {
-  "date": "2026-12-21",
-  "id": "phishing",
-  "konu": "Oltalama (Phishing)",
-  "text": "Oltalama, kullanıcıyı sahte bir e-posta, SMS, telefon veya web sitesiyle kandırıp parola, kart bilgisi veya erişim elde … Bu konu son 2 günde 2 haberde geçti."
+  "date": "2026-12-22",
+  "id": "mobil",
+  "konu": "Mobil cihaz güvenliği",
+  "text": "Telefonlar bankacılık, e-posta ve kimlik doğrulama için kullanıldığından saldırganların önemli hedefidir. Sahte uygulama… Bu konu son 2 günde 5 haberde geçti."
  }
 }

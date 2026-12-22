@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-22T08:52:04+00:00",
+ "updated": "2026-12-22T16:43:52+00:00",
  "critical": [
+  {
+   "id": "7633dadf49bd0560",
+   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "ai-guvenligi",
+   "konu": "Yapay zekâ modellerinin güvenliği"
+  },
+  {
+   "id": "fa2ba818e09e515b",
+   "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+   "source": "SecurityWeek",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
+  {
+   "id": "21bd7aa4c1f71130",
+   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "mobil",
+   "konu": "Mobil cihaz güvenliği"
+  },
+  {
+   "id": "6897a54dd161ef7d",
+   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "yetki-yukseltme",
+   "konu": "Yetki yükseltme (Privilege escalation)"
+  },
   {
    "id": "e490a367aec6bedb",
    "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
@@ -91,9 +123,9 @@
   }
  ],
  "daily": {
-  "date": "2026-12-21",
-  "id": "phishing",
-  "konu": "Oltalama (Phishing)",
-  "text": "Oltalama, kullanıcıyı sahte bir e-posta, SMS, telefon veya web sitesiyle kandırıp parola, kart bilgisi veya erişim elde … Bu konu son 2 günde 2 haberde geçti."
+  "date": "2026-12-22",
+  "id": "mobil",
+  "konu": "Mobil cihaz güvenliği",
+  "text": "Telefonlar bankacılık, e-posta ve kimlik doğrulama için kullanıldığından saldırganların önemli hedefidir. Sahte uygulama… Bu konu son 2 günde 5 haberde geçti."
  }
 }

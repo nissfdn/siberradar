@@ -1,7 +1,306 @@
 {
- "updated": "2026-12-22T08:52:04+00:00",
+ "updated": "2026-12-22T16:43:52+00:00",
  "errors": {},
  "items": [
+  {
+   "id": "8100670d07e30f71",
+   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-22T16:41:50+00:00"
+  },
+  {
+   "id": "d64fa61346b3619e",
+   "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+   "link": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+   "summary": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-22T16:33:51+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "b40b894716086405",
+   "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+   "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-22T16:32:08+00:00",
+   "ders": "kripto"
+  },
+  {
+   "id": "d06ce4079344a29f",
+   "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+   "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+   "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-22T15:45:15+00:00"
+  },
+  {
+   "id": "cd20216b17a8f3af",
+   "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+   "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+   "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-22T15:36:47+00:00",
+   "ders": "ransomware"
+  },
+  {
+   "id": "bb5b5535dff82203",
+   "title": "Are we in the middle of the next crypto war?",
+   "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+   "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-22T15:00:00+00:00"
+  },
+  {
+   "id": "7633dadf49bd0560",
+   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+   "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI …",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-22T14:53:38+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "3909bd126ca44dbb",
+   "title": "Game Over: Continue?",
+   "link": "https://www.securityweek.com/game-over-continue/",
+   "summary": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-22T14:30:00+00:00",
+   "ders": "cve-okuma"
+  },
+  {
+   "id": "31d8be9ba9563bff",
+   "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+   "link": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+   "summary": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-22T13:47:29+00:00",
+   "ders": "zero-day"
+  },
+  {
+   "id": "4f1781f0ccba0930",
+   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vin…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-22T13:41:39+00:00"
+  },
+  {
+   "id": "d9ba1ab2b77002c0",
+   "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+   "link": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+   "summary": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks appeared first on Securi…",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-22T13:33:46+00:00",
+   "ders": "backdoor"
+  },
+  {
+   "id": "5ea2b5edf09cf9a6",
+   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+   "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+   "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-22T13:33:18+00:00"
+  },
+  {
+   "id": "fa2ba818e09e515b",
+   "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+   "link": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+   "summary": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-22T12:26:58+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "83ae15a09ba91b51",
+   "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+   "link": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+   "summary": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-22T12:18:55+00:00"
+  },
+  {
+   "id": "34a0837d72dfcff9",
+   "title": "Archetyp dark web marketplace admin gets nine years in prison",
+   "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+   "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-22T12:17:34+00:00"
+  },
+  {
+   "id": "8823f98bd34d121b",
+   "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+   "link": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+   "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major im…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-22T12:01:04+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "1d74cd32766aafa2",
+   "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+   "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+   "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specificall…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-22T12:00:00+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "6cbf07ebfed7063f",
+   "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
+   "link": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
+   "summary": "Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023. The post US Charges Two Suspected ShinyHunters Hackers Held in France appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-22T11:52:33+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "5c9dde347603a288",
+   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+   "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-22T11:11:31+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "45768f51e97c09c9",
+   "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+   "link": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
+   "summary": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-22T10:50:26+00:00"
+  },
+  {
+   "id": "ea13722bb6763dac",
+   "title": "Meta Muses can now talk to each other",
+   "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+   "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background an…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-22T10:41:22+00:00"
+  },
+  {
+   "id": "21bd7aa4c1f71130",
+   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+   "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-22T10:05:05+00:00",
+   "ders": "mobil"
+  },
+  {
+   "id": "454545459dcac2b5",
+   "title": "AI in science: 5 existential questions, answered",
+   "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+   "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeas…",
+   "source": "MIT Tech Review AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-22T10:00:00+00:00"
+  },
+  {
+   "id": "03beff685cdedee7",
+   "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+   "link": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
+   "summary": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-22T09:44:41+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "d036d4c5678e5c39",
+   "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+   "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+   "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-22T09:01:11+00:00",
+   "ders": "ransomware"
+  },
+  {
+   "id": "6897a54dd161ef7d",
+   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+   "link": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+   "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server enabled by default alongside LuCI, the browser interface for…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-22T08:51:20+00:00",
+   "ders": "yetki-yukseltme"
+  },
   {
    "id": "bc872b7ed5670ead",
    "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
@@ -61,6 +360,28 @@
    "category": "security",
    "tags": [],
    "published": "2026-12-22T02:26:28+00:00"
+  },
+  {
+   "id": "28d968d7b7b008c0",
+   "title": "Opening an OpenAI Office in Canada",
+   "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+   "source": "OpenAI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-22T00:00:00+00:00"
+  },
+  {
+   "id": "cf3c713a18ac3a2c",
+   "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+   "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
+   "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+   "source": "Dark Reading",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-21T23:18:38+00:00"
   },
   {
    "id": "c529b7d71ebbf889",
@@ -4252,327 +4573,6 @@
    "category": "ai",
    "tags": [],
    "published": "2026-12-15T14:00:00+00:00"
-  },
-  {
-   "id": "f95f531be0ebb618",
-   "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-   "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-   "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-15T14:00:00+00:00"
-  },
-  {
-   "id": "7b41a388b8598894",
-   "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
-   "link": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
-   "summary": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores appeared first on Securi…",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-15T13:24:51+00:00",
-   "ders": "veri-ihlali"
-  },
-  {
-   "id": "5ace6f632b7e7e18",
-   "title": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
-   "link": "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/",
-   "summary": "The Union sanctioned three individuals and a cyber unit within Iran’s IRGC for cyberattacks carried out on EU territory. The post EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-15T13:19:29+00:00",
-   "ders": "apt"
-  },
-  {
-   "id": "3b9e5235c2570c45",
-   "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
-   "link": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
-   "summary": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-15T12:54:33+00:00",
-   "ders": "tedarik-zinciri"
-  },
-  {
-   "id": "3d0dfa0d47c3b9f8",
-   "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-   "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-   "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-15T12:41:58+00:00"
-  },
-  {
-   "id": "d1fe99877d8e0d23",
-   "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-   "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-   "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what happened after the first alert. Did someo…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-15T12:40:00+00:00",
-   "ders": "zararli-yazilim"
-  },
-  {
-   "id": "62d3a9ee5217b02e",
-   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-   "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-   "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which allows an unauthenticated attacker to bypa…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-15T12:35:00+00:00",
-   "ders": "ai-guvenligi"
-  },
-  {
-   "id": "fa5dc94dd95bfe65",
-   "title": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
-   "link": "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
-   "summary": "Most of the flaws impact macOS, including bugs that can lead to remote code execution, root access, and Gatekeeper bypasses. The post Vulnerability Exploited in Chrome Among 347 Fixed by Apple appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-15T12:28:46+00:00",
-   "ders": "yetki-yukseltme"
-  },
-  {
-   "id": "81906828a5ee968d",
-   "title": "Claude now lets you create widgets on iOS and Android",
-   "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-   "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-15T12:24:20+00:00"
-  },
-  {
-   "id": "44ad4690a7ff2106",
-   "title": "AI Recovers Typing from Audio",
-   "link": "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
-   "summary": "Here’s someone who asked GPT Astra 6.3 to recover typing from a video. This isn’t new—we already know this is possible—but now it is easy and available to everyone.",
-   "source": "Schneier on Security",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-15T12:04:33+00:00"
-  },
-  {
-   "id": "0775052771dda42b",
-   "title": "Webinar Today: Testing and Verifying AI Agents",
-   "link": "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/",
-   "summary": "From Policy to Proof: Inside Legora’s SOC 2 + AIUC-1 Examination The post Webinar Today: Testing and Verifying AI Agents appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-15T12:00:00+00:00",
-   "ders": "ai-guvenligi"
-  },
-  {
-   "id": "993bf72a48714466",
-   "title": "Siemens Polarion",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-   "summary": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. Th…",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-15T12:00:00+00:00",
-   "ders": "kod-enjeksiyonu"
-  },
-  {
-   "id": "9dae1759e84f6d45",
-   "title": "Siemens COMOS",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
-   "summary": "View CSAF Summary COMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could exploit these vulnerabilities to achieve arbitrary code execution by tricking a user into importing or opening a crafted PDF file. Siemens has relea…",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-15T12:00:00+00:00",
-   "ders": "kod-enjeksiyonu"
-  },
-  {
-   "id": "66f9073e55af8d21",
-   "title": "Siemens WIBU CodeMeter Runtime",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-   "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected…",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-15T12:00:00+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "6889123e11b67c72",
-   "title": "Schneider Electric PowerLogic Engineering Suite",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
-   "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment f…",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-15T12:00:00+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "193061f2018e2962",
-   "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
-   "summary": "View CSAF Summary SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, a denial of service, or pote…",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-15T12:00:00+00:00",
-   "ders": "ddos"
-  },
-  {
-   "id": "e34630868a0a7648",
-   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verifica…",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-15T12:00:00+00:00",
-   "ders": "auth-bypass"
-  },
-  {
-   "id": "04a7cf3ac94ce53e",
-   "title": "Siemens SIMATIC S7 PLCs Web Server",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
-   "summary": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successfu…",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-15T12:00:00+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "baa8b775c7662d6d",
-   "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
-   "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products. Failure to apply mitigations provided below may risk unaut…",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-15T12:00:00+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "7c0546592b7ab868",
-   "title": "Schneider Electric Google Brotli Decoder",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
-   "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, incl…",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-15T12:00:00+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "fcfc1b4ea8da8411",
-   "title": "Siemens SCALANCE LPE9403 and LPE9423",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
-   "summary": "View CSAF Summary SCALANCE LPE9403 and LPE9423 with Firmware ≤ V5.0 contain memory corruption vulnerabilities. This could allow an unauthenticated attacker with adjacent network access to cause a denial-of-service condition. Siemens recommends mitigations for products where fixe…",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-15T12:00:00+00:00",
-   "ders": "auth-bypass"
-  },
-  {
-   "id": "9805d51c4e0e1bd1",
-   "title": "Siemens debsbom",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-   "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source package…",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-15T12:00:00+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "c36d7b0e99efeb5c",
-   "title": "Siemens Tecnomatix Plant Simulation",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
-   "summary": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to ar…",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-15T12:00:00+00:00",
-   "ders": "zararli-yazilim"
-  },
-  {
-   "id": "9e9c476c9df1d083",
-   "title": "Siemens Building X Access for Android/iOS",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
-   "summary": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Siem…",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-15T12:00:00+00:00",
-   "ders": "mobil"
-  },
-  {
-   "id": "15555283e1b44143",
-   "title": "Advance Care IP Nurse Call System",
-   "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE…",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-15T12:00:00+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "8dcf993564585f6b",
-   "title": "Siemens SIMATIC S7 PLCs Web Server",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
-   "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTT…",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-15T12:00:00+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "6094a408a0c15d60",
-   "title": "Siemens Private Mendix Platform",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
-   "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability i…",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-15T12:00:00+00:00",
-   "ders": "zero-day"
-  },
-  {
-   "id": "409c5507b52377e2",
-   "title": "Siemens SIMATIC S7-1500",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
-   "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and avail…",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-15T12:00:00+00:00",
-   "ders": "ddos"
   }
  ]
 }
