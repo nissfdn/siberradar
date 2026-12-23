@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-23T17:15:11+00:00",
+ "updated": "2026-12-23T21:56:54+00:00",
  "critical": [
+  {
+   "id": "213f4ab6d70fa2ca",
+   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "tedarik-zinciri",
+   "konu": "Tedarik zinciri saldırısı"
+  },
   {
    "id": "280c9be8135b12c9",
    "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
@@ -66,6 +74,38 @@
    "konu": "Zero-day ve yama yönetimi"
   },
   {
+   "id": "c4249c80df98a290",
+   "title": "CVE-2026-156442: Quantum CatDV — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "kod-enjeksiyonu",
+   "konu": "Uzaktan kod çalıştırma (RCE)"
+  },
+  {
+   "id": "3ba2aa90b5c21b2f",
+   "title": "CVE-2026-156441: Quantum CatDV — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "auth-bypass",
+   "konu": "Kimlik doğrulama ve yetki atlatma"
+  },
+  {
+   "id": "a97559cdcb6cdf92",
+   "title": "CVE-2026-125615: Six Apart Movable Type — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "kod-enjeksiyonu",
+   "konu": "Uzaktan kod çalıştırma (RCE)"
+  },
+  {
+   "id": "871856298f283b7f",
+   "title": "CVE-2026-144980: Six Apart Movable Type — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "auth-bypass",
+   "konu": "Kimlik doğrulama ve yetki atlatma"
+  },
+  {
    "id": "b872206fd0433ccc",
    "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
    "source": "Dark Reading",
@@ -120,46 +160,6 @@
    "kev": false,
    "ders": "mobil",
    "konu": "Mobil cihaz güvenliği"
-  },
-  {
-   "id": "16a934af3c59f4ae",
-   "title": "CVE-2026-138442: ServiceNow ServiceNow AI Platform — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "ai-guvenligi",
-   "konu": "Yapay zekâ modellerinin güvenliği"
-  },
-  {
-   "id": "b62a1c261e2480d3",
-   "title": "CVE-2026-145459: Apple iOS and iPadOS — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "mobil",
-   "konu": "Mobil cihaz güvenliği"
-  },
-  {
-   "id": "3b27e6fce4fea946",
-   "title": "Yazio data breach exposes personal data of 26.5 million users",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
-  },
-  {
-   "id": "cee293d629becc94",
-   "title": "Coinbase data breach exposes customer KYC verification information",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "kripto",
-   "konu": "Kripto cüzdan ve borsa saldırıları"
-  },
-  {
-   "id": "7bc36d9fc6b69f95",
-   "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "kripto",
-   "konu": "Kripto cüzdan ve borsa saldırıları"
   }
  ],
  "daily": {

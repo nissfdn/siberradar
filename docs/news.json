@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:15:11+00:00",
+ "updated": "2026-12-23T21:56:54+00:00",
  "errors": {},
  "items": [
   {
@@ -11,6 +11,107 @@
    "category": "security",
    "tags": [],
    "published": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "id": "213f4ab6d70fa2ca",
+   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+   "summary": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-23T20:56:29+00:00",
+   "ders": "tedarik-zinciri"
+  },
+  {
+   "id": "32a326985973d245",
+   "title": "Australian agencies pause online services over holidays to thwart hackers",
+   "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+   "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-23T20:19:22+00:00"
+  },
+  {
+   "id": "5e71ec480592766d",
+   "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+   "summary": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
+   "source": "Dark Reading",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-23T20:00:16+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "81ab2af2103da570",
+   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+   "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vu…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-23T19:36:16+00:00",
+   "ders": "zero-day"
+  },
+  {
+   "id": "cd2da7871ea33dac",
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-23T18:51:10+00:00"
+  },
+  {
+   "id": "c14f20ea4642d6a0",
+   "title": "W3C resets all account passwords after hackers breach its systems",
+   "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+   "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-23T18:33:14+00:00",
+   "ders": "sir-sizintisi"
+  },
+  {
+   "id": "544dbd742c349ed9",
+   "title": "No human in the loop",
+   "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+   "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-23T18:02:00+00:00"
+  },
+  {
+   "id": "eddce57f8f85b865",
+   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+   "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-23T17:40:49+00:00"
+  },
+  {
+   "id": "e6213f203961e8da",
+   "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+   "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+   "summary": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
+   "source": "Dark Reading",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-23T17:05:31+00:00",
+   "ders": "zararli-yazilim"
   },
   {
    "id": "c400439ee7c42300",
@@ -207,16 +308,6 @@
    "ders": "sir-sizintisi"
   },
   {
-   "id": "544dbd742c349ed9",
-   "title": "No human in the loop",
-   "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-   "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-23T12:02:32+00:00"
-  },
-  {
    "id": "61346d50e6c01210",
    "title": "Anthropic’s Offer to Fund Biology Research",
    "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
@@ -227,6 +318,17 @@
     "ai-guvenlik"
    ],
    "published": "2026-12-23T12:01:42+00:00"
+  },
+  {
+   "id": "f4d5056330572427",
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulner…",
+   "source": "CISA Advisories",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-23T12:00:00+00:00",
+   "ders": "kod-enjeksiyonu"
   },
   {
    "id": "9b0c765aee62dbf3",
@@ -378,6 +480,62 @@
    "category": "ai",
    "tags": [],
    "published": "2026-12-23T00:00:00+00:00"
+  },
+  {
+   "id": "c4249c80df98a290",
+   "title": "CVE-2026-156442: Quantum CatDV — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+   "summary": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability. Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network. Önerilen eylem: Apply mitigations in accordance with vendor i…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-23T00:00:00+00:00",
+   "ders": "kod-enjeksiyonu"
+  },
+  {
+   "id": "3ba2aa90b5c21b2f",
+   "title": "CVE-2026-156441: Quantum CatDV — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+   "summary": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability. Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application. Önerilen eylem: Apply mitigations in accordance …",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-23T00:00:00+00:00",
+   "ders": "auth-bypass"
+  },
+  {
+   "id": "a97559cdcb6cdf92",
+   "title": "CVE-2026-125615: Six Apart Movable Type — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+   "summary": "Six Apart Movable Type OS Command Injection Vulnerability. Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request. Önerilen eylem: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Pri…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-23T00:00:00+00:00",
+   "ders": "kod-enjeksiyonu"
+  },
+  {
+   "id": "871856298f283b7f",
+   "title": "CVE-2026-144980: Six Apart Movable Type — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+   "summary": "Six Apart Movable Type Observable Discrepancy Vulnerability. Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints. Önerilen eylem: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates B…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-23T00:00:00+00:00",
+   "ders": "auth-bypass"
   },
   {
    "id": "21babb00ff7ff72f",
@@ -4387,182 +4545,6 @@
    "category": "ai",
    "tags": [],
    "published": "2026-12-16T00:00:00+00:00"
-  },
-  {
-   "id": "f258e33b5eb5e3ad",
-   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-   "link": "https://huggingface.co/blog/tokenizers-v1-release",
-   "summary": "",
-   "source": "Hugging Face",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-16T00:00:00+00:00"
-  },
-  {
-   "id": "4c652b4198480763",
-   "title": "How Brex is testing Daybreak to speed up security reviews",
-   "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-   "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-   "source": "OpenAI",
-   "category": "ai",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-16T00:00:00+00:00"
-  },
-  {
-   "id": "99f4018f67cbead6",
-   "title": "CVE-2022-32793: Apple Multiple Products — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
-   "summary": "Apple Multiple Products Out-of-Bounds Write Vulnerability. Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory. Önerilen eylem: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see …",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-16T00:00:00+00:00",
-   "ders": "mobil"
-  },
-  {
-   "id": "a940ace2b33c4e45",
-   "title": "CVE-2022-26771: Apple Multiple Products — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
-   "summary": "Apple Multiple Products Out-of-Bounds Write Vulnerability. Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator. Önerilen eylem: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s…",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-16T00:00:00+00:00",
-   "ders": "kod-enjeksiyonu"
-  },
-  {
-   "id": "f69fc4843ca8924e",
-   "title": "CVE-2024-3157: Google Chromium — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
-   "summary": "Google Chromium Out-of-Bounds Write Vulnerability. Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome,…",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-16T00:00:00+00:00",
-   "ders": "yetki-yukseltme"
-  },
-  {
-   "id": "92c66f9dfb1ab196",
-   "title": "CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
-   "summary": "SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability. SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation co…",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-16T00:00:00+00:00",
-   "ders": "auth-bypass"
-  },
-  {
-   "id": "440d75661206c144",
-   "title": "CVE-2025-29927: Vercel Next.js — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
-   "summary": "Vercel Next.js Improper Authorization Vulnerability. \"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources. Önerilen eylem: Apply mitigations per vendor instructions, follow applicable BOD 2…",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-16T00:00:00+00:00",
-   "ders": "auth-bypass"
-  },
-  {
-   "id": "d78e3d7635390a89",
-   "title": "CVE-2026-86934: Claris FileMaker Server — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
-   "summary": "Claris FileMaker Server Authorization Bypass Through User-Controlled Key Vulnerability. Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface. Önerilen eylem: Apply mitigations in accordance with vendor instru…",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-16T00:00:00+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "c0bd8f701c3f7e60",
-   "title": "CVE-2026-58072: Veeam Service Provider Console — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
-   "summary": "Veeam Service Provider Console Path Traversal Vulnerability. Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution. Önerilen eylem: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security U…",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-16T00:00:00+00:00",
-   "ders": "path-traversal"
-  },
-  {
-   "id": "6ffd618a5d0faa13",
-   "title": "CVE-2026-58073: Veeam Service Provider Console — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
-   "summary": "Veeam Service Provider Console Authentication Bypass Using an Alternate Path or Channel Vulnerability. Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials. Önerilen eylem: Apply mitigations in accordance with vendor instructi…",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-16T00:00:00+00:00",
-   "ders": "deepfake"
-  },
-  {
-   "id": "60d9b7cc35fe0c6c",
-   "title": "CVE-2026-41225: F5 BIG-IP — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
-   "summary": "F5 BIG-IP Incorrect Use of Privileged APIs Vulnerability. F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands. Önerilen eylem: Apply mitigations in accordance with vendor instructions, ensuring compliance with CIS…",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-16T00:00:00+00:00",
-   "ders": "kod-enjeksiyonu"
-  },
-  {
-   "id": "b953bf9ff2b46490",
-   "title": "CVE-2025-54249: Adobe Experience Manager — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
-   "summary": "Adobe Experience Manager Server-Side Request Forgery Vulnerability. Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access Önerilen eylem: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26…",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-16T00:00:00+00:00",
-   "ders": "ssrf"
-  },
-  {
-   "id": "676734c04f15d126",
-   "title": "CVE-2025-4576: Liferay Portal and DXP — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
-   "summary": "Liferay Portal and DXP Cross-Site Scripting Vulnerability. Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser. Önerilen eylem: Apply mitigations in accordance with vendor instruction…",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-16T00:00:00+00:00",
-   "ders": "xss"
   }
  ]
 }
