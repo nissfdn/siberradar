@@ -1,7 +1,78 @@
 {
- "updated": "2026-12-23T02:17:38+00:00",
+ "updated": "2026-12-23T09:56:13+00:00",
  "errors": {},
  "items": [
+  {
+   "id": "38749b4077a4542e",
+   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+   "link": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
+   "summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-23T09:22:29+00:00",
+   "ders": "auth-bypass"
+  },
+  {
+   "id": "00e330a8dc9f0b0e",
+   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+   "link": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
+   "summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-23T09:15:10+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "3645aa37409d9f14",
+   "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+   "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+   "summary": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-23T08:30:49+00:00",
+   "ders": "kripto"
+  },
+  {
+   "id": "e5428efaa32ff5ab",
+   "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+   "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+   "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers.…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-23T08:21:46+00:00"
+  },
+  {
+   "id": "d99de70972303389",
+   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave …",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-23T08:06:55+00:00",
+   "ders": "sir-sizintisi"
+  },
+  {
+   "id": "8e0376cbfef9a8d0",
+   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+   "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
+   "summary": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-23T06:47:22+00:00",
+   "ders": "zero-day"
+  },
   {
    "id": "21babb00ff7ff72f",
    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
@@ -211,7 +282,7 @@
    "id": "7633dadf49bd0560",
    "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
    "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-   "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI …",
+   "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6…",
    "source": "The Hacker News",
    "category": "security",
    "tags": [
@@ -4515,73 +4586,6 @@
    "category": "ai",
    "tags": [],
    "published": "2026-12-15T18:00:53+00:00"
-  },
-  {
-   "id": "3234257a61f6ade9",
-   "title": "The judgement bubble",
-   "link": "https://openai.com/index/the-judgement-bubble",
-   "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-   "source": "OpenAI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-15T18:00:00+00:00"
-  },
-  {
-   "id": "4474ad40f1555cd4",
-   "title": "Dynamic Weird Machine Programming",
-   "link": "https://openai.com/index/dynamic-weird-machine-programming",
-   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-   "source": "OpenAI",
-   "category": "ai",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-15T18:00:00+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "cfa097ca476c4874",
-   "title": "A more helpful creative agent in Google Flow",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-   "summary": "a video showing the flow launch film",
-   "source": "Google AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-15T18:00:00+00:00"
-  },
-  {
-   "id": "49454a89d2f7939f",
-   "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
-   "link": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
-   "summary": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation.",
-   "source": "Dark Reading",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-15T17:46:26+00:00",
-   "ders": "zararli-yazilim"
-  },
-  {
-   "id": "4655025a19186470",
-   "title": "How Gemini 4 is helping scientists accelerate their research",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-   "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
-   "source": "Google AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-15T17:30:00+00:00"
-  },
-  {
-   "id": "7a0e6cce6bf176a6",
-   "title": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-   "link": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
-   "summary": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-15T17:26:33+00:00",
-   "ders": "phishing"
   }
  ]
 }

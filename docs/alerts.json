@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-23T02:17:38+00:00",
+ "updated": "2026-12-23T09:56:13+00:00",
  "critical": [
+  {
+   "id": "38749b4077a4542e",
+   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+   "source": "SecurityWeek",
+   "kev": false,
+   "ders": "auth-bypass",
+   "konu": "Kimlik doğrulama ve yetki atlatma"
+  },
+  {
+   "id": "00e330a8dc9f0b0e",
+   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
+   "source": "SecurityWeek",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
+  {
+   "id": "8e0376cbfef9a8d0",
+   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+   "source": "SecurityWeek",
+   "kev": false,
+   "ders": "zero-day",
+   "konu": "Zero-day ve yama yönetimi"
+  },
   {
    "id": "b872206fd0433ccc",
    "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
@@ -132,14 +156,6 @@
   {
    "id": "87a8c49ee22c5219",
    "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
-  },
-  {
-   "id": "6943de7bd0b9cf12",
-   "title": "Konami Data Breach May Affect 2.2 Million Records",
    "source": "SecurityWeek",
    "kev": false,
    "ders": "veri-ihlali",
