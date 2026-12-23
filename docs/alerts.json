@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-23T09:56:13+00:00",
+ "updated": "2026-12-23T17:15:11+00:00",
  "critical": [
+  {
+   "id": "280c9be8135b12c9",
+   "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "auth-bypass",
+   "konu": "Kimlik doğrulama ve yetki atlatma"
+  },
+  {
+   "id": "def381b684154088",
+   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "kod-enjeksiyonu",
+   "konu": "Uzaktan kod çalıştırma (RCE)"
+  },
+  {
+   "id": "b818d4dd1419e292",
+   "title": "Game marketplace itch.io discloses data breach affecting early users",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
+  {
+   "id": "6a2f2ad436db6b45",
+   "title": "Financial services giant Voya discloses data breach affecting advisors",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
+  {
+   "id": "d4b7e7c996affb42",
+   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "ai-guvenligi",
+   "konu": "Yapay zekâ modellerinin güvenliği"
+  },
   {
    "id": "38749b4077a4542e",
    "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
@@ -120,52 +160,12 @@
    "kev": false,
    "ders": "kripto",
    "konu": "Kripto cüzdan ve borsa saldırıları"
-  },
-  {
-   "id": "aeb5948deedaf5ba",
-   "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
-  },
-  {
-   "id": "fc6d92de1dd578b3",
-   "title": "Nestlé data breach exposed information of 1 million accounts",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
-  },
-  {
-   "id": "3be4202b51c6d2a8",
-   "title": "European railway operator Eurostar discloses data breach",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
-  },
-  {
-   "id": "4ce86ff394664e6b",
-   "title": "British Tax Agency Data Breach Impacts 8.5 Million",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
-  },
-  {
-   "id": "87a8c49ee22c5219",
-   "title": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
   }
  ],
  "daily": {
-  "date": "2026-12-22",
-  "id": "mobil",
-  "konu": "Mobil cihaz güvenliği",
-  "text": "Telefonlar bankacılık, e-posta ve kimlik doğrulama için kullanıldığından saldırganların önemli hedefidir. Sahte uygulama… Bu konu son 2 günde 5 haberde geçti."
+  "date": "2026-12-23",
+  "id": "ransomware",
+  "konu": "Fidye yazılımı (Ransomware)",
+  "text": "Fidye yazılımı, bir kurumun dosyalarını şifreleyip açmak için para isteyen zararlı yazılımdır. Günümüzde saldırganlar şi… Bu konu son 2 günde 5 haberde geçti."
  }
 }

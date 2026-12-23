@@ -1,7 +1,303 @@
 {
- "updated": "2026-12-23T09:56:13+00:00",
+ "updated": "2026-12-23T17:15:11+00:00",
  "errors": {},
  "items": [
+  {
+   "id": "59c0cccf8051e534",
+   "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+   "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+   "summary": "",
+   "source": "Dark Reading",
+   "category": "security",
+   "tags": [],
+   "published": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "id": "c400439ee7c42300",
+   "title": "See the data behind our investigation of deaths at the border",
+   "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+   "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believ…",
+   "source": "MIT Tech Review AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-23T17:00:00+00:00"
+  },
+  {
+   "id": "394918179be14404",
+   "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+   "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+   "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, tha…",
+   "source": "MIT Tech Review AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-23T17:00:00+00:00"
+  },
+  {
+   "id": "8c199f247f37ffec",
+   "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+   "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+   "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over …",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-23T16:50:51+00:00",
+   "ders": "zararli-yazilim"
+  },
+  {
+   "id": "c5dd11cfe3088a4f",
+   "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+   "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+   "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-23T16:43:29+00:00",
+   "ders": "apt"
+  },
+  {
+   "id": "6c0ddd2485f43fe8",
+   "title": "This $99 phone has a vibe-codable OS",
+   "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+   "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux,…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-23T16:42:13+00:00"
+  },
+  {
+   "id": "57dfb3160acb1eca",
+   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+   "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal mode…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-23T16:24:01+00:00"
+  },
+  {
+   "id": "280c9be8135b12c9",
+   "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+   "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+   "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it aff…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-23T16:09:00+00:00",
+   "ders": "auth-bypass"
+  },
+  {
+   "id": "52e902b33b11ed20",
+   "title": "Friend’s AI pendant is now $999 per month",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+   "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been re…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-23T15:45:35+00:00"
+  },
+  {
+   "id": "def381b684154088",
+   "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+   "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+   "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with …",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-23T15:43:25+00:00",
+   "ders": "kod-enjeksiyonu"
+  },
+  {
+   "id": "5998c93a595b856c",
+   "title": "Claude is refusing to do a ton of math now",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrai…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-23T15:30:08+00:00"
+  },
+  {
+   "id": "f53af1ab990dfbd1",
+   "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+   "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+   "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that g…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-23T15:29:06+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "df3144809d9f3b8d",
+   "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+   "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-23T15:00:10+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "b818d4dd1419e292",
+   "title": "Game marketplace itch.io discloses data breach affecting early users",
+   "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+   "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-23T13:54:39+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "3d71f1d33809b449",
+   "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+   "link": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
+   "summary": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-23T13:49:52+00:00"
+  },
+  {
+   "id": "09d44830e4662a34",
+   "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+   "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+   "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerab…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-23T12:56:04+00:00",
+   "ders": "cve-okuma"
+  },
+  {
+   "id": "56c3806de4bc408e",
+   "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+   "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+   "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to cre…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-23T12:16:48+00:00",
+   "ders": "cve-okuma"
+  },
+  {
+   "id": "f8548b41fbc0b125",
+   "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+   "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+   "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affec…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-23T12:09:21+00:00",
+   "ders": "sir-sizintisi"
+  },
+  {
+   "id": "544dbd742c349ed9",
+   "title": "No human in the loop",
+   "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+   "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-23T12:02:32+00:00"
+  },
+  {
+   "id": "61346d50e6c01210",
+   "title": "Anthropic’s Offer to Fund Biology Research",
+   "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+   "summary": "This essay was written with Barath Raghavan, and originally appeared in The Guardian . AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of res…",
+   "source": "Schneier on Security",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-23T12:01:42+00:00"
+  },
+  {
+   "id": "9b0c765aee62dbf3",
+   "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+   "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
+   "summary": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-23T11:49:58+00:00",
+   "ders": "tedarik-zinciri"
+  },
+  {
+   "id": "08dce0da6b43158e",
+   "title": "Why Helpdesk Verification Has to Work Both Ways",
+   "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+   "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send? …",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-23T11:43:04+00:00"
+  },
+  {
+   "id": "519f96845a143a8e",
+   "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+   "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+   "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspap…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-23T11:41:17+00:00",
+   "ders": "mobil"
+  },
+  {
+   "id": "6a2f2ad436db6b45",
+   "title": "Financial services giant Voya discloses data breach affecting advisors",
+   "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+   "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-23T10:40:05+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "a6a7ee3ff325e2cd",
+   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+   "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+   "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-23T10:00:46+00:00",
+   "ders": "sir-sizintisi"
+  },
+  {
+   "id": "d4b7e7c996affb42",
+   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+   "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-23T09:34:17+00:00",
+   "ders": "ai-guvenligi"
+  },
   {
    "id": "38749b4077a4542e",
    "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
@@ -74,6 +370,16 @@
    "ders": "zero-day"
   },
   {
+   "id": "47c8b3394061b9a3",
+   "title": "Animating worlds",
+   "link": "https://openai.com/index/animating-worlds",
+   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "source": "OpenAI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-23T00:00:00+00:00"
+  },
+  {
    "id": "21babb00ff7ff72f",
    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
    "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
@@ -104,6 +410,30 @@
    "tags": [],
    "published": "2026-12-22T22:27:55+00:00",
    "ders": "ransomware"
+  },
+  {
+   "id": "6ec7e19a83115e14",
+   "title": "Meta is glasslighting me on smart glasses privacy",
+   "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+   "summary": "Last month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and concerned consumers. He said the feat…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-22T22:06:34+00:00"
+  },
+  {
+   "id": "ffa48b80d66d9f9a",
+   "title": "Identity Security 2027: Four Predictions and Recommendations",
+   "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+   "summary": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
+   "source": "Dark Reading",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-22T21:30:16+00:00"
   },
   {
    "id": "084bd074643d6dae",
@@ -4233,359 +4563,6 @@
    ],
    "published": "2026-12-16T00:00:00+00:00",
    "ders": "xss"
-  },
-  {
-   "id": "7bc1b1c69f3690b5",
-   "title": "CVE-2025-4123: Grafana Grafana — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
-   "summary": "Grafana Cross-Site Scripting and Open Redirect Vulnerability. Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect co…",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-16T00:00:00+00:00",
-   "ders": "xss"
-  },
-  {
-   "id": "1fb59d90a35064d8",
-   "title": "CVE-2025-4388: Liferay Portal and DXP — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
-   "summary": "Liferay Portal and DXP Cross-Site Scripting Vulnerability. Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser. Önerilen eylem: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s…",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-16T00:00:00+00:00",
-   "ders": "xss"
-  },
-  {
-   "id": "dae95701b226f1ec",
-   "title": "CVE-2025-46337: ADOdb ADOdb — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
-   "summary": "ADOdb SQL Injection Vulnerability. ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method. Önerilen eylem: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing S…",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-16T00:00:00+00:00",
-   "ders": "sql-injection"
-  },
-  {
-   "id": "cbedae5893ab0dd8",
-   "title": "CVE-2024-38474: Apache HTTP Server — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
-   "summary": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability. Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on…",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-16T00:00:00+00:00",
-   "ders": "kod-enjeksiyonu"
-  },
-  {
-   "id": "943d305b57654afd",
-   "title": "CVE-2024-25608: Liferay Portal and DXP — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
-   "summary": "Liferay Portal and DXP Open Redirect Vulnerability. Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL. Önerilen eylem: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see UR…",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-16T00:00:00+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "db6bfefd543a233b",
-   "title": "CVE-2024-37152: Argo Project Argo CD — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
-   "summary": "Argo Project Argo CD Improper Authentication Vulnerability. Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting. Önerilen eylem: Apply mitigations in accordance with vendor instructions, ensuring c…",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-16T00:00:00+00:00",
-   "ders": "auth-bypass"
-  },
-  {
-   "id": "bb02b7671e0e90e4",
-   "title": "CVE-2023-45648: Apache Tomcat — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
-   "summary": "Apache Tomcat Improper Input Validation Vulnerability. Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a re…",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-16T00:00:00+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "1de2527fcd27832b",
-   "title": "CVE-2022-0342: Zyxel Multiple Firewalls — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
-   "summary": "Zyxel Multiple Firewalls Improper Authentication Vulnerability. Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.…",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-16T00:00:00+00:00",
-   "ders": "auth-bypass"
-  },
-  {
-   "id": "83d2cf6b702371aa",
-   "title": "CVE-2026-142383: Fortinet FortiWeb — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
-   "summary": "Fortinet FortiWeb Path Traversal Vulnerability. Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator. Önerilen eylem: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see …",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-16T00:00:00+00:00",
-   "ders": "path-traversal"
-  },
-  {
-   "id": "60ecf59967fc78f6",
-   "title": "CVE-2026-131524: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
-   "summary": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability. Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. Önerilen eylem: Apply…",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-16T00:00:00+00:00",
-   "ders": "kod-enjeksiyonu"
-  },
-  {
-   "id": "4eb48399a97e7d63",
-   "title": "CVE-2026-145705: Microsoft Windows — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
-   "summary": "Microsoft Windows Out-of-bounds Read Vulnerability. Microsoft Windows contains an out-of-bounds read vulnerability in HTTP.sys that allows an unauthenticated remote attacker to disclose sensitive memory by sending crafted HTTP requests. Önerilen eylem: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (s…",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-16T00:00:00+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "244b9197c2f15eb2",
-   "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-   "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-   "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-15T23:48:41+00:00",
-   "ders": "ai-guvenligi"
-  },
-  {
-   "id": "7bb051d5bf714afb",
-   "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-   "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-   "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-15T23:35:00+00:00"
-  },
-  {
-   "id": "940236a6ee9b6f58",
-   "title": "Gemini’s computer use is now free on Mac",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-   "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-15T23:20:39+00:00"
-  },
-  {
-   "id": "4c8e7aa07bec6362",
-   "title": "The New York Times reaches AI licensing deal with Google",
-   "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-   "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-15T22:54:44+00:00"
-  },
-  {
-   "id": "8909b3729689f07f",
-   "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-   "link": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-   "summary": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
-   "source": "Dark Reading",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-15T22:27:20+00:00",
-   "ders": "zararli-yazilim"
-  },
-  {
-   "id": "fd16184607fc9ab2",
-   "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
-   "link": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
-   "summary": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
-   "source": "Dark Reading",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-15T22:23:42+00:00",
-   "ders": "kripto"
-  },
-  {
-   "id": "0197306210e4a9fc",
-   "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-   "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-   "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
-   "source": "Dark Reading",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-15T22:06:45+00:00",
-   "ders": "tedarik-zinciri"
-  },
-  {
-   "id": "43f118581d7a1387",
-   "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-   "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-   "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-15T21:34:10+00:00"
-  },
-  {
-   "id": "3f511570b6721948",
-   "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
-   "link": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
-   "summary": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.",
-   "source": "Dark Reading",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-15T21:06:58+00:00",
-   "ders": "phishing"
-  },
-  {
-   "id": "6ffc6b38cf172c4b",
-   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
-   "summary": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-15T20:53:52+00:00",
-   "ders": "veri-ihlali"
-  },
-  {
-   "id": "14dc9c22096096ac",
-   "title": "A new kind of cyberattack is targeting coding agents",
-   "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-   "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-15T20:49:47+00:00",
-   "ders": "zararli-yazilim"
-  },
-  {
-   "id": "4afa42db7b1f7a2c",
-   "title": "AI is getting smarter — and better at hiding what it’s up to",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-   "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-15T20:43:30+00:00"
-  },
-  {
-   "id": "5525b8f1937c569e",
-   "title": "Will a cuter robot get physical AI into homes faster?",
-   "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-   "summary": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-15T20:28:45+00:00"
-  },
-  {
-   "id": "3765540da7d1ce82",
-   "title": "Muse AI now has a Windows app",
-   "link": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-   "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-15T20:23:29+00:00"
-  },
-  {
-   "id": "44d51d4265d82579",
-   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-   "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-15T20:00:03+00:00",
-   "ders": "ai-guvenligi"
-  },
-  {
-   "id": "98c6b87180fc26fc",
-   "title": "AI agents are running into a busywork problem",
-   "link": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-   "summary": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-15T19:48:51+00:00"
-  },
-  {
-   "id": "797e8d8a06621d09",
-   "title": "Google’s Lyria 4 lays out a song’s structure before generating it",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-   "summary": "Lyria 4, the latest version of Google's music-making AI, will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so …",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-15T18:17:00+00:00"
-  },
-  {
-   "id": "0eed3d618a97cbf6",
-   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-   "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-   "summary": "",
-   "source": "Hugging Face",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-15T18:00:53+00:00"
   }
  ]
 }

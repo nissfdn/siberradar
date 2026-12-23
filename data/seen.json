@@ -1,5 +1,34 @@
 {
  "ids": [
+  "59c0cccf8051e534",
+  "c400439ee7c42300",
+  "394918179be14404",
+  "8c199f247f37ffec",
+  "c5dd11cfe3088a4f",
+  "6c0ddd2485f43fe8",
+  "57dfb3160acb1eca",
+  "280c9be8135b12c9",
+  "52e902b33b11ed20",
+  "def381b684154088",
+  "5998c93a595b856c",
+  "f53af1ab990dfbd1",
+  "df3144809d9f3b8d",
+  "b818d4dd1419e292",
+  "3d71f1d33809b449",
+  "09d44830e4662a34",
+  "56c3806de4bc408e",
+  "f8548b41fbc0b125",
+  "544dbd742c349ed9",
+  "61346d50e6c01210",
+  "9b0c765aee62dbf3",
+  "08dce0da6b43158e",
+  "519f96845a143a8e",
+  "6a2f2ad436db6b45",
+  "a6a7ee3ff325e2cd",
+  "d4b7e7c996affb42",
+  "47c8b3394061b9a3",
+  "6ec7e19a83115e14",
+  "ffa48b80d66d9f9a",
   "38749b4077a4542e",
   "00e330a8dc9f0b0e",
   "3645aa37409d9f14",
@@ -857,6 +886,7 @@
   "24755a352d3db087"
  ],
  "daily_ids": [
+  "ransomware",
   "mobil",
   "phishing",
   "apt",
@@ -868,9 +898,9 @@
   "kod-enjeksiyonu"
  ],
  "daily": {
-  "date": "2026-12-22",
-  "id": "mobil",
-  "konu": "Mobil cihaz güvenliği",
-  "text": "Telefonlar bankacılık, e-posta ve kimlik doğrulama için kullanıldığından saldırganların önemli hedefidir. Sahte uygulama… Bu konu son 2 günde 5 haberde geçti."
+  "date": "2026-12-23",
+  "id": "ransomware",
+  "konu": "Fidye yazılımı (Ransomware)",
+  "text": "Fidye yazılımı, bir kurumun dosyalarını şifreleyip açmak için para isteyen zararlı yazılımdır. Günümüzde saldırganlar şi… Bu konu son 2 günde 5 haberde geçti."
  }
 }
