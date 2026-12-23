@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-22T21:56:29+00:00",
+ "updated": "2026-12-23T02:17:38+00:00",
  "errors": {},
  "items": [
+  {
+   "id": "21babb00ff7ff72f",
+   "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlie…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-22T23:28:05+00:00"
+  },
+  {
+   "id": "51f151ad4a65d35d",
+   "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+   "summary": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-22T22:32:06+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "27073030255c6fe8",
+   "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+   "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+   "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+   "source": "Dark Reading",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-22T22:27:55+00:00",
+   "ders": "ransomware"
+  },
   {
    "id": "084bd074643d6dae",
    "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
@@ -27,7 +59,7 @@
    "id": "a48bb2113488ffd2",
    "title": "AI agents are asking questions about their consciousness",
    "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-   "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+   "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
    "source": "TechCrunch AI",
    "category": "ai",
    "tags": [],
@@ -4550,39 +4582,6 @@
    ],
    "published": "2026-12-15T17:26:33+00:00",
    "ders": "phishing"
-  },
-  {
-   "id": "a06404bd8c7539b4",
-   "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-   "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 mil…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-15T16:46:04+00:00"
-  },
-  {
-   "id": "5e88928fac8897fd",
-   "title": "Aurascape Raises $55 Million in Series B Funding",
-   "link": "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/",
-   "summary": "The company plans to expand its sales, channel, and customer success teams and to enter new markets worldwide. The post Aurascape Raises $55 Million in Series B Funding appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-15T16:32:56+00:00"
-  },
-  {
-   "id": "9381a719dcc65228",
-   "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-   "link": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-   "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant credential-harvesting hooks in four continuous integration …",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-15T16:22:43+00:00",
-   "ders": "tedarik-zinciri"
   }
  ]
 }
