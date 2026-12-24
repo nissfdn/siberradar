@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:56:54+00:00",
+ "updated": "2026-12-24T02:36:56+00:00",
  "errors": {},
  "items": [
   {
@@ -11,6 +11,26 @@
    "category": "security",
    "tags": [],
    "published": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "id": "544dbd742c349ed9",
+   "title": "No human in the loop",
+   "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+   "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-23T23:13:56+00:00"
+  },
+  {
+   "id": "afb5de3acfc74262",
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-23T22:19:38+00:00"
   },
   {
    "id": "213f4ab6d70fa2ca",
@@ -81,16 +101,6 @@
    "tags": [],
    "published": "2026-12-23T18:33:14+00:00",
    "ders": "sir-sizintisi"
-  },
-  {
-   "id": "544dbd742c349ed9",
-   "title": "No human in the loop",
-   "link": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-   "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-23T18:02:00+00:00"
   },
   {
    "id": "eddce57f8f85b865",
@@ -536,6 +546,16 @@
    ],
    "published": "2026-12-23T00:00:00+00:00",
    "ders": "auth-bypass"
+  },
+  {
+   "id": "11af01232ac10b2f",
+   "title": "A Sonnet for Another Machine",
+   "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "source": "OpenAI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-23T00:00:00+00:00"
   },
   {
    "id": "21babb00ff7ff72f",
@@ -4525,26 +4545,6 @@
    ],
    "published": "2026-12-16T03:00:29+00:00",
    "ders": "ai-guvenligi"
-  },
-  {
-   "id": "46a428503bb9ebdb",
-   "title": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
-   "summary": "Three cyberattacks targeted LG companies in South Korea, resulting in the shutdown of 15 battery plants and prompting government and law enforcement investigations.",
-   "source": "Dark Reading",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-16T01:00:00+00:00"
-  },
-  {
-   "id": "bab42aca1526c7eb",
-   "title": "How Deutsche Telekom turns conversation into connection",
-   "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-   "source": "OpenAI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-16T00:00:00+00:00"
   }
  ]
 }
