@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-24T10:18:59+00:00",
+ "updated": "2026-12-24T17:43:19+00:00",
  "critical": [
+  {
+   "id": "0bdc250ceaea2aed",
+   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
+  {
+   "id": "a6c398fd22381bf2",
+   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "ai-guvenligi",
+   "konu": "Yapay zekâ modellerinin güvenliği"
+  },
+  {
+   "id": "b43b7dbabbc0b224",
+   "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+   "source": "SecurityWeek",
+   "kev": false,
+   "ders": "zero-day",
+   "konu": "Zero-day ve yama yönetimi"
+  },
+  {
+   "id": "4586c4d4f4e2d9c7",
+   "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+   "source": "SecurityWeek",
+   "kev": false,
+   "ders": "bulut",
+   "konu": "Bulut yanlış yapılandırmaları"
+  },
   {
    "id": "880d98c082a89ff7",
    "title": "MongoDB warns of critical flaw enabling admin password resets",
@@ -128,44 +160,12 @@
    "kev": true,
    "ders": "auth-bypass",
    "konu": "Kimlik doğrulama ve yetki atlatma"
-  },
-  {
-   "id": "b872206fd0433ccc",
-   "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
-   "source": "Dark Reading",
-   "kev": false,
-   "ders": "kod-enjeksiyonu",
-   "konu": "Uzaktan kod çalıştırma (RCE)"
-  },
-  {
-   "id": "7633dadf49bd0560",
-   "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "ai-guvenligi",
-   "konu": "Yapay zekâ modellerinin güvenliği"
-  },
-  {
-   "id": "fa2ba818e09e515b",
-   "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
-  },
-  {
-   "id": "21bd7aa4c1f71130",
-   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "mobil",
-   "konu": "Mobil cihaz güvenliği"
   }
  ],
  "daily": {
-  "date": "2026-12-23",
-  "id": "ransomware",
-  "konu": "Fidye yazılımı (Ransomware)",
-  "text": "Fidye yazılımı, bir kurumun dosyalarını şifreleyip açmak için para isteyen zararlı yazılımdır. Günümüzde saldırganlar şi… Bu konu son 2 günde 5 haberde geçti."
+  "date": "2026-12-24",
+  "id": "sir-sizintisi",
+  "konu": "Sızdırılan anahtarlar ve parolalar",
+  "text": "Geliştiriciler bazen API anahtarlarını, parolaları veya erişim token'larını kodun içine yazar ve bu kod GitHub'a, bir mo… Bu konu son 2 günde 4 haberde geçti."
  }
 }

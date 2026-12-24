@@ -1,5 +1,24 @@
 {
  "ids": [
+  "c56c5ab286a00876",
+  "221d5fba85d45453",
+  "ff1d0d2ea57e6394",
+  "fa02de0bf3ed1d57",
+  "36b882b9de62b4d6",
+  "85146fb91c0115b9",
+  "0bdc250ceaea2aed",
+  "bd6b6eeac87266d8",
+  "ef080b5efb9135a8",
+  "a6c398fd22381bf2",
+  "b43b7dbabbc0b224",
+  "d701f336a61ad901",
+  "4586c4d4f4e2d9c7",
+  "b72ee36511714ebe",
+  "59aa7564c36372f1",
+  "d46863fba7acdc6d",
+  "330d95eb94a7d084",
+  "b2ee2c5edb0a4f82",
+  "ec3aab4dd015bcde",
   "28332c26199ef9fd",
   "880d98c082a89ff7",
   "5d6d007f96a13f71",
@@ -910,6 +929,7 @@
   "24755a352d3db087"
  ],
  "daily_ids": [
+  "sir-sizintisi",
   "ransomware",
   "mobil",
   "phishing",
@@ -922,9 +942,9 @@
   "kod-enjeksiyonu"
  ],
  "daily": {
-  "date": "2026-12-23",
-  "id": "ransomware",
-  "konu": "Fidye yazılımı (Ransomware)",
-  "text": "Fidye yazılımı, bir kurumun dosyalarını şifreleyip açmak için para isteyen zararlı yazılımdır. Günümüzde saldırganlar şi… Bu konu son 2 günde 5 haberde geçti."
+  "date": "2026-12-24",
+  "id": "sir-sizintisi",
+  "konu": "Sızdırılan anahtarlar ve parolalar",
+  "text": "Geliştiriciler bazen API anahtarlarını, parolaları veya erişim token'larını kodun içine yazar ve bu kod GitHub'a, bir mo… Bu konu son 2 günde 4 haberde geçti."
  }
 }
