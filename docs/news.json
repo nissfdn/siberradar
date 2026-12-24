@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:43:19+00:00",
+ "updated": "2026-12-24T22:51:46+00:00",
  "errors": {},
  "items": [
   {
@@ -13,13 +13,48 @@
    "published": "2027-02-09T16:00:00+00:00"
   },
   {
+   "id": "c556a47a1de8ae24",
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-24T22:32:42+00:00"
+  },
+  {
+   "id": "ffab61f442dd4d1c",
+   "title": "Singapore healthcare data breach impacts 1.1 million people",
+   "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+   "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-24T20:35:45+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "dd87d41dc2fa5cdd",
+   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, …",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-24T16:13:17+00:00"
+  },
+  {
    "id": "c56c5ab286a00876",
-   "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
    "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-   "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" t…",
+   "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company said…",
    "source": "The Hacker News",
    "category": "security",
    "tags": [
+    "kritik",
     "ai-guvenlik"
    ],
    "published": "2026-12-24T16:02:30+00:00",
@@ -4529,37 +4564,6 @@
     "ai-guvenlik"
    ],
    "published": "2026-12-16T14:46:24+00:00"
-  },
-  {
-   "id": "c267cac1c7987e90",
-   "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
-   "link": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
-   "summary": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-16T14:22:28+00:00",
-   "ders": "zero-day"
-  },
-  {
-   "id": "df2fb08c2cf30894",
-   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-   "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-   "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-16T14:00:00+00:00"
-  },
-  {
-   "id": "c2431685fe9b92cf",
-   "title": "Bots have taken over the internet. The data confirms it",
-   "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-   "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a …",
-   "source": "MIT Tech Review AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-16T14:00:00+00:00"
   }
  ]
 }
