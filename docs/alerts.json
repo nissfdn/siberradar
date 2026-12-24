@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-24T02:36:56+00:00",
+ "updated": "2026-12-24T10:18:59+00:00",
  "critical": [
+  {
+   "id": "880d98c082a89ff7",
+   "title": "MongoDB warns of critical flaw enabling admin password resets",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "hesap-guvenligi",
+   "konu": "Parola, MFA ve hesap ele geçirme"
+  },
+  {
+   "id": "d888781c5acce011",
+   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "auth-bypass",
+   "konu": "Kimlik doğrulama ve yetki atlatma"
+  },
+  {
+   "id": "c3b19866b4e38964",
+   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "zero-day",
+   "konu": "Zero-day ve yama yönetimi"
+  },
   {
    "id": "213f4ab6d70fa2ca",
    "title": "Casio says Yotpo breach exposed 1.35 million customer records",
@@ -133,30 +157,6 @@
    "id": "21bd7aa4c1f71130",
    "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
    "source": "BleepingComputer",
-   "kev": false,
-   "ders": "mobil",
-   "konu": "Mobil cihaz güvenliği"
-  },
-  {
-   "id": "6897a54dd161ef7d",
-   "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "yetki-yukseltme",
-   "konu": "Yetki yükseltme (Privilege escalation)"
-  },
-  {
-   "id": "e490a367aec6bedb",
-   "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "mobil",
-   "konu": "Mobil cihaz güvenliği"
-  },
-  {
-   "id": "faf1780da4d82ad2",
-   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-   "source": "The Hacker News",
    "kev": false,
    "ders": "mobil",
    "konu": "Mobil cihaz güvenliği"
