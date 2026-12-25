@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:04:41+00:00",
+ "updated": "2026-12-25T10:28:14+00:00",
  "errors": {},
  "items": [
   {
@@ -11,6 +11,40 @@
    "category": "security",
    "tags": [],
    "published": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "id": "7c882282404a7b93",
+   "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+   "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+   "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday …",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-25T06:53:34+00:00",
+   "ders": "mobil"
+  },
+  {
+   "id": "352d4106f9cba2b6",
+   "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+   "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+   "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signature…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-25T06:09:38+00:00"
+  },
+  {
+   "id": "ed64ef5091a010d5",
+   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-25T05:46:28+00:00",
+   "ders": "backdoor"
   },
   {
    "id": "c556a47a1de8ae24",
@@ -4528,42 +4562,6 @@
    "tags": [],
    "published": "2026-12-16T15:28:51+00:00",
    "ders": "auth-bypass"
-  },
-  {
-   "id": "e6870311d610386d",
-   "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-   "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-   "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was fi…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-16T15:16:11+00:00",
-   "ders": "backdoor"
-  },
-  {
-   "id": "d258602b7feeb718",
-   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-   "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-   "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remedi…",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-16T15:00:10+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "f8741f9382425553",
-   "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
-   "link": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
-   "summary": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
-   "source": "Dark Reading",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-16T14:46:24+00:00"
   }
  ]
 }

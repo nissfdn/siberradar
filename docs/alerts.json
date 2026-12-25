@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-25T03:04:41+00:00",
+ "updated": "2026-12-25T10:28:14+00:00",
  "critical": [
+  {
+   "id": "ed64ef5091a010d5",
+   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "backdoor",
+   "konu": "Arka kapılar ve kalıcılık"
+  },
   {
    "id": "ffab61f442dd4d1c",
    "title": "Singapore healthcare data breach impacts 1.1 million people",
@@ -152,14 +160,6 @@
    "kev": true,
    "ders": "kod-enjeksiyonu",
    "konu": "Uzaktan kod çalıştırma (RCE)"
-  },
-  {
-   "id": "3ba2aa90b5c21b2f",
-   "title": "CVE-2026-156441: Quantum CatDV — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "auth-bypass",
-   "konu": "Kimlik doğrulama ve yetki atlatma"
   }
  ],
  "daily": {
