@@ -1,5 +1,11 @@
 {
  "ids": [
+  "e0673355fb327aed",
+  "4a3ad37d1c0fc8ac",
+  "c1091c55604d60f6",
+  "d40cf565d7540c9e",
+  "ae09608f5ff70189",
+  "97f72a19083b70a4",
   "7c882282404a7b93",
   "352d4106f9cba2b6",
   "ed64ef5091a010d5",
@@ -935,6 +941,7 @@
   "24755a352d3db087"
  ],
  "daily_ids": [
+  "ddos",
   "sir-sizintisi",
   "ransomware",
   "mobil",
@@ -948,9 +955,9 @@
   "kod-enjeksiyonu"
  ],
  "daily": {
-  "date": "2026-12-24",
-  "id": "sir-sizintisi",
-  "konu": "Sızdırılan anahtarlar ve parolalar",
-  "text": "Geliştiriciler bazen API anahtarlarını, parolaları veya erişim token'larını kodun içine yazar ve bu kod GitHub'a, bir mo… Bu konu son 2 günde 4 haberde geçti."
+  "date": "2026-12-25",
+  "id": "ddos",
+  "konu": "DDoS ve botnetler",
+  "text": "DDoS (dağıtık hizmet engelleme), binlerce ele geçirilmiş cihazın (botnet) aynı anda bir hedefe trafik göndererek onu eri… Bu konu son 2 günde 2 haberde geçti."
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:28:14+00:00",
+ "updated": "2026-12-25T17:43:49+00:00",
  "errors": {},
  "items": [
   {
@@ -11,6 +11,76 @@
    "category": "security",
    "tags": [],
    "published": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "id": "e0673355fb327aed",
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 …",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-25T15:53:47+00:00",
+   "ders": "kod-enjeksiyonu"
+  },
+  {
+   "id": "4a3ad37d1c0fc8ac",
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-25T15:21:32+00:00",
+   "ders": "backdoor"
+  },
+  {
+   "id": "c1091c55604d60f6",
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resignin…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-25T13:19:01+00:00"
+  },
+  {
+   "id": "d40cf565d7540c9e",
+   "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+   "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+   "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared …",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-25T12:33:46+00:00",
+   "ders": "ddos"
+  },
+  {
+   "id": "ae09608f5ff70189",
+   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+   "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+   "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earli…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-25T10:01:01+00:00",
+   "ders": "apt"
+  },
+  {
+   "id": "97f72a19083b70a4",
+   "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+   "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three wa…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-25T09:15:38+00:00"
   },
   {
    "id": "7c882282404a7b93",
@@ -4500,68 +4570,6 @@
    "category": "security",
    "tags": [],
    "published": "2026-12-16T16:46:07+00:00"
-  },
-  {
-   "id": "49d14c1f92e54aec",
-   "title": "Advancing frontier cyber defense with Gemini Titanium",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "summary": "Gemini Titanium logo on a metallic blue background",
-   "source": "Google AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-16T16:00:00+00:00"
-  },
-  {
-   "id": "09e0afba4943c19e",
-   "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-   "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-   "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-16T15:54:58+00:00"
-  },
-  {
-   "id": "e4df2e47d58da60e",
-   "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
-   "summary": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
-   "source": "Dark Reading",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-16T15:48:55+00:00",
-   "ders": "phishing"
-  },
-  {
-   "id": "abd11cb3bd40f8e3",
-   "title": "Photoshop and Lightroom will let you disable generative AI",
-   "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-   "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in …",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-16T15:45:27+00:00"
-  },
-  {
-   "id": "389fc7a5346d3435",
-   "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-   "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-   "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-16T15:34:04+00:00"
-  },
-  {
-   "id": "bded8154ecec102d",
-   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-16T15:28:51+00:00",
-   "ders": "auth-bypass"
   }
  ]
 }

@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-25T10:28:14+00:00",
+ "updated": "2026-12-25T17:43:49+00:00",
  "critical": [
+  {
+   "id": "e0673355fb327aed",
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "kod-enjeksiyonu",
+   "konu": "Uzaktan kod çalıştırma (RCE)"
+  },
+  {
+   "id": "4a3ad37d1c0fc8ac",
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "backdoor",
+   "konu": "Arka kapılar ve kalıcılık"
+  },
+  {
+   "id": "ae09608f5ff70189",
+   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "apt",
+   "konu": "Devlet destekli saldırganlar (APT)"
+  },
   {
    "id": "ed64ef5091a010d5",
    "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
@@ -136,36 +160,12 @@
    "kev": false,
    "ders": "auth-bypass",
    "konu": "Kimlik doğrulama ve yetki atlatma"
-  },
-  {
-   "id": "00e330a8dc9f0b0e",
-   "title": "Voya Financial Discloses Data Breach Impacting Thousands",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
-  },
-  {
-   "id": "8e0376cbfef9a8d0",
-   "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "zero-day",
-   "konu": "Zero-day ve yama yönetimi"
-  },
-  {
-   "id": "c4249c80df98a290",
-   "title": "CVE-2026-156442: Quantum CatDV — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "kod-enjeksiyonu",
-   "konu": "Uzaktan kod çalıştırma (RCE)"
   }
  ],
  "daily": {
-  "date": "2026-12-24",
-  "id": "sir-sizintisi",
-  "konu": "Sızdırılan anahtarlar ve parolalar",
-  "text": "Geliştiriciler bazen API anahtarlarını, parolaları veya erişim token'larını kodun içine yazar ve bu kod GitHub'a, bir mo… Bu konu son 2 günde 4 haberde geçti."
+  "date": "2026-12-25",
+  "id": "ddos",
+  "konu": "DDoS ve botnetler",
+  "text": "DDoS (dağıtık hizmet engelleme), binlerce ele geçirilmiş cihazın (botnet) aynı anda bir hedefe trafik göndererek onu eri… Bu konu son 2 günde 2 haberde geçti."
  }
 }
