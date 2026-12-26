@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:55:34+00:00",
+ "updated": "2026-12-26T16:22:53+00:00",
  "errors": {},
  "items": [
   {
@@ -11,6 +11,28 @@
    "category": "security",
    "tags": [],
    "published": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "id": "17a9de14ad22c338",
+   "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+   "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+   "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-26T15:32:34+00:00",
+   "ders": "kripto"
+  },
+  {
+   "id": "a4d4eb3922960949",
+   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+   "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+   "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-26T14:31:40+00:00",
+   "ders": "zero-day"
   },
   {
    "id": "b9394972bca77a48",
@@ -4540,29 +4562,6 @@
    ],
    "published": "2026-12-16T19:04:36+00:00",
    "ders": "kod-enjeksiyonu"
-  },
-  {
-   "id": "85e7263061ac3e81",
-   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-   "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-   "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-16T18:49:03+00:00",
-   "ders": "kod-enjeksiyonu"
-  },
-  {
-   "id": "b58f395e0bf10354",
-   "title": "OpenAI thinks AI agents need to get simpler",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-   "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle rea…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-16T18:36:51+00:00"
   }
  ]
 }

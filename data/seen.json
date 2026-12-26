@@ -1,5 +1,7 @@
 {
  "ids": [
+  "17a9de14ad22c338",
+  "a4d4eb3922960949",
   "b9394972bca77a48",
   "90da9cebf1c7fbfa",
   "a8120882957d1798",
@@ -948,6 +950,7 @@
   "24755a352d3db087"
  ],
  "daily_ids": [
+  "kripto",
   "ddos",
   "sir-sizintisi",
   "ransomware",
@@ -962,9 +965,9 @@
   "kod-enjeksiyonu"
  ],
  "daily": {
-  "date": "2026-12-25",
-  "id": "ddos",
-  "konu": "DDoS ve botnetler",
-  "text": "DDoS (dağıtık hizmet engelleme), binlerce ele geçirilmiş cihazın (botnet) aynı anda bir hedefe trafik göndererek onu eri… Bu konu son 2 günde 2 haberde geçti."
+  "date": "2026-12-26",
+  "id": "kripto",
+  "konu": "Kripto cüzdan ve borsa saldırıları",
+  "text": "Kripto varlıklar özel anahtarlarla (private key) kontrol edilir: anahtarı ele geçiren varlığı da ele geçirir ve işlem ge… Bu konu son 2 günde 2 haberde geçti."
  }
 }
