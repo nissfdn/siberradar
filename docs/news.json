@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:52:18+00:00",
+ "updated": "2026-12-26T02:58:40+00:00",
  "errors": {},
  "items": [
   {
@@ -11,6 +11,36 @@
    "category": "security",
    "tags": [],
    "published": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "id": "c1091c55604d60f6",
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resignin…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-26T02:00:37+00:00"
+  },
+  {
+   "id": "a8120882957d1798",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-25T23:25:29+00:00"
+  },
+  {
+   "id": "c160a64b505c7ac1",
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-25T22:10:54+00:00"
   },
   {
    "id": "5bc7e765c6c5f9ad",
@@ -68,16 +98,6 @@
    ],
    "published": "2026-12-25T15:21:32+00:00",
    "ders": "backdoor"
-  },
-  {
-   "id": "c1091c55604d60f6",
-   "title": "Jensen Huang and the dark side of the founder myth",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resignin…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-25T13:19:01+00:00"
   },
   {
    "id": "d40cf565d7540c9e",
@@ -4545,28 +4565,6 @@
    "category": "ai",
    "tags": [],
    "published": "2026-12-16T18:00:15+00:00"
-  },
-  {
-   "id": "14a15c302f35bf37",
-   "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-   "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-   "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-16T18:00:00+00:00"
-  },
-  {
-   "id": "db43181a3d671b1e",
-   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-   "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-   "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-16T17:39:53+00:00"
   }
  ]
 }
