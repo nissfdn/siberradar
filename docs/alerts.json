@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:58:40+00:00",
+ "updated": "2026-12-26T09:55:34+00:00",
  "critical": [
   {
    "id": "e0673355fb327aed",
@@ -144,22 +144,6 @@
    "kev": false,
    "ders": "veri-ihlali",
    "konu": "Veri ihlali"
-  },
-  {
-   "id": "d4b7e7c996affb42",
-   "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "ai-guvenligi",
-   "konu": "Yapay zekâ modellerinin güvenliği"
-  },
-  {
-   "id": "38749b4077a4542e",
-   "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "auth-bypass",
-   "konu": "Kimlik doğrulama ve yetki atlatma"
   }
  ],
  "daily": {
