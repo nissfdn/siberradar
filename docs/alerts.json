@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:12:12+00:00",
+ "updated": "2026-12-27T14:33:16+00:00",
  "critical": [
   {
    "id": "e0673355fb327aed",
@@ -48,54 +48,6 @@
    "kev": false,
    "ders": "ai-guvenligi",
    "konu": "Yapay zekâ modellerinin güvenliği"
-  },
-  {
-   "id": "0bdc250ceaea2aed",
-   "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
-  },
-  {
-   "id": "a6c398fd22381bf2",
-   "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "ai-guvenligi",
-   "konu": "Yapay zekâ modellerinin güvenliği"
-  },
-  {
-   "id": "b43b7dbabbc0b224",
-   "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "zero-day",
-   "konu": "Zero-day ve yama yönetimi"
-  },
-  {
-   "id": "4586c4d4f4e2d9c7",
-   "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "bulut",
-   "konu": "Bulut yanlış yapılandırmaları"
-  },
-  {
-   "id": "880d98c082a89ff7",
-   "title": "MongoDB warns of critical flaw enabling admin password resets",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "hesap-guvenligi",
-   "konu": "Parola, MFA ve hesap ele geçirme"
-  },
-  {
-   "id": "d888781c5acce011",
-   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "auth-bypass",
-   "konu": "Kimlik doğrulama ve yetki atlatma"
   }
  ],
  "daily": {
