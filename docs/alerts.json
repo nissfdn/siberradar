@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:52:27+00:00",
+ "updated": "2026-12-27T00:45:21+00:00",
  "critical": [
   {
    "id": "e0673355fb327aed",
@@ -104,14 +104,6 @@
    "kev": false,
    "ders": "zero-day",
    "konu": "Zero-day ve yama yönetimi"
-  },
-  {
-   "id": "213f4ab6d70fa2ca",
-   "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "tedarik-zinciri",
-   "konu": "Tedarik zinciri saldırısı"
   }
  ],
  "daily": {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:52:27+00:00",
+ "updated": "2026-12-27T00:45:21+00:00",
  "errors": {},
  "items": [
   {
@@ -11,6 +11,16 @@
    "category": "security",
    "tags": [],
    "published": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "id": "1088c21ad7967c5b",
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-26T21:30:32+00:00"
   },
   {
    "id": "a2c63a5590a1aa25",
@@ -4549,17 +4559,6 @@
    "category": "ai",
    "tags": [],
    "published": "2026-12-16T20:13:54+00:00"
-  },
-  {
-   "id": "69f115acb15eaa53",
-   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-   "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-   "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-14593…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-16T19:26:51+00:00",
-   "ders": "yetki-yukseltme"
   }
  ]
 }
