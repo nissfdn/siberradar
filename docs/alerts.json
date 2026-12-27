@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:45:21+00:00",
+ "updated": "2026-12-27T07:12:12+00:00",
  "critical": [
   {
    "id": "e0673355fb327aed",
@@ -96,14 +96,6 @@
    "kev": false,
    "ders": "auth-bypass",
    "konu": "Kimlik doğrulama ve yetki atlatma"
-  },
-  {
-   "id": "c3b19866b4e38964",
-   "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "zero-day",
-   "konu": "Zero-day ve yama yönetimi"
   }
  ],
  "daily": {
