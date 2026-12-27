@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:44:42+00:00",
+ "updated": "2026-12-27T23:50:57+00:00",
  "errors": {},
  "items": [
   {
@@ -11,6 +11,18 @@
    "category": "security",
    "tags": [],
    "published": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "id": "9c96e181c4914d1d",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-27T22:15:00+00:00"
   },
   {
    "id": "8e170930ce66db74",
@@ -4554,19 +4566,6 @@
    "category": "security",
    "tags": [],
    "published": "2026-12-16T20:46:03+00:00"
-  },
-  {
-   "id": "05223b703a89e957",
-   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-   "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-16T20:42:34+00:00",
-   "ders": "auth-bypass"
   }
  ]
 }
