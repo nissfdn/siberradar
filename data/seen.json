@@ -1,5 +1,9 @@
 {
  "ids": [
+  "8e170930ce66db74",
+  "27efa4f483e1f51d",
+  "7159ae83f9f0dffc",
+  "5b681e89c940f687",
   "1088c21ad7967c5b",
   "a2c63a5590a1aa25",
   "ada30f1d438aafba",
@@ -953,6 +957,7 @@
   "24755a352d3db087"
  ],
  "daily_ids": [
+  "ai-guvenligi",
   "kripto",
   "ddos",
   "sir-sizintisi",
@@ -968,9 +973,9 @@
   "kod-enjeksiyonu"
  ],
  "daily": {
-  "date": "2026-12-26",
-  "id": "kripto",
-  "konu": "Kripto cüzdan ve borsa saldırıları",
-  "text": "Kripto varlıklar özel anahtarlarla (private key) kontrol edilir: anahtarı ele geçiren varlığı da ele geçirir ve işlem ge… Bu konu son 2 günde 2 haberde geçti."
+  "date": "2026-12-27",
+  "id": "ai-guvenligi",
+  "konu": "Yapay zekâ modellerinin güvenliği",
+  "text": "Yapay zekâ sistemleri yeni saldırı türleri getirir: güvenlik kurallarını aşmaya çalışan 'jailbreak', eğitim verisini boz… Bu konu son 2 günde 2 haberde geçti."
  }
 }

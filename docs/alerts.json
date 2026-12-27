@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-27T14:33:16+00:00",
+ "updated": "2026-12-27T19:44:42+00:00",
  "critical": [
+  {
+   "id": "7159ae83f9f0dffc",
+   "title": "Vodafone data breach exposes banking details of some UK customers",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
+  {
+   "id": "5b681e89c940f687",
+   "title": "Rogers warns of data breach impacting internet and TV customers",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
   {
    "id": "e0673355fb327aed",
    "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
@@ -40,20 +56,12 @@
    "kev": false,
    "ders": "ai-guvenligi",
    "konu": "Yapay zekâ modellerinin güvenliği"
-  },
-  {
-   "id": "c56c5ab286a00876",
-   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "ai-guvenligi",
-   "konu": "Yapay zekâ modellerinin güvenliği"
   }
  ],
  "daily": {
-  "date": "2026-12-26",
-  "id": "kripto",
-  "konu": "Kripto cüzdan ve borsa saldırıları",
-  "text": "Kripto varlıklar özel anahtarlarla (private key) kontrol edilir: anahtarı ele geçiren varlığı da ele geçirir ve işlem ge… Bu konu son 2 günde 2 haberde geçti."
+  "date": "2026-12-27",
+  "id": "ai-guvenligi",
+  "konu": "Yapay zekâ modellerinin güvenliği",
+  "text": "Yapay zekâ sistemleri yeni saldırı türleri getirir: güvenlik kurallarını aşmaya çalışan 'jailbreak', eğitim verisini boz… Bu konu son 2 günde 2 haberde geçti."
  }
 }
