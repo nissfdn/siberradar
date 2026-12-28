@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-27T23:50:57+00:00",
+ "updated": "2026-12-28T06:26:21+00:00",
  "critical": [
+  {
+   "id": "ebbd21dbb85f03d7",
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "cve-okuma",
+   "konu": "Bir açık haberini nasıl okursun?"
+  },
+  {
+   "id": "92107bb764cffad2",
+   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+   "source": "SecurityWeek",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
+  {
+   "id": "28c1c0e3862a227a",
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "kod-enjeksiyonu",
+   "konu": "Uzaktan kod çalıştırma (RCE)"
+  },
   {
    "id": "7159ae83f9f0dffc",
    "title": "Vodafone data breach exposes banking details of some UK customers",
@@ -40,14 +64,6 @@
    "kev": false,
    "ders": "apt",
    "konu": "Devlet destekli saldırganlar (APT)"
-  },
-  {
-   "id": "ed64ef5091a010d5",
-   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "backdoor",
-   "konu": "Arka kapılar ve kalıcılık"
   }
  ],
  "daily": {
