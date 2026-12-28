@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:26:21+00:00",
+ "updated": "2026-12-28T17:46:49+00:00",
  "errors": {},
  "items": [
   {
@@ -11,6 +11,223 @@
    "category": "security",
    "tags": [],
    "published": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "id": "a996544897333d40",
+   "title": "I’m ready to hand my inbox over to AI",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is n…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-28T16:33:04+00:00"
+  },
+  {
+   "id": "9a1e48027e237cad",
+   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+   "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+   "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-28T16:27:40+00:00"
+  },
+  {
+   "id": "9b7b9b9f1b1d426c",
+   "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+   "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+   "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, involved backdoored versions 1.1.…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-28T16:09:24+00:00",
+   "ders": "backdoor"
+  },
+  {
+   "id": "79314947bbb597b2",
+   "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+   "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+   "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages …",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-28T16:04:50+00:00",
+   "ders": "zararli-yazilim"
+  },
+  {
+   "id": "4489be778a72fadf",
+   "title": "6 ways to stick to your 2027 resolutions with Search",
+   "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+   "source": "Google AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-28T16:00:00+00:00"
+  },
+  {
+   "id": "ef7a1a5b4d10f7c2",
+   "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+   "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+   "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has update…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-28T15:47:05+00:00"
+  },
+  {
+   "id": "9f189192657b580a",
+   "title": "Mistral AI discloses breach, asks users to rotate credentials",
+   "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-28T15:45:22+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "90f9ffd6b6044ea2",
+   "title": "Anthropic removes Claude app system scanner after privacy backlash",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+   "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-28T15:23:54+00:00"
+  },
+  {
+   "id": "15b7a4e9afcab762",
+   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"seriou…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-28T15:13:10+00:00"
+  },
+  {
+   "id": "f6608a40dea35568",
+   "title": "Microsoft to disable Exchange Online basic auth by default in January",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+   "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-28T14:39:18+00:00"
+  },
+  {
+   "id": "97aaab849b250045",
+   "title": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+   "link": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+   "summary": "A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.",
+   "source": "Dark Reading",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-28T14:00:00+00:00"
+  },
+  {
+   "id": "3f75a46227254573",
+   "title": "Microsoft Teams now lets admins block custom file extensions",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+   "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-28T13:28:56+00:00"
+  },
+  {
+   "id": "c16969f7c5b6dd55",
+   "title": "Academic publishing giant Springer Nature hit by cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+   "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-28T12:23:41+00:00"
+  },
+  {
+   "id": "1ebbb40dc6036e1b",
+   "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+   "link": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+   "summary": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-28T12:15:22+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "ef8ecf3107ab6c71",
+   "title": "Backdoor in Debian Linux",
+   "link": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
+   "summary": "Google just discovered a backdoor in Debian Linux: During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53. This backdoor allows an attacker to run a 4KB payload matching a specific sha256 hash as root. The specific payloa…",
+   "source": "Schneier on Security",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-28T12:04:38+00:00",
+   "ders": "backdoor"
+  },
+  {
+   "id": "d95980e376c1c740",
+   "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+   "link": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+   "summary": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-28T09:57:23+00:00"
+  },
+  {
+   "id": "c15e472621d7673b",
+   "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+   "link": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+   "summary": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-28T09:04:53+00:00",
+   "ders": "bulut"
+  },
+  {
+   "id": "61e4b3dd6f8e3389",
+   "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+   "link": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+   "summary": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-28T07:50:08+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "e8b4068bee216088",
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "link": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+   "summary": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-28T07:27:09+00:00",
+   "ders": "ai-guvenligi"
   },
   {
    "id": "ebbd21dbb85f03d7",
@@ -827,6 +1044,16 @@
    "ders": "ai-guvenligi"
   },
   {
+   "id": "ceb80ababb200ff3",
+   "title": "The year AI broke our faith in the written world",
+   "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awar…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-23T18:06:53+00:00"
+  },
+  {
    "id": "eddce57f8f85b865",
    "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
    "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
@@ -1390,6 +1617,16 @@
    ],
    "published": "2026-12-22T19:22:06+00:00",
    "ders": "kod-enjeksiyonu"
+  },
+  {
+   "id": "24aa254149a06849",
+   "title": "The AI race to where?",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+   "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxin…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-22T19:04:50+00:00"
   },
   {
    "id": "aeb6ccc70b9b6bc6",
@@ -4325,252 +4562,6 @@
    "category": "ai",
    "tags": [],
    "published": "2026-12-17T10:30:41+00:00"
-  },
-  {
-   "id": "94b0f5e33b2f4b61",
-   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-   "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-   "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-17T10:00:00+00:00",
-   "ders": "mobil"
-  },
-  {
-   "id": "ae85e8ca46ca3597",
-   "title": "These 10 charts show what changed in AI in 2026",
-   "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-   "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and …",
-   "source": "MIT Tech Review AI",
-   "category": "ai",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-17T09:40:09+00:00"
-  },
-  {
-   "id": "7852360d63cf3c33",
-   "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-   "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-   "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2:00 and 2:30 p.m. UTC. UPDATE: PHP patches 15 security flaw…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-17T08:47:35+00:00",
-   "ders": "zero-day"
-  },
-  {
-   "id": "7829509fb294d566",
-   "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-   "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filter an organization's email. The company has released a patc…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-17T08:36:28+00:00",
-   "ders": "yetki-yukseltme"
-  },
-  {
-   "id": "f999c1ba40bf221c",
-   "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-   "link": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-   "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia, as well as consultancies, law firms, and advisory institu…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-17T08:30:11+00:00",
-   "ders": "phishing"
-  },
-  {
-   "id": "13cb8a387c28fb83",
-   "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-   "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-   "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text com…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-17T08:01:26+00:00",
-   "ders": "ai-guvenligi"
-  },
-  {
-   "id": "d8320cc8fccaf298",
-   "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-   "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-   "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site content, and only sites with it installed are affected. Fixed v…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-17T07:14:15+00:00",
-   "ders": "zero-day"
-  },
-  {
-   "id": "abbda4a40d39b147",
-   "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
-   "summary": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
-   "source": "Dark Reading",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-17T06:00:00+00:00"
-  },
-  {
-   "id": "e46542bc369e9b53",
-   "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
-   "link": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
-   "summary": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-17T05:31:30+00:00"
-  },
-  {
-   "id": "bd106659f970e724",
-   "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-   "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthen…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-17T05:16:22+00:00",
-   "ders": "backdoor"
-  },
-  {
-   "id": "1602d01abd2f81da",
-   "title": "How Higgsfield built a fast-growing business around AI video",
-   "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-   "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-17T04:53:24+00:00"
-  },
-  {
-   "id": "25817a02b56c0938",
-   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-   "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-   "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-17T01:34:34+00:00",
-   "ders": "ai-guvenligi"
-  },
-  {
-   "id": "624cc6e8f0812054",
-   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-   "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-   "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-17T01:09:22+00:00"
-  },
-  {
-   "id": "5d5f694a882697b1",
-   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-   "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-   "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-17T00:21:58+00:00"
-  },
-  {
-   "id": "3bf7f4bcfffbb288",
-   "title": "PerfectTed is making AI everyone’s advantage",
-   "link": "https://openai.com/business/customer-stories/perfectted",
-   "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-   "source": "OpenAI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-17T00:00:00+00:00"
-  },
-  {
-   "id": "2521eacaea280db2",
-   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-   "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-   "summary": "",
-   "source": "Hugging Face",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-17T00:00:00+00:00"
-  },
-  {
-   "id": "824bc9422260b81c",
-   "title": "SmolSwarm: learning to collaborate through self-distillation",
-   "link": "https://huggingface.co/blog/smolswarm",
-   "summary": "",
-   "source": "Hugging Face",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-17T00:00:00+00:00"
-  },
-  {
-   "id": "fd4755bbbab7a29f",
-   "title": "CVE-2026-151754: Barracuda Networks Email Security Gateway (ESG) — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
-   "summary": "Barracuda Email Security Gateway OS Command Injection Vulnerability. Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance. Önerilen eylem: Apply mitigations in accor…",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-17T00:00:00+00:00",
-   "ders": "kod-enjeksiyonu"
-  },
-  {
-   "id": "77ef0b8f26e91580",
-   "title": "CVE-2026-154269: Drupal Core — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
-   "summary": "Drupal Core Missing Authorization Vulnerability. Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted. Önerilen eylem: Apply mitigations in accor…",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-17T00:00:00+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "b5e6996d5010cefa",
-   "title": "CVE-2026-133146: Ping Identity PingAM — aktif olarak sömürülüyor",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
-   "summary": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability. Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the to…",
-   "source": "CISA KEV",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "kev"
-   ],
-   "published": "2026-12-17T00:00:00+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "fe64bcefc279755e",
-   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-   "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-   "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-16T22:32:21+00:00",
-   "ders": "veri-ihlali"
   }
  ]
 }

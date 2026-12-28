@@ -1,5 +1,26 @@
 {
  "ids": [
+  "a996544897333d40",
+  "9a1e48027e237cad",
+  "9b7b9b9f1b1d426c",
+  "79314947bbb597b2",
+  "4489be778a72fadf",
+  "ef7a1a5b4d10f7c2",
+  "9f189192657b580a",
+  "90f9ffd6b6044ea2",
+  "15b7a4e9afcab762",
+  "f6608a40dea35568",
+  "97aaab849b250045",
+  "3f75a46227254573",
+  "c16969f7c5b6dd55",
+  "1ebbb40dc6036e1b",
+  "ef8ecf3107ab6c71",
+  "d95980e376c1c740",
+  "c15e472621d7673b",
+  "61e4b3dd6f8e3389",
+  "e8b4068bee216088",
+  "ceb80ababb200ff3",
+  "24aa254149a06849",
   "ebbd21dbb85f03d7",
   "92107bb764cffad2",
   "b8ecf05da1d9f2e9",
@@ -964,6 +985,7 @@
   "24755a352d3db087"
  ],
  "daily_ids": [
+  "zararli-yazilim",
   "ai-guvenligi",
   "kripto",
   "ddos",
@@ -980,9 +1002,9 @@
   "kod-enjeksiyonu"
  ],
  "daily": {
-  "date": "2026-12-27",
-  "id": "ai-guvenligi",
-  "konu": "Yapay zekâ modellerinin güvenliği",
-  "text": "Yapay zekâ sistemleri yeni saldırı türleri getirir: güvenlik kurallarını aşmaya çalışan 'jailbreak', eğitim verisini boz… Bu konu son 2 günde 2 haberde geçti."
+  "date": "2026-12-28",
+  "id": "zararli-yazilim",
+  "konu": "Zararlı yazılım ve bilgi hırsızları",
+  "text": "Zararlı yazılım (malware), cihaza gizlice kurulup zarar veren her türlü programdır. Günümüzde en yaygınlarından biri 'in… Bu konu son 2 günde 1 haberde geçti."
  }
 }

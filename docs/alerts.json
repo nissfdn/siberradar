@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-28T06:26:21+00:00",
+ "updated": "2026-12-28T17:46:49+00:00",
  "critical": [
+  {
+   "id": "9b7b9b9f1b1d426c",
+   "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "backdoor",
+   "konu": "Arka kapılar ve kalıcılık"
+  },
+  {
+   "id": "ef8ecf3107ab6c71",
+   "title": "Backdoor in Debian Linux",
+   "source": "Schneier on Security",
+   "kev": false,
+   "ders": "backdoor",
+   "konu": "Arka kapılar ve kalıcılık"
+  },
+  {
+   "id": "e8b4068bee216088",
+   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+   "source": "SecurityWeek",
+   "kev": false,
+   "ders": "ai-guvenligi",
+   "konu": "Yapay zekâ modellerinin güvenliği"
+  },
   {
    "id": "ebbd21dbb85f03d7",
    "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
@@ -40,36 +64,12 @@
    "kev": false,
    "ders": "veri-ihlali",
    "konu": "Veri ihlali"
-  },
-  {
-   "id": "e0673355fb327aed",
-   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "kod-enjeksiyonu",
-   "konu": "Uzaktan kod çalıştırma (RCE)"
-  },
-  {
-   "id": "4a3ad37d1c0fc8ac",
-   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "backdoor",
-   "konu": "Arka kapılar ve kalıcılık"
-  },
-  {
-   "id": "ae09608f5ff70189",
-   "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "apt",
-   "konu": "Devlet destekli saldırganlar (APT)"
   }
  ],
  "daily": {
-  "date": "2026-12-27",
-  "id": "ai-guvenligi",
-  "konu": "Yapay zekâ modellerinin güvenliği",
-  "text": "Yapay zekâ sistemleri yeni saldırı türleri getirir: güvenlik kurallarını aşmaya çalışan 'jailbreak', eğitim verisini boz… Bu konu son 2 günde 2 haberde geçti."
+  "date": "2026-12-28",
+  "id": "zararli-yazilim",
+  "konu": "Zararlı yazılım ve bilgi hırsızları",
+  "text": "Zararlı yazılım (malware), cihaza gizlice kurulup zarar veren her türlü programdır. Günümüzde en yaygınlarından biri 'in… Bu konu son 2 günde 1 haberde geçti."
  }
 }
