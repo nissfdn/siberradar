@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-28T17:46:49+00:00",
+ "updated": "2026-12-29T01:52:23+00:00",
  "critical": [
+  {
+   "id": "769f87ec4ab5fc0c",
+   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "zero-day",
+   "konu": "Zero-day ve yama yönetimi"
+  },
+  {
+   "id": "7eaa7eb58abd465f",
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "mobil",
+   "konu": "Mobil cihaz güvenliği"
+  },
   {
    "id": "9b7b9b9f1b1d426c",
    "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
@@ -48,6 +64,30 @@
    "kev": false,
    "ders": "kod-enjeksiyonu",
    "konu": "Uzaktan kod çalıştırma (RCE)"
+  },
+  {
+   "id": "851f388a28ffe583",
+   "title": "CVE-2026-152654: SonicWall SMA1000 Appliances — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "auth-bypass",
+   "konu": "Kimlik doğrulama ve yetki atlatma"
+  },
+  {
+   "id": "dd58cb1be8be1646",
+   "title": "CVE-2026-139968: Six Apart Movable Type — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "auth-bypass",
+   "konu": "Kimlik doğrulama ve yetki atlatma"
+  },
+  {
+   "id": "13592faaeb642844",
+   "title": "CVE-2026-155261: Rocket Software Rocket Terminal Emulator — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "auth-bypass",
+   "konu": "Kimlik doğrulama ve yetki atlatma"
   },
   {
    "id": "7159ae83f9f0dffc",
