@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-29T01:52:23+00:00",
+ "updated": "2026-12-29T09:31:33+00:00",
  "critical": [
+  {
+   "id": "365b839985a194e0",
+   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "source": "SecurityWeek",
+   "kev": false,
+   "ders": "kod-enjeksiyonu",
+   "konu": "Uzaktan kod çalıştırma (RCE)"
+  },
+  {
+   "id": "10b019e7896d71d3",
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "auth-bypass",
+   "konu": "Kimlik doğrulama ve yetki atlatma"
+  },
+  {
+   "id": "fe77d07c53a15e49",
+   "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "kod-enjeksiyonu",
+   "konu": "Uzaktan kod çalıştırma (RCE)"
+  },
+  {
+   "id": "ef8ecf3107ab6c71",
+   "title": "Backdoor in Debian Linux",
+   "source": "Schneier on Security",
+   "kev": false,
+   "ders": "backdoor",
+   "konu": "Arka kapılar ve kalıcılık"
+  },
   {
    "id": "769f87ec4ab5fc0c",
    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
@@ -11,24 +43,16 @@
   },
   {
    "id": "7eaa7eb58abd465f",
-   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
    "source": "The Hacker News",
    "kev": false,
-   "ders": "mobil",
-   "konu": "Mobil cihaz güvenliği"
+   "ders": "ai-guvenligi",
+   "konu": "Yapay zekâ modellerinin güvenliği"
   },
   {
    "id": "9b7b9b9f1b1d426c",
    "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
    "source": "The Hacker News",
-   "kev": false,
-   "ders": "backdoor",
-   "konu": "Arka kapılar ve kalıcılık"
-  },
-  {
-   "id": "ef8ecf3107ab6c71",
-   "title": "Backdoor in Debian Linux",
-   "source": "Schneier on Security",
    "kev": false,
    "ders": "backdoor",
    "konu": "Arka kapılar ve kalıcılık"
