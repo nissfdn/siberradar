@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:58:54+00:00",
+ "updated": "2026-12-29T23:35:37+00:00",
  "errors": {},
  "items": [
   {
@@ -11,6 +11,76 @@
    "category": "security",
    "tags": [],
    "published": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "id": "64ebc72ed8fedc6c",
+   "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-29T23:23:56+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "46ddb5d571c310ca",
+   "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+   "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a …",
+   "source": "Krebs on Security",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-29T23:17:21+00:00"
+  },
+  {
+   "id": "f8c877cc7fa48dc0",
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper,…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-29T23:02:50+00:00"
+  },
+  {
+   "id": "d93ab8ba10c8b081",
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+   "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-29T20:36:45+00:00",
+   "ders": "bulut"
+  },
+  {
+   "id": "9228559bb9654af0",
+   "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-29T20:15:00+00:00"
+  },
+  {
+   "id": "26f6f61eeabcf99f",
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+   "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-29T19:17:32+00:00",
+   "ders": "kod-enjeksiyonu"
   },
   {
    "id": "b5a4fe0dc48201f9",
@@ -119,7 +189,7 @@
    "id": "8f5e311dbe3680de",
    "title": "The latest AI news we announced in December 2026",
    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-   "summary": "TK",
+   "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
    "source": "Google AI",
    "category": "ai",
    "tags": [],
@@ -271,6 +341,17 @@
    "category": "security",
    "tags": [],
    "published": "2026-12-29T12:03:05+00:00",
+   "ders": "cve-okuma"
+  },
+  {
+   "id": "d93225689c761ac0",
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper…",
+   "source": "CISA Advisories",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-29T12:00:00+00:00",
    "ders": "cve-okuma"
   },
   {
@@ -470,6 +551,62 @@
    "category": "security",
    "tags": [],
    "published": "2026-12-29T03:01:25+00:00",
+   "ders": "cve-okuma"
+  },
+  {
+   "id": "e30f26a57a392785",
+   "title": "CVE-2026-161211: Validator Nu.Validator — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
+   "summary": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability. Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary command execution in the context of the user running the checker service. Önerilen eylem…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-29T00:00:00+00:00",
+   "ders": "kod-enjeksiyonu"
+  },
+  {
+   "id": "c603d89cb7fa2f1c",
+   "title": "CVE-2026-52728: pluginsGLPI GenericObject — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
+   "summary": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability. pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale files, leading to arbitrary code execution in the web-server context. The vulnera…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-29T00:00:00+00:00",
+   "ders": "kod-enjeksiyonu"
+  },
+  {
+   "id": "e1df23bd72645692",
+   "title": "CVE-2020-15175: GLPI Project / Teclib GLPI — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
+   "summary": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability. Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files including logs and user s…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-29T00:00:00+00:00",
+   "ders": "cve-okuma"
+  },
+  {
+   "id": "77d24f9c05a1463b",
+   "title": "CVE-2026-149358: CAREL boss Supervisors — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149358",
+   "summary": "CAREL boss Supervisors Use of Weak Credentials Vulnerability. CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can provide administrative access, expose supervision data, and allow changes to settings such as set …",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-29T00:00:00+00:00",
    "ders": "cve-okuma"
   },
   {
@@ -4466,129 +4603,6 @@
    ],
    "published": "2026-12-17T22:35:32+00:00",
    "ders": "veri-ihlali"
-  },
-  {
-   "id": "7557cda0620750f0",
-   "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-   "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-   "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-17T22:16:36+00:00"
-  },
-  {
-   "id": "cdc41b42f54c7b29",
-   "title": "Congress found a guy they’re madder at than Jensen Huang",
-   "link": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-   "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senato…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-17T21:56:23+00:00"
-  },
-  {
-   "id": "166f2de1005adfa4",
-   "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
-   "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
-   "summary": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
-   "source": "Dark Reading",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-17T21:30:07+00:00",
-   "ders": "veri-ihlali"
-  },
-  {
-   "id": "6ee19beacb8e0e85",
-   "title": "Mercor acknowledges customers paused projects after security incident",
-   "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-   "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-17T20:58:38+00:00"
-  },
-  {
-   "id": "1671aa9739a9aec7",
-   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-   "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-   "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-17T20:52:29+00:00"
-  },
-  {
-   "id": "03ae1b5cd9473d93",
-   "title": "Booking.com warns of third-party breach exposing ID verification data",
-   "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-   "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-17T20:19:23+00:00",
-   "ders": "veri-ihlali"
-  },
-  {
-   "id": "ec3aab4dd015bcde",
-   "title": "The night sky is not your server farm",
-   "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-   "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what Space…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-17T20:14:43+00:00"
-  },
-  {
-   "id": "25955f3191810eee",
-   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-   "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-   "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-17T19:55:41+00:00"
-  },
-  {
-   "id": "abc6c2fe5d52cfc4",
-   "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-   "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
-   "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. Th…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-17T19:48:21+00:00",
-   "ders": "kod-enjeksiyonu"
-  },
-  {
-   "id": "4dbfecb42e160048",
-   "title": "Small pipes could be a big business — if Autofac can automate it",
-   "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-   "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities…",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-17T19:30:32+00:00"
-  },
-  {
-   "id": "826ff95d406e8277",
-   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-   "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
-   "summary": "",
-   "source": "Hugging Face",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-17T19:24:18+00:00"
   }
  ]
 }

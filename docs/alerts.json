@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-29T17:58:54+00:00",
+ "updated": "2026-12-29T23:35:37+00:00",
  "critical": [
+  {
+   "id": "d93ab8ba10c8b081",
+   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "bulut",
+   "konu": "Bulut yanlış yapılandırmaları"
+  },
+  {
+   "id": "26f6f61eeabcf99f",
+   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "kod-enjeksiyonu",
+   "konu": "Uzaktan kod çalıştırma (RCE)"
+  },
   {
    "id": "77c034d7684202ea",
    "title": "Red Hat Investigating Ansible Galaxy Hack",
@@ -58,6 +74,38 @@
    "konu": "Arka kapılar ve kalıcılık"
   },
   {
+   "id": "e30f26a57a392785",
+   "title": "CVE-2026-161211: Validator Nu.Validator — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "kod-enjeksiyonu",
+   "konu": "Uzaktan kod çalıştırma (RCE)"
+  },
+  {
+   "id": "c603d89cb7fa2f1c",
+   "title": "CVE-2026-52728: pluginsGLPI GenericObject — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "kod-enjeksiyonu",
+   "konu": "Uzaktan kod çalıştırma (RCE)"
+  },
+  {
+   "id": "e1df23bd72645692",
+   "title": "CVE-2020-15175: GLPI Project / Teclib GLPI — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "cve-okuma",
+   "konu": "Bir açık haberini nasıl okursun?"
+  },
+  {
+   "id": "77d24f9c05a1463b",
+   "title": "CVE-2026-149358: CAREL boss Supervisors — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "cve-okuma",
+   "konu": "Bir açık haberini nasıl okursun?"
+  },
+  {
    "id": "769f87ec4ab5fc0c",
    "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
    "source": "BleepingComputer",
@@ -112,46 +160,6 @@
    "kev": false,
    "ders": "kod-enjeksiyonu",
    "konu": "Uzaktan kod çalıştırma (RCE)"
-  },
-  {
-   "id": "851f388a28ffe583",
-   "title": "CVE-2026-152654: SonicWall SMA1000 Appliances — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "auth-bypass",
-   "konu": "Kimlik doğrulama ve yetki atlatma"
-  },
-  {
-   "id": "dd58cb1be8be1646",
-   "title": "CVE-2026-139968: Six Apart Movable Type — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "auth-bypass",
-   "konu": "Kimlik doğrulama ve yetki atlatma"
-  },
-  {
-   "id": "13592faaeb642844",
-   "title": "CVE-2026-155261: Rocket Software Rocket Terminal Emulator — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "auth-bypass",
-   "konu": "Kimlik doğrulama ve yetki atlatma"
-  },
-  {
-   "id": "7159ae83f9f0dffc",
-   "title": "Vodafone data breach exposes banking details of some UK customers",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
-  },
-  {
-   "id": "5b681e89c940f687",
-   "title": "Rogers warns of data breach impacting internet and TV customers",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
   }
  ],
  "daily": {
