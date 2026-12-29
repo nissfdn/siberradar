@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-29T09:31:33+00:00",
+ "updated": "2026-12-29T17:58:54+00:00",
  "critical": [
+  {
+   "id": "77c034d7684202ea",
+   "title": "Red Hat Investigating Ansible Galaxy Hack",
+   "source": "SecurityWeek",
+   "kev": false,
+   "ders": "sir-sizintisi",
+   "konu": "Sızdırılan anahtarlar ve parolalar"
+  },
+  {
+   "id": "eae6832c990f5606",
+   "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "auth-bypass",
+   "konu": "Kimlik doğrulama ve yetki atlatma"
+  },
+  {
+   "id": "935949db598d0198",
+   "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+   "source": "SecurityWeek",
+   "kev": false,
+   "ders": "zero-day",
+   "konu": "Zero-day ve yama yönetimi"
+  },
   {
    "id": "365b839985a194e0",
    "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
@@ -131,9 +155,9 @@
   }
  ],
  "daily": {
-  "date": "2026-12-28",
-  "id": "zararli-yazilim",
-  "konu": "Zararlı yazılım ve bilgi hırsızları",
-  "text": "Zararlı yazılım (malware), cihaza gizlice kurulup zarar veren her türlü programdır. Günümüzde en yaygınlarından biri 'in… Bu konu son 2 günde 1 haberde geçti."
+  "date": "2026-12-29",
+  "id": "auth-bypass",
+  "konu": "Kimlik doğrulama ve yetki atlatma",
+  "text": "Bu açıklar, saldırganın giriş yapmadan veya kendi yetkisinin ötesinde işlem yapabilmesine yol açar. Örneğin bir yönetim … Bu konu son 2 günde 7 haberde geçti."
  }
 }

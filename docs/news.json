@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:31:33+00:00",
+ "updated": "2026-12-29T17:58:54+00:00",
  "errors": {},
  "items": [
   {
@@ -11,6 +11,312 @@
    "category": "security",
    "tags": [],
    "published": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "id": "b5a4fe0dc48201f9",
+   "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+   "link": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+   "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-29T17:58:28+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "739dd3f2351d8488",
+   "title": "Wyoming declares state of emergency after flood of cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+   "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-29T16:32:43+00:00"
+  },
+  {
+   "id": "248e80a20b909cee",
+   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone …",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-29T16:11:48+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "c8ea47fc7227aa20",
+   "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+   "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+   "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-29T16:11:45+00:00",
+   "ders": "mobil"
+  },
+  {
+   "id": "42c3c152ce0ff8e0",
+   "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+   "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+   "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to ru…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-29T16:07:53+00:00",
+   "ders": "yetki-yukseltme"
+  },
+  {
+   "id": "7bb400675315a8e5",
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-29T16:05:00+00:00"
+  },
+  {
+   "id": "bb7cf6f444d239b9",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-29T15:45:00+00:00"
+  },
+  {
+   "id": "3cefd144deb0f86e",
+   "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+   "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-29T15:00:16+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "17a126bdef40b599",
+   "title": "60 of our biggest announcements in 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+   "source": "Google AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-29T15:00:00+00:00"
+  },
+  {
+   "id": "8f5e311dbe3680de",
+   "title": "The latest AI news we announced in December 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "summary": "TK",
+   "source": "Google AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-29T15:00:00+00:00"
+  },
+  {
+   "id": "aa26a47e86b0c116",
+   "title": "Hidden Claude Code data collector used on less than 10% of users",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+   "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-29T14:43:10+00:00"
+  },
+  {
+   "id": "be34ea6aa5a9156a",
+   "title": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+   "link": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+   "summary": "Rapid deployment of AI has expanded enterprise attack surfaces with insecure MCP servers, over-privileged agents, and other issues that threat actors are all too eager to weaponize.",
+   "source": "Dark Reading",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-29T14:30:00+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "0c742d8bacd1e99a",
+   "title": "A guide to Congress’ big plans for Big Tech",
+   "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-29T14:17:59+00:00"
+  },
+  {
+   "id": "91e4d69ff76f2535",
+   "title": "PlayStation has been training AI on your personal data for months",
+   "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom War…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-29T14:14:03+00:00"
+  },
+  {
+   "id": "b83171799849a68b",
+   "title": "Panic, Prepare & Nothing Happens: The Paradox of Crisis Prevention",
+   "link": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
+   "summary": "Y2K’s real lesson was not that nothing failed, but that early action kept failure contained. The post-quantum transition now calls for that same discipline.",
+   "source": "Dark Reading",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-29T14:00:00+00:00"
+  },
+  {
+   "id": "00202d9beb963248",
+   "title": "CISO Conversations: James Blake, CISO of CISOs",
+   "link": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
+   "summary": "James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-29T13:02:30+00:00"
+  },
+  {
+   "id": "77c034d7684202ea",
+   "title": "Red Hat Investigating Ansible Galaxy Hack",
+   "link": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
+   "summary": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-29T13:00:19+00:00",
+   "ders": "sir-sizintisi"
+  },
+  {
+   "id": "bed8313f9c326126",
+   "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+   "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+   "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642, needs …",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-29T12:46:39+00:00",
+   "ders": "cve-okuma"
+  },
+  {
+   "id": "eae6832c990f5606",
+   "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+   "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+   "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) id…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-29T12:31:15+00:00",
+   "ders": "auth-bypass"
+  },
+  {
+   "id": "d7c09a614568e83e",
+   "title": "Red Hat takes Ansible Galaxy offline following security breach",
+   "link": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+   "summary": "Red Hat has taken its Ansible Galaxy community hub offline while it investigates a security breach that cybersecurity firm Lava reported over the weekend. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-29T12:28:42+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "4370c708615bc4e1",
+   "title": "A Defensive Framework to Mitigate Agentic Attacks",
+   "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+   "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning …",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-29T12:15:11+00:00"
+  },
+  {
+   "id": "93014809156d771d",
+   "title": "On the AI Cryptography “Crisis”",
+   "link": "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+   "summary": "I am not very worried about AIs “breaking” the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results…but conventional software security is so much worse. Peter Gutmann wrote a nice essay about thi…",
+   "source": "Schneier on Security",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-29T12:04:53+00:00"
+  },
+  {
+   "id": "5c20871dabb9180a",
+   "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+   "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabi…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-29T12:03:05+00:00",
+   "ders": "cve-okuma"
+  },
+  {
+   "id": "711573dcb6334a91",
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese deve…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-29T11:11:29+00:00"
+  },
+  {
+   "id": "e710ebdcd30abee5",
+   "title": "Microsoft Defender fails to block malicious sites on iPhones",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+   "summary": "Microsoft says iPhone users who updated to iOS 27 can still open malicious websites that IT teams have blocked using Microsoft Defender for Endpoint Web Protection. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-29T10:56:50+00:00",
+   "ders": "mobil"
+  },
+  {
+   "id": "151ac202b4a42de4",
+   "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+   "link": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
+   "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-29T10:50:00+00:00",
+   "ders": "cve-okuma"
+  },
+  {
+   "id": "935949db598d0198",
+   "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+   "link": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+   "summary": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-29T10:25:43+00:00",
+   "ders": "zero-day"
   },
   {
    "id": "1f8a48d3aba01282",
@@ -1348,6 +1654,16 @@
    "category": "security",
    "tags": [],
    "published": "2026-12-23T17:40:49+00:00"
+  },
+  {
+   "id": "6577ca1e06b83efc",
+   "title": "Claude’s office suite is a logical step toward workplace slopification",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's …",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-23T17:28:42+00:00"
   },
   {
    "id": "e6213f203961e8da",
@@ -4273,313 +4589,6 @@
    "category": "ai",
    "tags": [],
    "published": "2026-12-17T19:24:18+00:00"
-  },
-  {
-   "id": "2dd4c3192c332eab",
-   "title": "Redis suffers security breach exposing customer database backups",
-   "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-   "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-17T19:24:00+00:00",
-   "ders": "veri-ihlali"
-  },
-  {
-   "id": "0fefa541990cf9bd",
-   "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-   "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-   "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her ext…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-17T19:13:08+00:00"
-  },
-  {
-   "id": "f1f2690fdbd5b8c4",
-   "title": "New Cryptanalytic Results Against ECC",
-   "link": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
-   "summary": "Eike Kiltz, a human cryptographer, just published a new cryptanalytic result against ECC. He improved on another cryptanalytic result , published by Kaiya Zhang, another human cryptographer, just a day earlier. Thomas Ptacek’s comments : If this holds this is a huge result. The …",
-   "source": "Schneier on Security",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-17T19:07:22+00:00"
-  },
-  {
-   "id": "dc804eb1f524e344",
-   "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-   "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
-   "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. Wha…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-17T18:55:47+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "bd3f7bc849b7ce60",
-   "title": "You can use Claude to dictate text in other apps and websites now",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-   "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a …",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-17T18:38:15+00:00"
-  },
-  {
-   "id": "1f016bd4d8b27df1",
-   "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-   "link": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-   "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-17T18:35:51+00:00",
-   "ders": "kod-enjeksiyonu"
-  },
-  {
-   "id": "76c0668f7fa6f655",
-   "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
-   "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-   "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-17T18:29:37+00:00"
-  },
-  {
-   "id": "c202a2d7eca8cf87",
-   "title": "Lovable now lets you vibe-code native iOS and Android apps",
-   "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-   "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-17T18:09:35+00:00"
-  },
-  {
-   "id": "c8730a398a65be67",
-   "title": "Meta’s Muse wants to be the voice of your app",
-   "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-   "summary": "The same model powering Muse's voice interactions is now available to developers.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-17T18:00:31+00:00"
-  },
-  {
-   "id": "c2548b031d4fa200",
-   "title": "Claude will now let you trigger tasks and write emails by voice",
-   "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-   "summary": "Claude can also now live translate a conversation with another person.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-17T18:00:08+00:00"
-  },
-  {
-   "id": "f4110be563fa6a85",
-   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-   "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-   "summary": "",
-   "source": "Hugging Face",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-17T17:52:43+00:00"
-  },
-  {
-   "id": "20d7738e2d905c63",
-   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-   "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-   "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-17T17:42:57+00:00"
-  },
-  {
-   "id": "099115c88672f3f0",
-   "title": "Germany sends Android device alerts to Keenadu malware victims",
-   "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-   "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-17T17:32:37+00:00",
-   "ders": "mobil"
-  },
-  {
-   "id": "7379159793efdd5e",
-   "title": "Global post-election report",
-   "link": "https://openai.com/index/global-post-election-report",
-   "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-   "source": "OpenAI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-17T17:00:00+00:00"
-  },
-  {
-   "id": "68b223ca4c39b4c8",
-   "title": "Introducing EmbeddingGemma for Biomedicine",
-   "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-   "summary": "EmbeddingGemma for Biomedicine",
-   "source": "Google AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-17T17:00:00+00:00"
-  },
-  {
-   "id": "839530fbda4853bd",
-   "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-   "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-   "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-   "source": "Google AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-17T17:00:00+00:00"
-  },
-  {
-   "id": "fbd471c91c49638b",
-   "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-   "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-   "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-17T17:00:00+00:00"
-  },
-  {
-   "id": "4c405e0a3b38b9bd",
-   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-   "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-   "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-17T16:38:25+00:00",
-   "ders": "kod-enjeksiyonu"
-  },
-  {
-   "id": "9620e9e43540e5d5",
-   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
-   "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
-   "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-17T15:29:51+00:00"
-  },
-  {
-   "id": "5537250a4071b8bb",
-   "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-   "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-   "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-17T15:21:16+00:00"
-  },
-  {
-   "id": "0a2deefea7204723",
-   "title": "NemesIIS exploitation: From reconnaissance to ransomware",
-   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
-   "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential compromises, verify patches, and limit the impact of exploitati…",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-17T15:01:11+00:00",
-   "ders": "ransomware"
-  },
-  {
-   "id": "a82e564db209e945",
-   "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-   "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-   "summary": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows …",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-17T14:55:00+00:00",
-   "ders": "zero-day"
-  },
-  {
-   "id": "d5942b39bff049f3",
-   "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-   "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-   "summary": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repo…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "kritik",
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-17T14:49:19+00:00",
-   "ders": "tedarik-zinciri"
-  },
-  {
-   "id": "8b06de24739f252f",
-   "title": "Redis Development Systems Hacked, Customer Data Exposed",
-   "link": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
-   "summary": "A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories. The post Redis Development Systems Hacked, Customer Data Exposed appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-17T14:41:17+00:00",
-   "ders": "veri-ihlali"
-  },
-  {
-   "id": "837108cf9ff089ce",
-   "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-   "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-   "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-17T14:30:22+00:00"
-  },
-  {
-   "id": "4c83a0ad4a3da12a",
-   "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-   "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-17T14:27:54+00:00",
-   "ders": "auth-bypass"
-  },
-  {
-   "id": "f585c5791cb60ecd",
-   "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-   "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-   "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also ca…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-17T14:24:20+00:00",
-   "ders": "ai-guvenligi"
-  },
-  {
-   "id": "9536f9f14d7960b7",
-   "title": "What artists taught us about creative tools in 2026",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-   "summary": "Scrolling collage of various artistic works",
-   "source": "Google AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-17T14:00:00+00:00"
   }
  ]
 }

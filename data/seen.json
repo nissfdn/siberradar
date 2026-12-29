@@ -1,5 +1,33 @@
 {
  "ids": [
+  "b5a4fe0dc48201f9",
+  "739dd3f2351d8488",
+  "248e80a20b909cee",
+  "c8ea47fc7227aa20",
+  "42c3c152ce0ff8e0",
+  "7bb400675315a8e5",
+  "bb7cf6f444d239b9",
+  "3cefd144deb0f86e",
+  "17a126bdef40b599",
+  "8f5e311dbe3680de",
+  "aa26a47e86b0c116",
+  "be34ea6aa5a9156a",
+  "0c742d8bacd1e99a",
+  "91e4d69ff76f2535",
+  "b83171799849a68b",
+  "00202d9beb963248",
+  "77c034d7684202ea",
+  "bed8313f9c326126",
+  "eae6832c990f5606",
+  "d7c09a614568e83e",
+  "4370c708615bc4e1",
+  "93014809156d771d",
+  "5c20871dabb9180a",
+  "711573dcb6334a91",
+  "e710ebdcd30abee5",
+  "151ac202b4a42de4",
+  "935949db598d0198",
+  "6577ca1e06b83efc",
   "1f8a48d3aba01282",
   "365b839985a194e0",
   "4d9908f3ea524b9c",
@@ -1009,6 +1037,7 @@
   "24755a352d3db087"
  ],
  "daily_ids": [
+  "auth-bypass",
   "zararli-yazilim",
   "ai-guvenligi",
   "kripto",
@@ -1026,9 +1055,9 @@
   "kod-enjeksiyonu"
  ],
  "daily": {
-  "date": "2026-12-28",
-  "id": "zararli-yazilim",
-  "konu": "Zararlı yazılım ve bilgi hırsızları",
-  "text": "Zararlı yazılım (malware), cihaza gizlice kurulup zarar veren her türlü programdır. Günümüzde en yaygınlarından biri 'in… Bu konu son 2 günde 1 haberde geçti."
+  "date": "2026-12-29",
+  "id": "auth-bypass",
+  "konu": "Kimlik doğrulama ve yetki atlatma",
+  "text": "Bu açıklar, saldırganın giriş yapmadan veya kendi yetkisinin ötesinde işlem yapabilmesine yol açar. Örneğin bir yönetim … Bu konu son 2 günde 7 haberde geçti."
  }
 }
