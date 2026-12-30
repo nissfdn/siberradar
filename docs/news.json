@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:35:37+00:00",
+ "updated": "2026-12-30T06:21:04+00:00",
  "errors": {},
  "items": [
   {
@@ -11,6 +11,52 @@
    "category": "security",
    "tags": [],
    "published": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "id": "0def7276f8308b72",
+   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Deta…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-30T05:18:45+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "00f96adf4335455d",
+   "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+   "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management …",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-30T02:38:42+00:00",
+   "ders": "sir-sizintisi"
+  },
+  {
+   "id": "878a53f7d9e36286",
+   "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
+   "link": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+   "summary": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.",
+   "source": "Dark Reading",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-30T02:00:00+00:00"
+  },
+  {
+   "id": "fe00794231f42202",
+   "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-30T00:02:26+00:00"
   },
   {
    "id": "64ebc72ed8fedc6c",
@@ -4560,49 +4606,6 @@
    "category": "ai",
    "tags": [],
    "published": "2026-12-18T00:00:00+00:00"
-  },
-  {
-   "id": "d89c0cd582d77935",
-   "title": "From better models to faster inference with Etched",
-   "link": "https://openai.com/index/faster-inference-with-etched",
-   "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-   "source": "OpenAI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-18T00:00:00+00:00"
-  },
-  {
-   "id": "3818f5121552a717",
-   "title": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
-   "summary": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
-   "source": "Dark Reading",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-17T22:55:02+00:00"
-  },
-  {
-   "id": "59f1bf3e6f68d026",
-   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-   "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-   "summary": "",
-   "source": "Hugging Face",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-17T22:51:03+00:00"
-  },
-  {
-   "id": "45b9ec9960f02c63",
-   "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-   "summary": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
-   "source": "Dark Reading",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-17T22:35:32+00:00",
-   "ders": "veri-ihlali"
   }
  ]
 }
