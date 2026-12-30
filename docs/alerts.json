@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-30T06:21:04+00:00",
+ "updated": "2026-12-30T15:06:35+00:00",
  "critical": [
+  {
+   "id": "dcb2e3b1a51e7d89",
+   "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+   "source": "SecurityWeek",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
+  {
+   "id": "984e0f749f6ff3ea",
+   "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+   "source": "SecurityWeek",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
   {
    "id": "0def7276f8308b72",
    "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
@@ -144,28 +160,12 @@
    "kev": false,
    "ders": "ai-guvenligi",
    "konu": "Yapay zekâ modellerinin güvenliği"
-  },
-  {
-   "id": "ebbd21dbb85f03d7",
-   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "cve-okuma",
-   "konu": "Bir açık haberini nasıl okursun?"
-  },
-  {
-   "id": "92107bb764cffad2",
-   "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
   }
  ],
  "daily": {
-  "date": "2026-12-29",
-  "id": "auth-bypass",
-  "konu": "Kimlik doğrulama ve yetki atlatma",
-  "text": "Bu açıklar, saldırganın giriş yapmadan veya kendi yetkisinin ötesinde işlem yapabilmesine yol açar. Örneğin bir yönetim … Bu konu son 2 günde 7 haberde geçti."
+  "date": "2026-12-30",
+  "id": "kod-enjeksiyonu",
+  "konu": "Uzaktan kod çalıştırma (RCE)",
+  "text": "RCE (Remote Code Execution), saldırganın uzaktan, hedef sistemde kendi kodunu veya komutunu çalıştırabilmesidir. Genelde… Bu konu son 2 günde 5 haberde geçti."
  }
 }

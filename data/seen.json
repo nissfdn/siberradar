@@ -1,5 +1,21 @@
 {
  "ids": [
+  "cbb9f8e25f6fdb74",
+  "a4f8d29166492b51",
+  "27f49003ddfe24d7",
+  "dfe322c000693ff5",
+  "c054d645650f3b24",
+  "1f9dbd873b931ea4",
+  "b0383381971fbc62",
+  "b31abb41083e3eaa",
+  "dcb2e3b1a51e7d89",
+  "459b36c1aa6ebbbd",
+  "1974534ce2f27fb1",
+  "cd451cd0776cef7f",
+  "4881809690097577",
+  "984e0f749f6ff3ea",
+  "14b2d5809146cac6",
+  "8914a7e818718d3d",
   "0def7276f8308b72",
   "00f96adf4335455d",
   "878a53f7d9e36286",
@@ -1052,6 +1068,7 @@
   "24755a352d3db087"
  ],
  "daily_ids": [
+  "kod-enjeksiyonu",
   "auth-bypass",
   "zararli-yazilim",
   "ai-guvenligi",
@@ -1070,9 +1087,9 @@
   "kod-enjeksiyonu"
  ],
  "daily": {
-  "date": "2026-12-29",
-  "id": "auth-bypass",
-  "konu": "Kimlik doğrulama ve yetki atlatma",
-  "text": "Bu açıklar, saldırganın giriş yapmadan veya kendi yetkisinin ötesinde işlem yapabilmesine yol açar. Örneğin bir yönetim … Bu konu son 2 günde 7 haberde geçti."
+  "date": "2026-12-30",
+  "id": "kod-enjeksiyonu",
+  "konu": "Uzaktan kod çalıştırma (RCE)",
+  "text": "RCE (Remote Code Execution), saldırganın uzaktan, hedef sistemde kendi kodunu veya komutunu çalıştırabilmesidir. Genelde… Bu konu son 2 günde 5 haberde geçti."
  }
 }
