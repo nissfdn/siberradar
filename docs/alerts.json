@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-30T15:06:35+00:00",
+ "updated": "2026-12-30T21:21:29+00:00",
  "critical": [
+  {
+   "id": "88041659ff8a19bd",
+   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "auth-bypass",
+   "konu": "Kimlik doğrulama ve yetki atlatma"
+  },
+  {
+   "id": "d134f9abde12c7ea",
+   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "auth-bypass",
+   "konu": "Kimlik doğrulama ve yetki atlatma"
+  },
   {
    "id": "dcb2e3b1a51e7d89",
    "title": "Oscar Health Data Breaches Impact 8.1 Million People",
@@ -24,6 +40,70 @@
    "kev": false,
    "ders": "veri-ihlali",
    "konu": "Veri ihlali"
+  },
+  {
+   "id": "0f4d36dcc136f02a",
+   "title": "CVE-2026-107105: Trellix Trellix HX Console — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "auth-bypass",
+   "konu": "Kimlik doğrulama ve yetki atlatma"
+  },
+  {
+   "id": "b724823f0dbf7947",
+   "title": "CVE-2026-149566: Broadcom VMware vCenter — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "kod-enjeksiyonu",
+   "konu": "Uzaktan kod çalıştırma (RCE)"
+  },
+  {
+   "id": "a1ee2a2729778f4c",
+   "title": "CVE-2026-13403: Trellix Trellix HX Console — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "ssrf",
+   "konu": "SSRF (Sunucu taraflı istek sahteciliği)"
+  },
+  {
+   "id": "1fe777a112f4c680",
+   "title": "CVE-2026-107101: Trellix Trellix HX Console — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "auth-bypass",
+   "konu": "Kimlik doğrulama ve yetki atlatma"
+  },
+  {
+   "id": "6084b468d9a2aeb7",
+   "title": "CVE-2026-94182: PaperCut PaperCut NG/MF — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "cve-okuma",
+   "konu": "Bir açık haberini nasıl okursun?"
+  },
+  {
+   "id": "d7a37db99801aa1c",
+   "title": "CVE-2026-160616: PaperCut PaperCut NG/MF — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "cve-okuma",
+   "konu": "Bir açık haberini nasıl okursun?"
+  },
+  {
+   "id": "111ddce94e170ba8",
+   "title": "CVE-2026-160618: PaperCut NG/MF — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "cve-okuma",
+   "konu": "Bir açık haberini nasıl okursun?"
+  },
+  {
+   "id": "8922cf7cfb505859",
+   "title": "CVE-2026-160619: PaperCut MF — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "kod-enjeksiyonu",
+   "konu": "Uzaktan kod çalıştırma (RCE)"
   },
   {
    "id": "d93ab8ba10c8b081",
@@ -80,86 +160,6 @@
    "kev": false,
    "ders": "auth-bypass",
    "konu": "Kimlik doğrulama ve yetki atlatma"
-  },
-  {
-   "id": "fe77d07c53a15e49",
-   "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "kod-enjeksiyonu",
-   "konu": "Uzaktan kod çalıştırma (RCE)"
-  },
-  {
-   "id": "ef8ecf3107ab6c71",
-   "title": "Backdoor in Debian Linux",
-   "source": "Schneier on Security",
-   "kev": false,
-   "ders": "backdoor",
-   "konu": "Arka kapılar ve kalıcılık"
-  },
-  {
-   "id": "e30f26a57a392785",
-   "title": "CVE-2026-161211: Validator Nu.Validator — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "kod-enjeksiyonu",
-   "konu": "Uzaktan kod çalıştırma (RCE)"
-  },
-  {
-   "id": "c603d89cb7fa2f1c",
-   "title": "CVE-2026-52728: pluginsGLPI GenericObject — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "kod-enjeksiyonu",
-   "konu": "Uzaktan kod çalıştırma (RCE)"
-  },
-  {
-   "id": "e1df23bd72645692",
-   "title": "CVE-2020-15175: GLPI Project / Teclib GLPI — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "cve-okuma",
-   "konu": "Bir açık haberini nasıl okursun?"
-  },
-  {
-   "id": "77d24f9c05a1463b",
-   "title": "CVE-2026-149358: CAREL boss Supervisors — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "cve-okuma",
-   "konu": "Bir açık haberini nasıl okursun?"
-  },
-  {
-   "id": "769f87ec4ab5fc0c",
-   "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "zero-day",
-   "konu": "Zero-day ve yama yönetimi"
-  },
-  {
-   "id": "7eaa7eb58abd465f",
-   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "ai-guvenligi",
-   "konu": "Yapay zekâ modellerinin güvenliği"
-  },
-  {
-   "id": "9b7b9b9f1b1d426c",
-   "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "backdoor",
-   "konu": "Arka kapılar ve kalıcılık"
-  },
-  {
-   "id": "e8b4068bee216088",
-   "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "ai-guvenligi",
-   "konu": "Yapay zekâ modellerinin güvenliği"
   }
  ],
  "daily": {
