@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:50:58+00:00",
+ "updated": "2026-12-31T18:43:26+00:00",
  "errors": {},
  "items": [
   {
@@ -11,6 +11,115 @@
    "category": "security",
    "tags": [],
    "published": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "id": "f5263fca1208be00",
+   "title": "Dutch Court Bans Meta Smart Glasses",
+   "link": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
+   "summary": "A Dutch court banned Meta’s smart glasses in Netherlands on privacy grounds.",
+   "source": "Schneier on Security",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-31T17:03:09+00:00"
+  },
+  {
+   "id": "8270ffa0d3eaf86a",
+   "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-31T16:14:11+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "278b500f7ddd10f9",
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+   "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-31T15:49:47+00:00",
+   "ders": "ransomware"
+  },
+  {
+   "id": "96396d344e9c6004",
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, …",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-31T15:17:26+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "59d1c9ef5fba9ffa",
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+   "summary": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-31T14:45:30+00:00",
+   "ders": "phishing"
+  },
+  {
+   "id": "d00067abeba31e51",
+   "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+   "link": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+   "summary": "",
+   "source": "Dark Reading",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-31T14:30:54+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "48e72d6236434646",
+   "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+   "link": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+   "summary": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
+   "source": "Dark Reading",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-31T14:00:00+00:00"
+  },
+  {
+   "id": "051f01863b5e8939",
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability This type of vulnerability …",
+   "source": "CISA Advisories",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-31T12:00:00+00:00",
+   "ders": "auth-bypass"
+  },
+  {
+   "id": "c925fe82a2abeb49",
+   "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+   "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+   "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise …",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-31T11:54:01+00:00",
+   "ders": "cve-okuma"
   },
   {
    "id": "9de55f857dcec9a4",
@@ -98,7 +207,7 @@
   },
   {
    "id": "eec837a818cc70c6",
-   "title": "Vim flaw lets a crafted text file run commands when opened",
+   "title": "New Vim flaw allows Linux, macOS command execution when opening files",
    "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
    "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
    "source": "BleepingComputer",
@@ -141,6 +250,20 @@
     "ai-guvenlik"
    ],
    "published": "2026-12-31T01:14:13+00:00"
+  },
+  {
+   "id": "a3341089cf871267",
+   "title": "CVE-2026-160777: Halo Service Solutions HaloPSA — aktif olarak sömürülüyor",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+   "summary": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability. Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA datab…",
+   "source": "CISA KEV",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "kev"
+   ],
+   "published": "2026-12-31T00:00:00+00:00",
+   "ders": "auth-bypass"
   },
   {
    "id": "22494c23da082e3b",
@@ -1334,6 +1457,16 @@
    ],
    "published": "2026-12-28T15:45:22+00:00",
    "ders": "ai-guvenligi"
+  },
+  {
+   "id": "c6effd7a310eec97",
+   "title": "2026’s biggest power play",
+   "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion …",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-28T15:41:27+00:00"
   },
   {
    "id": "90f9ffd6b6044ea2",
@@ -4490,133 +4623,6 @@
    "category": "security",
    "tags": [],
    "published": "2026-12-18T18:38:26+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "3f7cfb7c7d371236",
-   "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-   "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-   "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompress…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-18T17:45:31+00:00",
-   "ders": "backdoor"
-  },
-  {
-   "id": "76687b0fff96a887",
-   "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-   "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerab…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-18T17:44:35+00:00",
-   "ders": "kod-enjeksiyonu"
-  },
-  {
-   "id": "2eef5e54d0f9770d",
-   "title": "OpenAI adds live video chat to ChatGPT",
-   "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-   "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-18T16:00:00+00:00"
-  },
-  {
-   "id": "2311d667b1478598",
-   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-   "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
-   "source": "Google AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-18T16:00:00+00:00"
-  },
-  {
-   "id": "21ab7510fabbc415",
-   "title": "Chatbots Are Your Frontline and Your Biggest Risk",
-   "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
-   "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing and continuously updated guardrails to govern chatbot beha…",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-18T15:00:10+00:00",
-   "ders": "ai-guvenligi"
-  },
-  {
-   "id": "6538180a1b239eab",
-   "title": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
-   "link": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
-   "summary": "If your team can't report time to ownership, you need to build that metric.",
-   "source": "Dark Reading",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-18T15:00:00+00:00"
-  },
-  {
-   "id": "890f0950b3438343",
-   "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
-   "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
-   "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-18T14:36:17+00:00",
-   "ders": "kripto"
-  },
-  {
-   "id": "4c319c4a75e37a72",
-   "title": "Fake Job Interview Led to 1Password Data Breach",
-   "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-   "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-18T14:31:09+00:00",
-   "ders": "veri-ihlali"
-  },
-  {
-   "id": "24098f0ad5561f3f",
-   "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
-   "link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
-   "summary": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
-   "source": "Dark Reading",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-18T14:00:00+00:00",
-   "ders": "tedarik-zinciri"
-  },
-  {
-   "id": "2d01740fb775e6fe",
-   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-   "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so.…",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-18T13:00:03+00:00"
-  },
-  {
-   "id": "f055506286166982",
-   "title": "Microsoft Security Scan Triggered Major Azure Outage",
-   "link": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-   "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-18T12:53:57+00:00",
    "ders": "cve-okuma"
   }
  ]

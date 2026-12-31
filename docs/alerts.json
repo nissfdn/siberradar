@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-31T10:50:58+00:00",
+ "updated": "2026-12-31T18:43:26+00:00",
  "critical": [
+  {
+   "id": "278b500f7ddd10f9",
+   "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "ransomware",
+   "konu": "Fidye yazılımı (Ransomware)"
+  },
+  {
+   "id": "96396d344e9c6004",
+   "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "veri-ihlali",
+   "konu": "Veri ihlali"
+  },
+  {
+   "id": "59d1c9ef5fba9ffa",
+   "title": "Zoho confirms data breach after hackers compromise employee accounts",
+   "source": "BleepingComputer",
+   "kev": false,
+   "ders": "phishing",
+   "konu": "Oltalama (Phishing)"
+  },
   {
    "id": "9de55f857dcec9a4",
    "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
@@ -16,6 +40,14 @@
    "kev": false,
    "ders": "zero-day",
    "konu": "Zero-day ve yama yönetimi"
+  },
+  {
+   "id": "a3341089cf871267",
+   "title": "CVE-2026-160777: Halo Service Solutions HaloPSA — aktif olarak sömürülüyor",
+   "source": "CISA KEV",
+   "kev": true,
+   "ders": "auth-bypass",
+   "konu": "Kimlik doğrulama ve yetki atlatma"
   },
   {
    "id": "88041659ff8a19bd",
@@ -128,44 +160,12 @@
    "kev": false,
    "ders": "bulut",
    "konu": "Bulut yanlış yapılandırmaları"
-  },
-  {
-   "id": "26f6f61eeabcf99f",
-   "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "kod-enjeksiyonu",
-   "konu": "Uzaktan kod çalıştırma (RCE)"
-  },
-  {
-   "id": "77c034d7684202ea",
-   "title": "Red Hat Investigating Ansible Galaxy Hack",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "sir-sizintisi",
-   "konu": "Sızdırılan anahtarlar ve parolalar"
-  },
-  {
-   "id": "eae6832c990f5606",
-   "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "auth-bypass",
-   "konu": "Kimlik doğrulama ve yetki atlatma"
-  },
-  {
-   "id": "935949db598d0198",
-   "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "zero-day",
-   "konu": "Zero-day ve yama yönetimi"
   }
  ],
  "daily": {
-  "date": "2026-12-30",
-  "id": "kod-enjeksiyonu",
-  "konu": "Uzaktan kod çalıştırma (RCE)",
-  "text": "RCE (Remote Code Execution), saldırganın uzaktan, hedef sistemde kendi kodunu veya komutunu çalıştırabilmesidir. Genelde… Bu konu son 2 günde 5 haberde geçti."
+  "date": "2026-12-31",
+  "id": "backdoor",
+  "konu": "Arka kapılar ve kalıcılık",
+  "text": "Arka kapı (backdoor), saldırganın sisteme ilk girdikten sonra tekrar tekrar girebilmesi için bıraktığı gizli erişim yolu… Bu konu son 2 günde 2 haberde geçti."
  }
 }

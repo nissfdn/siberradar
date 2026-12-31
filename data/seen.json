@@ -1,5 +1,16 @@
 {
  "ids": [
+  "f5263fca1208be00",
+  "8270ffa0d3eaf86a",
+  "278b500f7ddd10f9",
+  "96396d344e9c6004",
+  "59d1c9ef5fba9ffa",
+  "d00067abeba31e51",
+  "48e72d6236434646",
+  "051f01863b5e8939",
+  "c925fe82a2abeb49",
+  "a3341089cf871267",
+  "c6effd7a310eec97",
   "9de55f857dcec9a4",
   "d3b684888db88531",
   "e539d5c89f970747",
@@ -1095,6 +1106,7 @@
   "24755a352d3db087"
  ],
  "daily_ids": [
+  "backdoor",
   "kod-enjeksiyonu",
   "auth-bypass",
   "zararli-yazilim",
@@ -1114,9 +1126,9 @@
   "kod-enjeksiyonu"
  ],
  "daily": {
-  "date": "2026-12-30",
-  "id": "kod-enjeksiyonu",
-  "konu": "Uzaktan kod çalıştırma (RCE)",
-  "text": "RCE (Remote Code Execution), saldırganın uzaktan, hedef sistemde kendi kodunu veya komutunu çalıştırabilmesidir. Genelde… Bu konu son 2 günde 5 haberde geçti."
+  "date": "2026-12-31",
+  "id": "backdoor",
+  "konu": "Arka kapılar ve kalıcılık",
+  "text": "Arka kapı (backdoor), saldırganın sisteme ilk girdikten sonra tekrar tekrar girebilmesi için bıraktığı gizli erişim yolu… Bu konu son 2 günde 2 haberde geçti."
  }
 }
