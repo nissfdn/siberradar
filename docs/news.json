@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:40:35+00:00",
+ "updated": "2026-12-31T10:50:58+00:00",
  "errors": {},
  "items": [
   {
@@ -11,6 +11,101 @@
    "category": "security",
    "tags": [],
    "published": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "id": "9de55f857dcec9a4",
+   "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+   "link": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+   "summary": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor appeared…",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-31T10:47:21+00:00",
+   "ders": "backdoor"
+  },
+  {
+   "id": "d3b684888db88531",
+   "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+   "link": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+   "summary": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-31T10:30:44+00:00",
+   "ders": "kod-enjeksiyonu"
+  },
+  {
+   "id": "e539d5c89f970747",
+   "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+   "link": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+   "summary": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-31T10:11:07+00:00",
+   "ders": "phishing"
+  },
+  {
+   "id": "e18599940cbb95dc",
+   "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+   "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+   "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar w…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-31T08:51:31+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "1ac00fd234086660",
+   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Th…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "kritik"
+   ],
+   "published": "2026-12-31T08:48:35+00:00",
+   "ders": "zero-day"
+  },
+  {
+   "id": "b0f0f1532c1e61d3",
+   "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+   "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+   "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classica…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-31T08:34:19+00:00",
+   "ders": "mobil"
+  },
+  {
+   "id": "d5d62ae2917e83a3",
+   "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+   "link": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+   "summary": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek .",
+   "source": "SecurityWeek",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-31T08:33:19+00:00"
+  },
+  {
+   "id": "eec837a818cc70c6",
+   "title": "Vim flaw lets a crafted text file run commands when opened",
+   "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+   "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [],
+   "published": "2026-12-31T08:15:23+00:00",
+   "ders": "cve-okuma"
   },
   {
    "id": "d5dcffe004b1997e",
@@ -4523,102 +4618,6 @@
    "tags": [],
    "published": "2026-12-18T12:53:57+00:00",
    "ders": "cve-okuma"
-  },
-  {
-   "id": "9616900b4a35fef0",
-   "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
-   "link": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
-   "summary": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-18T12:20:42+00:00",
-   "ders": "ai-guvenligi"
-  },
-  {
-   "id": "3ae866dfddc080fb",
-   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-   "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-   "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an ope…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-18T12:02:23+00:00",
-   "ders": "ai-guvenligi"
-  },
-  {
-   "id": "2328275b7d044f19",
-   "title": "AI Used to Recover Shredded Documents",
-   "link": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
-   "summary": "This technology isn’t new, but now it’s commonly available : 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior co…",
-   "source": "Schneier on Security",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-18T12:02:07+00:00"
-  },
-  {
-   "id": "a9ddf10af16b9918",
-   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-   "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mit…",
-   "source": "CISA Advisories",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-18T12:00:00+00:00",
-   "ders": "sql-injection"
-  },
-  {
-   "id": "52eb28b41ea437e9",
-   "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
-   "link": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
-   "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-18T11:41:57+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "12db1dfe5357769f",
-   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-   "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-   "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-18T11:37:38+00:00",
-   "ders": "backdoor"
-  },
-  {
-   "id": "7937d54a3be5daec",
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "link": "https://openai.com/index/human-oversight-of-ai-research",
-   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-   "source": "OpenAI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-18T11:30:00+00:00"
-  },
-  {
-   "id": "8a086d7abc3495e4",
-   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-   "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-   "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into p…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-18T11:25:19+00:00",
-   "ders": "ai-guvenligi"
   }
  ]
 }

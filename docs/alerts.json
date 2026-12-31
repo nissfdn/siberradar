@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-31T02:40:35+00:00",
+ "updated": "2026-12-31T10:50:58+00:00",
  "critical": [
+  {
+   "id": "9de55f857dcec9a4",
+   "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+   "source": "SecurityWeek",
+   "kev": false,
+   "ders": "backdoor",
+   "konu": "Arka kapılar ve kalıcılık"
+  },
+  {
+   "id": "1ac00fd234086660",
+   "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "zero-day",
+   "konu": "Zero-day ve yama yönetimi"
+  },
   {
    "id": "88041659ff8a19bd",
    "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
@@ -144,22 +160,6 @@
    "kev": false,
    "ders": "zero-day",
    "konu": "Zero-day ve yama yönetimi"
-  },
-  {
-   "id": "365b839985a194e0",
-   "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "kod-enjeksiyonu",
-   "konu": "Uzaktan kod çalıştırma (RCE)"
-  },
-  {
-   "id": "10b019e7896d71d3",
-   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "auth-bypass",
-   "konu": "Kimlik doğrulama ve yetki atlatma"
   }
  ],
  "daily": {
