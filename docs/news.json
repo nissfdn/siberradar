@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:45:28+00:00",
+ "updated": "2027-01-01T22:44:31+00:00",
  "errors": {},
  "items": [
   {
@@ -11,6 +11,49 @@
    "category": "security",
    "tags": [],
    "published": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "id": "5183465130d03851",
+   "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
+   "link": "https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html",
+   "summary": "Interesting article. As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.",
+   "source": "Schneier on Security",
+   "category": "security",
+   "tags": [],
+   "published": "2027-01-01T22:02:33+00:00"
+  },
+  {
+   "id": "51d23a277cd237a0",
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the m…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2027-01-01T21:55:18+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "141e9de572861701",
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2027-01-01T18:00:00+00:00"
+  },
+  {
+   "id": "953292800cf8febc",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported e…",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2027-01-01T16:56:47+00:00"
   },
   {
    "id": "639d5646de2aa9cf",
@@ -403,6 +446,16 @@
    ],
    "published": "2026-12-31T00:00:00+00:00",
    "ders": "auth-bypass"
+  },
+  {
+   "id": "5ad9c8e16bd3f669",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "link": "https://huggingface.co/blog/agentic-resource-discovery",
+   "summary": "",
+   "source": "Hugging Face",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-31T00:00:00+00:00"
   },
   {
    "id": "22494c23da082e3b",
@@ -826,16 +879,6 @@
    ],
    "published": "2026-12-30T00:00:00+00:00",
    "ders": "kod-enjeksiyonu"
-  },
-  {
-   "id": "5ad9c8e16bd3f669",
-   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-   "link": "https://huggingface.co/blog/agentic-resource-discovery",
-   "summary": "",
-   "source": "Hugging Face",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-30T00:00:00+00:00"
   },
   {
    "id": "64ebc72ed8fedc6c",
@@ -4586,53 +4629,6 @@
    "tags": [],
    "published": "2026-12-19T12:58:06+00:00",
    "ders": "yetki-yukseltme"
-  },
-  {
-   "id": "c4a250f127c45188",
-   "title": "Russian Jailed in US for Role in ICS Hacking Spree",
-   "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
-   "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek .",
-   "source": "SecurityWeek",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-19T12:24:27+00:00"
-  },
-  {
-   "id": "a325a7c33da245ba",
-   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-   "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-   "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is s…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "kritik"
-   ],
-   "published": "2026-12-19T07:23:54+00:00",
-   "ders": "cve-okuma"
-  },
-  {
-   "id": "2bccd793874989e3",
-   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-   "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-   "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-19T06:57:04+00:00",
-   "ders": "mobil"
-  },
-  {
-   "id": "fb7a1aeafc6003be",
-   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of…",
-   "source": "The Hacker News",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-19T06:49:06+00:00",
-   "ders": "cve-okuma"
   }
  ]
 }
