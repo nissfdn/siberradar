@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:43:26+00:00",
+ "updated": "2027-01-01T00:33:05+00:00",
  "errors": {},
  "items": [
   {
@@ -11,6 +11,49 @@
    "category": "security",
    "tags": [],
    "published": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "id": "c6effd7a310eec97",
+   "title": "2026’s biggest power play",
+   "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion …",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-31T22:50:12+00:00"
+  },
+  {
+   "id": "11193879d5025729",
+   "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+   "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+   "source": "BleepingComputer",
+   "category": "security",
+   "tags": [
+    "ai-guvenlik"
+   ],
+   "published": "2026-12-31T20:56:54+00:00",
+   "ders": "ai-guvenligi"
+  },
+  {
+   "id": "a1e8725328a24e73",
+   "title": "AI is coming up with math that even experts find strange",
+   "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-31T19:27:58+00:00"
+  },
+  {
+   "id": "787488f77b6ecc35",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-31T18:30:00+00:00"
   },
   {
    "id": "f5263fca1208be00",
@@ -687,6 +730,16 @@
    ],
    "published": "2026-12-30T00:00:00+00:00",
    "ders": "kod-enjeksiyonu"
+  },
+  {
+   "id": "5ad9c8e16bd3f669",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "link": "https://huggingface.co/blog/agentic-resource-discovery",
+   "summary": "",
+   "source": "Hugging Face",
+   "category": "ai",
+   "tags": [],
+   "published": "2026-12-30T00:00:00+00:00"
   },
   {
    "id": "64ebc72ed8fedc6c",
@@ -1457,16 +1510,6 @@
    ],
    "published": "2026-12-28T15:45:22+00:00",
    "ders": "ai-guvenligi"
-  },
-  {
-   "id": "c6effd7a310eec97",
-   "title": "2026’s biggest power play",
-   "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-   "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion …",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-28T15:41:27+00:00"
   },
   {
    "id": "90f9ffd6b6044ea2",
@@ -4582,48 +4625,6 @@
    "category": "ai",
    "tags": [],
    "published": "2026-12-18T20:48:26+00:00"
-  },
-  {
-   "id": "8e65929329f3caa9",
-   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-   "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-   "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-18T20:12:09+00:00"
-  },
-  {
-   "id": "d01a38becf658f0f",
-   "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
-   "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
-   "summary": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
-   "source": "Dark Reading",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-18T20:11:56+00:00"
-  },
-  {
-   "id": "80944e86e4239b54",
-   "title": "Side-channel attack could leak 1Password vault data to any site",
-   "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-   "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-18T19:54:51+00:00",
-   "ders": "hesap-guvenligi"
-  },
-  {
-   "id": "60eaf6ccf8c83ea7",
-   "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-   "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
-   "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
-   "source": "Dark Reading",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-18T18:38:26+00:00",
-   "ders": "cve-okuma"
   }
  ]
 }
