@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:33:05+00:00",
+ "updated": "2027-01-01T08:15:56+00:00",
  "errors": {},
  "items": [
   {
@@ -11,6 +11,53 @@
    "category": "security",
    "tags": [],
    "published": "2027-02-09T16:00:00+00:00"
+  },
+  {
+   "id": "e11e4fb4ad53867b",
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxi…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2027-01-01T07:02:29+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "2d88ff376e3e4e68",
+   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2027-01-01T06:54:38+00:00",
+   "ders": "veri-ihlali"
+  },
+  {
+   "id": "8b38d9f6c3104150",
+   "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+   "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [],
+   "published": "2027-01-01T05:47:13+00:00",
+   "ders": "zero-day"
+  },
+  {
+   "id": "888326b900ea602f",
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+   "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costin…",
+   "source": "The Hacker News",
+   "category": "security",
+   "tags": [
+    "kritik",
+    "ai-guvenlik"
+   ],
+   "published": "2027-01-01T02:03:26+00:00",
+   "ders": "ransomware"
   },
   {
    "id": "c6effd7a310eec97",
@@ -4583,48 +4630,6 @@
    "category": "ai",
    "tags": [],
    "published": "2026-12-18T22:19:44+00:00"
-  },
-  {
-   "id": "488f7b79062cb857",
-   "title": "Friday Squid Blogging: Two Hours of Squid",
-   "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
-   "summary": "The Monterey Bay Aquarium has a two-hour video from their squid tank. Perfect background video for whatever you’re doing. One comment: “42:59 Slight traffic accident results in ink explosion and zoomies.” As usual, you can also use this squid post to talk about the security stor…",
-   "source": "Schneier on Security",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-18T22:04:32+00:00"
-  },
-  {
-   "id": "7174ad189a4027eb",
-   "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-   "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-   "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
-   "source": "Dark Reading",
-   "category": "security",
-   "tags": [
-    "ai-guvenlik"
-   ],
-   "published": "2026-12-18T21:36:22+00:00"
-  },
-  {
-   "id": "96d4e41f6a10f0a7",
-   "title": "FreshBooks takes accounting platform offline after security threat",
-   "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-   "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
-   "source": "BleepingComputer",
-   "category": "security",
-   "tags": [],
-   "published": "2026-12-18T21:11:31+00:00"
-  },
-  {
-   "id": "d62a01499d2c9a79",
-   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-   "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-   "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tags": [],
-   "published": "2026-12-18T20:48:26+00:00"
   }
  ]
 }

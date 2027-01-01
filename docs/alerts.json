@@ -1,6 +1,14 @@
 {
- "updated": "2027-01-01T00:33:05+00:00",
+ "updated": "2027-01-01T08:15:56+00:00",
  "critical": [
+  {
+   "id": "888326b900ea602f",
+   "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "source": "The Hacker News",
+   "kev": false,
+   "ders": "ransomware",
+   "konu": "Fidye yazılımı (Ransomware)"
+  },
   {
    "id": "278b500f7ddd10f9",
    "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
@@ -152,14 +160,6 @@
    "kev": true,
    "ders": "kod-enjeksiyonu",
    "konu": "Uzaktan kod çalıştırma (RCE)"
-  },
-  {
-   "id": "d93ab8ba10c8b081",
-   "title": "PaperCut patches seven flaws exploited in zero-day attacks",
-   "source": "BleepingComputer",
-   "kev": false,
-   "ders": "bulut",
-   "konu": "Bulut yanlış yapılandırmaları"
   }
  ],
  "daily": {
