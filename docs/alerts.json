@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:44:31+00:00",
+ "updated": "2027-01-02T03:28:29+00:00",
  "critical": [
   {
    "id": "888326b900ea602f",
@@ -96,70 +96,6 @@
    "kev": false,
    "ders": "veri-ihlali",
    "konu": "Veri ihlali"
-  },
-  {
-   "id": "0f4d36dcc136f02a",
-   "title": "CVE-2026-107105: Trellix Trellix HX Console — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "auth-bypass",
-   "konu": "Kimlik doğrulama ve yetki atlatma"
-  },
-  {
-   "id": "b724823f0dbf7947",
-   "title": "CVE-2026-149566: Broadcom VMware vCenter — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "kod-enjeksiyonu",
-   "konu": "Uzaktan kod çalıştırma (RCE)"
-  },
-  {
-   "id": "a1ee2a2729778f4c",
-   "title": "CVE-2026-13403: Trellix Trellix HX Console — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "ssrf",
-   "konu": "SSRF (Sunucu taraflı istek sahteciliği)"
-  },
-  {
-   "id": "1fe777a112f4c680",
-   "title": "CVE-2026-107101: Trellix Trellix HX Console — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "auth-bypass",
-   "konu": "Kimlik doğrulama ve yetki atlatma"
-  },
-  {
-   "id": "6084b468d9a2aeb7",
-   "title": "CVE-2026-94182: PaperCut PaperCut NG/MF — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "cve-okuma",
-   "konu": "Bir açık haberini nasıl okursun?"
-  },
-  {
-   "id": "d7a37db99801aa1c",
-   "title": "CVE-2026-160616: PaperCut PaperCut NG/MF — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "cve-okuma",
-   "konu": "Bir açık haberini nasıl okursun?"
-  },
-  {
-   "id": "111ddce94e170ba8",
-   "title": "CVE-2026-160618: PaperCut NG/MF — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "cve-okuma",
-   "konu": "Bir açık haberini nasıl okursun?"
-  },
-  {
-   "id": "8922cf7cfb505859",
-   "title": "CVE-2026-160619: PaperCut MF — aktif olarak sömürülüyor",
-   "source": "CISA KEV",
-   "kev": true,
-   "ders": "kod-enjeksiyonu",
-   "konu": "Uzaktan kod çalıştırma (RCE)"
   }
  ],
  "daily": {
