@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:28:29+00:00",
+ "updated": "2027-01-02T11:28:29+00:00",
  "critical": [
   {
    "id": "888326b900ea602f",
@@ -72,30 +72,6 @@
    "kev": false,
    "ders": "auth-bypass",
    "konu": "Kimlik doğrulama ve yetki atlatma"
-  },
-  {
-   "id": "dcb2e3b1a51e7d89",
-   "title": "Oscar Health Data Breaches Impact 8.1 Million People",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
-  },
-  {
-   "id": "984e0f749f6ff3ea",
-   "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
-   "source": "SecurityWeek",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
-  },
-  {
-   "id": "0def7276f8308b72",
-   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-   "source": "The Hacker News",
-   "kev": false,
-   "ders": "veri-ihlali",
-   "konu": "Veri ihlali"
   }
  ],
  "daily": {
